@@ -109,8 +109,9 @@ Matt Pocock（X: @mattpocockuk、GitHub: mattpocock、Total TypeScript の作者
 
 ## 課題・問題
 
-- open_caveats: (1) 棚卸しの件数は公開ページとプラットフォームメタデータの実測であり、有料コースの本文や非公開範囲は含まない。(2) AI Hero のサイトマップと記事一覧ページの件数の一致は未照合（oq-002）。(3) YouTube の Shorts／ライブ配信タブは未確認（oq-001）。(4) X プロフィールの直接確認は未実施（oq-004）。(5) 初回プッシュの Actions 結論は、確認後にこの記録と状態ファイルへ記録する（手順6の確認行を次の記録更新に同梱する）。
+- open_caveats: (1) 棚卸しの件数は公開ページとプラットフォームメタデータの実測であり、有料コースの本文や非公開範囲は含まない。(2) AI Hero のサイトマップと記事一覧ページの件数の一致は未照合（oq-002）。(3) YouTube の Shorts／ライブ配信タブは未確認（oq-001）。(4) X プロフィールの直接確認は未実施（oq-004）。(5) 記録コミットの Actions 結論は、その性質上そのコミット自身の記録には含められないため、状態ファイルと次の記録更新に同梱して追う（初回プッシュの結論は進捗の手順6確認行に記録済み）。
 
 ## 進捗
 
+- 2026-11-04: 手順6の確認（土台構築プッシュ）。土台の単一コミット 7d26711c をプッシュし、対象10ファイルのリモートとのバイト一致を確認した。Actions の結論: 7d26711c は checks success（run 41823712381）、release も success（run 41823712210）。発行コミット f8e2943c（chore(release): v0.1.0 を発行）が main 先端となり、タグ v0.1.0 が同コミットを指すことを API で照合した（発行コミット自体は Actions のプッシュのためワークフローは発動せず、run は0件）。この確認行を含む記録コミットの Actions 結論は、状態ファイル（.scratch/survey-state.json）と次回記録更新に記録する。
 - 2026-11-04: 土台構築（第1チャンク）を実施した。create-from-template で private リポジトリを生成し（生成コミットは雛形 v2.5.0 のツリー）、セキュリティ設定2件（vulnerability-alerts、automated-security-fixes）は PUT で 204 を確認した。プロジェクト文書（README、AGENTS.md、data/sources.json、docs/project-record.md、docs/timeline.md、docs/open-questions.md、docs/capture-conventions.md、docs/claims-audit.md、docs/non-x-inventory.md、状態ファイル）を単一コミットで反映する。X 以外の棚卸し実測: AI Hero サイトマップ 212 URL、Total TypeScript サイトマップ 1,570 URL、GitHub 公開リポジトリ 225 件（skills の SKILL.md 39 件を Git Trees API で実測）、YouTube 動画タブ 144 件（youtubei 継続取得で実測）、mattpocock.com はリンクハブ。情報源は初版15件を登録した。Actions の結論はプッシュ後に確認し、次の記録更新に同梱する（open_caveats）。
