@@ -1,0 +1,73 @@
+{
+ "project": "matt-pocock-research",
+ "updated_on": "2026-11-04",
+ "foundation": {
+  "status": "done",
+  "repo": "ksk-muse-bot/matt-pocock-research",
+  "private": true,
+  "created_via": "create-from-template (muse-template v2.5.0)",
+  "security_settings": "vulnerability-alerts と automated-security-fixes を PUT で有効化し 204 を確認（2026-11-04）",
+  "sources_count": 15,
+  "sources_by_grade": {
+   "1": 12,
+   "2": 3,
+   "3": 0
+  },
+  "actions": "未確認（初回プッシュ後に確認し、結果をここへ記録する）"
+ },
+ "inventory": {
+  "status": "done",
+  "measured_on": "2026-11-04",
+  "record": "docs/non-x-inventory.md",
+  "channels": {
+   "aihero": {
+    "status": "counted",
+    "count": "サイトマップ全212 URL（単独記事・チュートリアル81、辞典項目71、スキル個別ページ31、スキル変更履歴7、Sandcastle文書15、ワークショップ関連3、その他索引等）",
+    "method": "公式 sitemap.xml の <loc> を集計"
+   },
+   "totaltypescript": {
+    "status": "counted",
+    "count": "サイトマップ全1,570 URL（workshops 1,188、tutorials 179、tips 35、concepts 23、books 17、bonuses 13、その他）",
+    "method": "公式 sitemap-0.xml の <loc> を集計（server-sitemap.xml は0件）"
+   },
+   "mattpocock_com": {
+    "status": "counted",
+    "count": "記事0件（リンクハブ）",
+    "method": "トップページ取得とリンク確認。sitemap.xml は404"
+   },
+   "github": {
+    "status": "counted",
+    "count": "公開リポジトリ225件（本人170、fork 55、archived 4）。mattpocock/skills の SKILL.md は39件",
+    "method": "GitHub API（ユーザープロフィール、repos ページング全件、skills の Git Trees 再帰）"
+   },
+   "youtube": {
+    "status": "counted",
+    "count": "動画タブ144件（チャンネル ID: UCswG6FSbgZjbWtdf_hMLaow）",
+    "method": "チャンネルページ初期データ＋youtubei 継続取得で videoId の重複なし件数を集計。公式 RSS は直近15件"
+   },
+   "x": {
+    "status": "not_started",
+    "count": "未確認",
+    "method": "本工程では X の作業を行わない。ハンドルは GitHub プロフィールの twitter_username で確認"
+   },
+   "third_party_leads": {
+    "status": "registered",
+    "count": "格付け2の出演3件を情報源登録（Pragmatic Engineer、Unhandled Exception Podcast、Developer's Journey）",
+    "method": "検索で実在を確認。網羅的な棚卸しは未実施（oq-005）"
+   }
+  }
+ },
+ "next_chunks": [
+  "深掘り第1チャンク: AI Hero 記事とスキルカタログ、mattpocock/skills の精読（開始点: 2026-11-05）",
+  "深掘り第2チャンク: YouTube 一覧確定と主要動画の字幕・音声確認",
+  "深掘り第3チャンク: GitHub 主要リポジトリ README 精読、第三者出演の網羅的棚卸し",
+  "X 遡行の器づくり（開始点: 2026-11-12 の試行評価）"
+ ],
+ "open_caveats": [
+  "棚卸しの件数は公開ページとプラットフォームメタデータの実測であり、有料コース本文や非公開範囲を含まない",
+  "AI Hero のサイトマップと記事一覧ページの件数の一致は未照合（oq-002）",
+  "YouTube の Shorts／ライブ配信タブは未確認（oq-001）",
+  "X プロフィールの直接確認は未実施（oq-004）。X の遡行範囲は当面 2026 年分のみ",
+  "初回プッシュの Actions 結論は未確認。確認後に本ファイルとプロジェクト記録へ記録する"
+ ]
+}
