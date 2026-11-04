@@ -39,13 +39,18 @@ Matt Pocock（X: @mattpocockuk、GitHub: mattpocock、Total TypeScript の作者
 - `docs/timeline.md`: 時系列記録。記録形式の定義は同ファイル内にある
 - `docs/open-questions.md`: 未解決の問いの台帳
 - `docs/claims-audit.md`: 主張の監査（時系列から抽出した検証可能な主張と、裏付け状態の5分類）
+- `docs/x-sweep-procedure.md`: X 遡行調査の手順（正本。取得の共通規約の X チャンネル実装）
+- `docs/x-coverage.md`: X 調査の網羅状態（2026 年の月単位の確認状況）
+- `data/x-ledger.jsonl`: X の投稿・返信の台帳（1行1件。スキーマは共通規約と手順書が正）
+- `scripts/check_x_ledger.py`: X 台帳の検証スクリプト（必須項目・参照先・重複 id・2026 年の日付範囲を検証し、`--self-test` で故障ケースを確認する）
 - `docs/capture-conventions.md`: 取得の共通規約（単一の正）
 - `docs/non-x-inventory.md`: X 以外のチャンネルの棚卸し記録（件数・測定方法・測定日）
 - `docs/project-record.md`: このファイル（プロジェクトの正本記録）
 - `README.md`: 目的と構成、信頼性の格付けの定義（格付け定義の正は README。動画の特則を含む）
-- `data/`: データの置き場（チャンネル台帳 `*-ledger.jsonl` は深掘り調査の段階で起こす）
+- `data/`: データの置き場（チャンネル台帳 `*-ledger.jsonl` は深掘り調査の段階で起こす。`data/x-ledger.jsonl` は X 遡行基盤で作成済み）
 - `docs/`: ドキュメントの置き場（個別ファイルは上記の各項目）
 - `.scratch/survey-state.json`: 調査の状態ファイル（再開可能性の正。ローカル作業コピーとリポジトリの両方に置く）
+- `.scratch/x-sweep-state.json`: X 遡行の状態ファイル（進捗の正。ローカル作業コピーとリポジトリの両方に置く）
 - `.github/`: Dependabot 設定と CI ワークフロー（checks、release）
 - `scripts/`: 雛形由来の検証スクリプトとフック類
 - `AGENTS.md`: このリポジトリで作業するエージェントへの常駐命令
@@ -65,6 +70,7 @@ Matt Pocock（X: @mattpocockuk、GitHub: mattpocock、Total TypeScript の作者
 - 日付・時刻の規則は muse-workspace README「ファイル名と配置」が正であり、ここには複写しない
 - GitHub への反映は gh_api.py 経由のみ（CONNECTOR.md の手順とガードに従う）。コミットは Conventional Commits、要約と本文は日本語。プッシュはまとめて単一コミットを基本とする
 - 言語バンドルは使わない（ドキュメントとデータのみのプロジェクトのため）
+- X 遡行の手順は `docs/x-sweep-procedure.md` が正であり、進捗は `.scratch/x-sweep-state.json` で判定する（状態の要約は `.scratch/survey-state.json` の x_sweep 節にも揃える）
 - **進捗報告は調査対象の月が完了・統合された時点でのみ行い、その月の内容を中心に報告する。土台構築・棚卸し・細かな統合などの途中経過は報告しない。失敗・停止・ユーザーの判断が要る場合は即時報告の例外とする。規則の正本は ~/PROACTIVE_PREFERENCES.md の How 節（Pocock 調査の項目）。**
 
 ## 決定履歴
@@ -90,12 +96,13 @@ Matt Pocock（X: @mattpocockuk、GitHub: mattpocock、Total TypeScript の作者
 - X 以外の棚卸し（2026-11-04、docs/non-x-inventory.md）: AI Hero はサイトマップ全212 URL（単独記事・チュートリアル81、辞典項目71、スキル個別ページ31、変更履歴7、Sandcastle文書15等）、Total TypeScript はサイトマップ全1,570 URL（workshops 1,188、tutorials 179、tips 35等）、GitHub は公開リポジトリ225件（fork 55、archived 4。skills の SKILL.md は39件）、YouTube は動画タブ144件、mattpocock.com はリンクハブ（記事0件）であることを実測した。第三者の出演は格付け2の3件を手がかりとして登録した
 - 時系列記録と未解決の問いの器（docs/timeline.md に棚卸しのメタデータから確定した3項目、docs/open-questions.md に初期登録7件）
 - 調査の状態ファイル（.scratch/survey-state.json）
+- X 遡行の基盤（2026-11-04、Karpathy 調査と同型）: 手順書 docs/x-sweep-procedure.md（月単位で 2026 年 1 月から進める進め方、記録単位の5要素、制限表示時はその日で打ち切り状態ファイルへ記録する扱い、冪等な統合、まとめてプッシュ）、網羅表 docs/x-coverage.md（2026 年の月表をすべて未着手で初期化し、前提情報はプロフィール未確認である旨を明記）、台帳 data/x-ledger.jsonl（空）、検証スクリプト scripts/check_x_ledger.py（必須項目・参照先 links・重複 status ID・2026 年の日付範囲を検証。`--self-test` の故障ケース16件と空台帳の検証がローカルで合格）、状態ファイル .scratch/x-sweep-state.json（status: not_started、next_range は 2026 年 1 月分）と .scratch/survey-state.json の x_sweep 節
+- 追跡 Cron の配線（メインが作成し、2026-11-04 に保存済み定義を照合）: 月次確認 `matt-pocock-monthly-check`（毎月15日 19:20 JST）、X 前方キャッチアップ `matt-pocock-x-catchup`（3時間ごと。試行 2026-11-05〜2026-11-11）、試行評価 `matt-pocock-x-catchup-trial-evaluation`（runonce、2026-11-12 10:20 JST）
 
 ### 未実装
 
 - 本調査の深掘り（AI Hero 記事とスキルカタログの精読、skills リポジトリの精読、YouTube 動画の内容精査、GitHub 主要リポジトリの README 精読、第三者出演の網羅的な棚卸し、Total TypeScript の背景棚卸し）
-- X の 2026 年分の遡行調査の器（手順書・網羅表・台帳・検証スクリプト）と遡行そのもの
-- 前方キャッチアップ・月次確認の Cron 本体（メインがゴール配下で作成する。必要な Cron の id 候補は「次のアクション」に記録）
+- X の 2026 年分の遡行そのもの（器は構築済み。開始点は「次のアクション」のとおり基盤の検証完了直後）
 
 ## 次のアクション
 
@@ -103,15 +110,18 @@ Matt Pocock（X: @mattpocockuk、GitHub: mattpocock、Total TypeScript の作者
 - [ ] 深掘り第2チャンク: YouTube 動画タブ144件の一覧確定と台帳化（data/videos-ledger.jsonl）、主要動画の字幕・音声確認。開始点: 第1チャンクの完了時。oq-001（Shorts／ライブ）もここで確認する
 - [ ] 深掘り第3チャンク: GitHub 公開リポジトリ225件のうち主要リポジトリの README 精読と台帳化、第三者出演・登壇の網羅的な棚卸し（oq-005）。開始点: 第2チャンクの完了時
 - [ ] 背景チャンク: Total TypeScript のワークショップ内訳（oq-003）と経歴の背景確認（Vercel／XState 時代の格付け2資料）。開始点: 第1〜第3チャンクの完了時（主線より優先度を下げる）
-- [ ] X 遡行の器づくり: 手順書 docs/x-sweep-procedure.md、網羅表 docs/x-coverage.md、台帳 data/x-ledger.jsonl、検証スクリプトを Karpathy 調査と同型に起こし、X プロフィールの直接確認（oq-004）を行う。開始点: 2026-11-12 の前方キャッチアップ試行評価を発動点とする（試行で得た彼の投稿パターンの実測を手順に反映するため）
-- [ ] Cron の作成（メインがゴール配下で実施）: id 候補は月次確認 `matt-pocock-monthly-check` と X 前方キャッチアップ `matt-pocock-x-catchup`（3時間ごと、試行 2026-11-05〜2026-11-11、評価 2026-11-12）。月次確認の実施日時はメイン側の配線時に決める（未決。タン氏・Karpathy 氏は毎月15日 19:20 JST 前後）
+- [x] X 遡行の器づくり: 手順書 docs/x-sweep-procedure.md、網羅表 docs/x-coverage.md、台帳 data/x-ledger.jsonl、検証スクリプト scripts/check_x_ledger.py を Karpathy 調査と同型に構築した（2026-11-04）。X プロフィールの直接確認（oq-004）は本工程では X の作業を行わないため切り離し、2026 年 1 月分の走査開始時の工程とした（Karpathy 調査で基盤構築と同時に行われた点との差異）
+- [ ] X 遡行の開始: docs/x-sweep-procedure.md に従い、2026 年 1 月分から月単位で遡行する。開始点: 本基盤の検証（プッシュ後の Actions 成功確認）が完了したら直ちに開始し、日付は待たない（先行する登録にあった「2026-11-12 の試行評価を発動点とする」は、開始を遅らせないため本基盤の記録で置き換える。試行の実測は必要があれば手順の改訂として後から反映する）。開始の最初の工程で X プロフィールの直接確認（oq-004）を行う。進捗報告は月の完了・統合時点のみ（失敗・停止・判断事項は即時）
+- [x] Cron の作成（メインがゴール配下で実施、2026-11-04 に保存済み定義を照合）: 月次確認 `matt-pocock-monthly-check`（毎月15日 19:20 JST）、X 前方キャッチアップ `matt-pocock-x-catchup`（3時間ごと、試行 2026-11-05〜2026-11-11）、試行評価 `matt-pocock-x-catchup-trial-evaluation`（2026-11-12 10:20 JST に1回）
+- [ ] 前方キャッチアップ試行の評価フォロー: Cron `matt-pocock-x-catchup-trial-evaluation`（2026-11-12）の評価結果を受けて、継続／間隔変更／停止の判断と、必要があれば手順書への反映をメインが行う。開始点: 2026-11-12 の評価実施時
 - [ ] 監査スクリプト（muse-workspace の audit-repos.py）での構成確認は週次監査に委ねる。個別には次回プッシュ時に CI の結論で確認する
 
 ## 課題・問題
 
-- open_caveats: (1) 棚卸しの件数は公開ページとプラットフォームメタデータの実測であり、有料コースの本文や非公開範囲は含まない。(2) AI Hero のサイトマップと記事一覧ページの件数の一致は未照合（oq-002）。(3) YouTube の Shorts／ライブ配信タブは未確認（oq-001）。(4) X プロフィールの直接確認は未実施（oq-004）。(5) 記録コミットの Actions 結論は、その性質上そのコミット自身の記録には含められないため、状態ファイルと次の記録更新に同梱して追う（初回プッシュの結論は進捗の手順6確認行に記録済み）。
+- open_caveats: (1) 棚卸しの件数は公開ページとプラットフォームメタデータの実測であり、有料コースの本文や非公開範囲は含まない。(2) AI Hero のサイトマップと記事一覧ページの件数の一致は未照合（oq-002）。(3) YouTube の Shorts／ライブ配信タブは未確認（oq-001）。(4) X プロフィールの直接確認は未実施（oq-004）。(5) 記録コミットの Actions 結論は、その性質上そのコミット自身の記録には含められないため、状態ファイルと次の記録更新に同梱して追う（初回プッシュの結論は進捗の手順6確認行に記録済み）。(6) X 遡行基盤の構築では X の作業を行っていないため、Karpathy 調査の基盤で同時に行われた X プロフィールの直接確認は未実施のままである（oq-004。2026 年 1 月分の走査開始時に行う）。(7) 前方キャッチアップ試行（2026-11-05〜2026-11-11）の評価は 2026-11-12 であり、試行で得る投稿パターンの実測は X 調査手順へ未反映である（必要があれば評価後に改訂する。1 月分の開始は評価を待たない）。
 
 ## 進捗
 
+- 2026-11-04: X 遡行の基盤を構築した。Karpathy 調査と同型に、手順書 docs/x-sweep-procedure.md（対象は 2026 年分のみ。台帳スキーマと記録単位の5要素、リンク先の必須記録、ペースと制限表示時の打ち切り＝その日は止めて状態ファイルへ記録、冪等な統合とまとめてプッシュ、プッシュ後の Actions 確認、進捗報告は月ごととする規則を含む）、網羅表 docs/x-coverage.md（2026 年の月別表を未着手で初期化。前提情報はプロフィール未確認と明記）、台帳 data/x-ledger.jsonl（空）、検証スクリプト scripts/check_x_ledger.py（共通エンジンに 2026 年の日付範囲チェックと `--self-test` の故障ケース16件を追加。空台帳の検証と自己テストはローカルで合格）、状態ファイル .scratch/x-sweep-state.json（status: not_started、次は 2026 年 1 月分）と .scratch/survey-state.json の x_sweep 節を新設した。あわせて、メインが配線した Cron 3件（matt-pocock-monthly-check、matt-pocock-x-catchup、matt-pocock-x-catchup-trial-evaluation）の id とスケジュールを保存済み定義で照合して記録した。本工程では X の作業は行っていない（プロフィールの直接確認 oq-004 は 1 月分の開始時）。Actions の結論はプッシュ後に確認し、状態ファイルと次の記録更新に同梱する（open_caveats）。
 - 2026-11-04: 手順6の確認（土台構築プッシュ）。土台の単一コミット 7d26711c をプッシュし、対象10ファイルのリモートとのバイト一致を確認した。Actions の結論: 7d26711c は checks success（run 41823712381）、release も success（run 41823712210）。発行コミット f8e2943c（chore(release): v0.1.0 を発行）が main 先端となり、タグ v0.1.0 が同コミットを指すことを API で照合した（発行コミット自体は Actions のプッシュのためワークフローは発動せず、run は0件）。この確認行を含む記録コミットの Actions 結論は、状態ファイル（.scratch/survey-state.json）と次回記録更新に記録する。
 - 2026-11-04: 土台構築（第1チャンク）を実施した。create-from-template で private リポジトリを生成し（生成コミットは雛形 v2.5.0 のツリー）、セキュリティ設定2件（vulnerability-alerts、automated-security-fixes）は PUT で 204 を確認した。プロジェクト文書（README、AGENTS.md、data/sources.json、docs/project-record.md、docs/timeline.md、docs/open-questions.md、docs/capture-conventions.md、docs/claims-audit.md、docs/non-x-inventory.md、状態ファイル）を単一コミットで反映する。X 以外の棚卸し実測: AI Hero サイトマップ 212 URL、Total TypeScript サイトマップ 1,570 URL、GitHub 公開リポジトリ 225 件（skills の SKILL.md 39 件を Git Trees API で実測）、YouTube 動画タブ 144 件（youtubei 継続取得で実測）、mattpocock.com はリンクハブ。情報源は初版15件を登録した。Actions の結論はプッシュ後に確認し、次の記録更新に同梱する（open_caveats）。

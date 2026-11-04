@@ -14,7 +14,9 @@
    "3": 0
   },
   "actions": "土台コミット 7d26711c: checks success（run 41823712381）、release success（run 41823712210）。発行コミット f8e2943c（v0.1.0）が main 先端、タグ v0.1.0 は同コミットを指す（API 照合済み）。発行コミットの run は0件（Actions のプッシュはワークフローを発動しないため）",
-  "head_after_foundation": "f8e2943ca79a9eac0aca8668db70925f428f9721"
+  "head_after_foundation": "f8e2943ca79a9eac0aca8668db70925f428f9721",
+  "record_commit_actions": "記録コミット d96d73f2: checks success（run 41823944779）、release success（run 41823944827）。発行コミット b5bef2c6（v0.1.1）が main 先端、タグ v0.1.1 は同コミットを指す（2026-11-04 に API 照合済み。ローカル写しにのみ記録し、リポジトリ側へは次の記録更新で同梱する）",
+  "head_after_record": "b5bef2c64d2c3e131efe8909d7b0b6d957f43877"
  },
  "inventory": {
   "status": "done",
@@ -58,17 +60,36 @@
    }
   }
  },
+ "x_sweep": {
+  "status": "not_started",
+  "scope": "2026-01-01〜2026-12-31（Asia/Tokyo）の @mattpocockuk の投稿・返信（当面は2026年分のみ。ユーザー決定 2026-11-04）",
+  "current_month": null,
+  "procedure": "docs/x-sweep-procedure.md",
+  "coverage": "docs/x-coverage.md（2026年の月表をすべて未着手で初期化）",
+  "ledger": "data/x-ledger.jsonl（空で作成済み）",
+  "checker": "scripts/check_x_ledger.py（必須項目・links・重複 id・2026年の日付範囲を検証。--self-test で故障ケース16件を確認）",
+  "state_file": ".scratch/x-sweep-state.json（進捗の正はこちら。status: not_started、next_range は2026年1月分）",
+  "infrastructure_built_on": "2026-11-04",
+  "start_point": "基盤の検証（プッシュ後の Actions 成功確認）完了直後に2026年1月分から開始する。日付は待たない",
+  "actions": "未確認（本基盤のプッシュ後に記録する）",
+  "open_caveats": [
+   "X プロフィールの直接確認は未実施（oq-004）。本基盤の構築では X の作業を行わないため、Karpathy 調査で基盤構築と同時に行われたプロフィール確認は、本プロジェクトでは2026年1月分の走査開始時に行う",
+   "前方キャッチアップ試行（2026-11-05〜2026-11-11）の評価は2026-11-12。試行で得た投稿パターンの実測は必要があれば手順書の改訂として反映する（1月分の開始は試行評価を待たない）"
+  ]
+ },
  "next_chunks": [
   "深掘り第1チャンク: AI Hero 記事とスキルカタログ、mattpocock/skills の精読（開始点: 2026-11-05）",
   "深掘り第2チャンク: YouTube 一覧確定と主要動画の字幕・音声確認",
   "深掘り第3チャンク: GitHub 主要リポジトリ README 精読、第三者出演の網羅的棚卸し",
-  "X 遡行の器づくり（開始点: 2026-11-12 の試行評価）"
+  "X 遡行: 2026年1月分から月単位（開始点: X 遡行基盤の検証完了直後。開始時にプロフィール直接確認 oq-004 を行う）"
  ],
  "open_caveats": [
   "棚卸しの件数は公開ページとプラットフォームメタデータの実測であり、有料コース本文や非公開範囲を含まない",
   "AI Hero のサイトマップと記事一覧ページの件数の一致は未照合（oq-002）",
   "YouTube の Shorts／ライブ配信タブは未確認（oq-001）",
   "X プロフィールの直接確認は未実施（oq-004）。X の遡行範囲は当面 2026 年分のみ",
-  "記録コミット（手順6確認行）の Actions 結論は状態ファイルのローカル写しと次の記録更新に同梱して追う"
+  "記録コミット（手順6確認行）の Actions 結論は状態ファイルのローカル写しと次の記録更新に同梱して追う",
+  "X 遡行基盤の構築では X の作業を行っていないため、プロフィールの直接確認（oq-004）は2026年1月分の走査開始時に行う（Karpathy 調査の基盤構築との差異）",
+  "前方キャッチアップ試行の評価（2026-11-12）の結果は、必要があれば X 調査手順の改訂として反映する。2026年1月分の開始は試行評価を待たない"
  ]
 }

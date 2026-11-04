@@ -47,7 +47,7 @@
 
 | チャンネル | 記録単位 | 台帳 | 手順 |
 | --- | --- | --- | --- |
-| X（@mattpocockuk） | 投稿・返信 | `data/x-ledger.jsonl` | X 調査の手順書（X チャンクで起こす。当面の遡行範囲は 2026 年分のみ） |
+| X（@mattpocockuk） | 投稿・返信 | `data/x-ledger.jsonl` | `docs/x-sweep-procedure.md`（当面の遡行範囲は 2026 年分のみ） |
 | AI Hero（aihero.dev） | 記事・コース・スキルページ | `data/web-ledger.jsonl` | この規約 |
 | Total TypeScript | ページ・記事 | `data/web-ledger.jsonl` | この規約（背景扱い。優先度は AI 側より下げる） |
 | GitHub（mattpocock） | リポジトリ・成果物 | `data/github-ledger.jsonl` | この規約 |
@@ -57,6 +57,6 @@
 
 ## 検証（ゲート）
 
-- 台帳を作ったら、検証スクリプト（ローレン・タン調査／Karpathy 調査の `scripts/check_x_ledger.py` を共通の検証エンジンとして使う形）をこのプロジェクトにも導入し、統合前に通す（導入は深掘り調査の最初のチャンクの作業に含める）。
+- 台帳を作ったら、検証スクリプトで統合前に通す。本プロジェクトの検証スクリプトは `scripts/check_x_ledger.py`（ローレン・タン調査／Karpathy 調査と共通の検証エンジンを導入し、2026 年の日付範囲チェックと `--self-test` の故障ケースを追加したもの。2026-11-04 の X 遡行基盤で導入済み）。
 - id の形式はチャンネルごとに異なる。URL やスラッグを id にする台帳では `--id-any` を付けて実行する。一意性は常に要求される。
 - 主張の監査で「本人申告のみ」の分類が続く場合は、裏付けが弱いという記録で済ませず、取得設計に欠落がある可能性を疑い、棚卸しの対象とする。
