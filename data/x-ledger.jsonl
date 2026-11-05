@@ -688,3 +688,5 @@
 {"id": "2038934228826464378", "date": "2026-03-31", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
 {"id": "2038976107978904007", "date": "2026-03-31", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
 {"id": "2118251972608336351", "date": "2026-11-05", "kind": "reply", "substantive": true, "source_id": "x-crap-verifiability-only-useful-2026-11-05", "gist": "@satmca110 への返信。CRAP は検証可能性（カバレッジ）と可読性（循環的複雑度）を混ぜたものだが、有用なのは検証可能性の部分だけだという立場。", "links": []}
+{"id": "2118291535267508678", "date": "2026-11-05", "kind": "post", "substantive": true, "source_id": "x-grilling-changed-my-brain-2026-11-05", "gist": "grilling（尋問・議論）が自分の脳にどう影響したかについての雑感。共通理解に至るのは難しく、練習になるので大きな利点だろうと述べた", "links": []}
+{"id": "2118297332383191142", "date": "2026-11-05", "kind": "reply", "substantive": true, "source_id": "x-abstractions-token-efficiency-reliability-2026-11-05", "gist": "@MoiTrades の「The best abstraction is no abstraction」への返信。抽象化はトークン効率と信頼性のために依然として非常に重要だと述べた", "links": []}

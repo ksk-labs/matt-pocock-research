@@ -1131,3 +1131,23 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 - 内容の裏付け: 対象外（発言の存在自体が主題）
 - 主張の状態: 新規
 - メモ: 参照先: https://x.com/mattpocockuk/status/2118251972608336351。循環的複雑度への評価はソフトウェア品質の議論と関連するが、継続は後の発言で確認する。
+
+### 2026-11-05: grilling が脳に与えた影響について述べた
+
+- 要約: grilling（尋問・議論）が自分の脳にどう影響したかについての雑感を投稿した。共通理解に至るのは難しく、練習になるので大きな利点だろうと述べた。
+- 原文引用: "I sometimes wonder how grilling has changed my brain / Probably a huge benefit - being able to reach a shared understanding about a topic is hard, and practice is good"（2026-11-05 19:37 JST の投稿。個別ページで全文を確認）
+- 情報源: x-grilling-changed-my-brain-2026-11-05
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-05 の前方キャッチアップ）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2118291535267508678。grilling は毎日使うスキル /grill-me（#106）や、計画を読むのをやめた（設計概念と grilling。#50）の文脈と関連する。
+
+### 2026-11-05: 抽象化はトークン効率と信頼性のために依然として重要だと述べた
+
+- 要約: @MoiTrades の「The best abstraction is no abstraction」への返信で、抽象化はトークン効率と信頼性のために依然として非常に重要だと述べた。
+- 原文引用: "@MoiTrades Because abstractions are still incredibly important for token efficiency and reliability"（2026-11-05 20:00 JST の返信。個別ページで全文を確認）
+- 情報源: x-abstractions-token-efficiency-reliability-2026-11-05
+- 出所の確かさ: 高（本人の返信をログイン済みブラウザで直接確認、2026-11-05 の前方キャッチアップ）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2118297332383191142。抽象化の価値をめぐる立場であり、深いモジュールとインターフェースの議論（#70 ほか）と関連する。
