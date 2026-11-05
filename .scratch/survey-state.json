@@ -1,103 +1,146 @@
 {
- "foundation": {
-  "actions": "土台コミット 7d26711c: checks success（run 41823712381）、release success（run 41823712210）。発行コミット f8e2943c（v0.1.0）が main 先端、タグ v0.1.0 は同コミットを指す（API 照合済み）。発行コミットの run は0件（Actions のプッシュはワークフローを発動しないため）",
-  "created_via": "create-from-template (muse-template v2.5.0)",
-  "head_after_foundation": "f8e2943ca79a9eac0aca8668db70925f428f9721",
-  "head_after_record": "b5bef2c64d2c3e131efe8909d7b0b6d957f43877",
-  "private": true,
-  "record_commit_actions": "記録コミット d96d73f2: checks success（run 41823944779）、release success（run 41823944827）。発行コミット b5bef2c6（v0.1.1）が main 先端、タグ v0.1.1 は同コミットを指す（2026-11-04 に API 照合済み。ローカル写しにのみ記録し、リポジトリ側へは次の記録更新で同梱する）",
-  "repo": "ksk-muse-bot/matt-pocock-research",
-  "security_settings": "vulnerability-alerts と automated-security-fixes を PUT で有効化し 204 を確認（2026-11-04）",
-  "sources_by_grade": {
-   "1": 12,
-   "2": 3,
-   "3": 0
+  "foundation": {
+    "actions": "土台コミット 7d26711c: checks success（run 41823712381）、release success（run 41823712210）。発行コミット f8e2943c（v0.1.0）が main 先端、タグ v0.1.0 は同コミットを指す（API 照合済み）。発行コミットの run は0件（Actions のプッシュはワークフローを発動しないため）",
+    "created_via": "create-from-template (muse-template v2.5.0)",
+    "head_after_foundation": "f8e2943ca79a9eac0aca8668db70925f428f9721",
+    "head_after_record": "b5bef2c64d2c3e131efe8909d7b0b6d957f43877",
+    "private": true,
+    "record_commit_actions": "記録コミット d96d73f2: checks success（run 41823944779）、release success（run 41823944827）。発行コミット b5bef2c6（v0.1.1）が main 先端、タグ v0.1.1 は同コミットを指す（2026-11-04 に API 照合済み。ローカル写しにのみ記録し、リポジトリ側へは次の記録更新で同梱する）",
+    "repo": "ksk-muse-bot/matt-pocock-research",
+    "security_settings": "vulnerability-alerts と automated-security-fixes を PUT で有効化し 204 を確認（2026-11-04）",
+    "sources_by_grade": {
+      "1": 12,
+      "2": 3,
+      "3": 0
+    },
+    "sources_count": 15,
+    "status": "done"
   },
-  "sources_count": 15,
-  "status": "done"
- },
- "inventory": {
-  "channels": {
-   "aihero": {
-    "count": "サイトマップ全212 URL（単独記事・チュートリアル81、辞典項目71、スキル個別ページ31、スキル変更履歴7、Sandcastle文書15、ワークショップ関連3、その他索引等）",
-    "method": "公式 sitemap.xml の <loc> を集計",
-    "status": "counted"
-   },
-   "github": {
-    "count": "公開リポジトリ225件（本人170、fork 55、archived 4）。mattpocock/skills の SKILL.md は39件",
-    "method": "GitHub API（ユーザープロフィール、repos ページング全件、skills の Git Trees 再帰）",
-    "status": "counted"
-   },
-   "mattpocock_com": {
-    "count": "記事0件（リンクハブ）",
-    "method": "トップページ取得とリンク確認。sitemap.xml は404",
-    "status": "counted"
-   },
-   "third_party_leads": {
-    "count": "格付け2の出演3件を情報源登録（Pragmatic Engineer、Unhandled Exception Podcast、Developer's Journey）",
-    "method": "検索で実在を確認。網羅的な棚卸しは未実施（oq-005）",
-    "status": "registered"
-   },
-   "totaltypescript": {
-    "count": "サイトマップ全1,570 URL（workshops 1,188、tutorials 179、tips 35、concepts 23、books 17、bonuses 13、その他）",
-    "method": "公式 sitemap-0.xml の <loc> を集計（server-sitemap.xml は0件）",
-    "status": "counted"
-   },
-   "x": {
-    "count": "プロフィール直接確認済み（2026-11-04）: 表示名 Matt Pocock（認証バッジあり）、bio『I teach devs for a living. Author of Total TypeScript and AI Hero. Ex-@vercel. Used to be a voice coach.』、場所 Oxford, England、ウェブサイト aihero.dev、2011年8月参加、フォロー中 816。フォロワー数と総ポスト数の正確な整数は通常画面では確認できず、概数表示のみで記録する（oq-008 は 2026-11-05 に決着。2026-11-05 時点の表示はフォロワー 38.5万、ポスト 3.7万、フォロー中 816）。固定投稿（2026-10-29 の新コホート告知）を情報源登録し、カードリンクの完全 URL も 2026-11-05 に確定した。2026年1月分の遡行は再開済みで、完全確定7件を台帳へ統合した（継続中）",
-    "method": "ログイン済みブラウザ（@muse_ksk セッション、読み取り専用）でプロフィールを直接確認し、検索で1月分を走査した（2026-11-04 に2回実施）。2回目に X の検索障害で中断した。2026-11-05 の再開実行（12:47〜12:51）で検索の回復を確認し、個別ページで確定した7件を統合した。進捗の正は .scratch/x-sweep-state.json",
-    "status": "partial"
-   },
-   "youtube": {
-    "count": "動画タブ144件（チャンネル ID: UCswG6FSbgZjbWtdf_hMLaow）",
-    "method": "チャンネルページ初期データ＋youtubei 継続取得で videoId の重複なし件数を集計。公式 RSS は直近15件",
-    "status": "counted"
-   }
+  "inventory": {
+    "channels": {
+      "aihero": {
+        "count": "サイトマップ全212 URL（単独記事・チュートリアル81、辞典項目71、スキル個別ページ31、スキル変更履歴7、Sandcastle文書15、ワークショップ関連3、その他索引等）",
+        "method": "公式 sitemap.xml の <loc> を集計",
+        "status": "counted"
+      },
+      "github": {
+        "count": "公開リポジトリ225件（本人170、fork 55、archived 4）。mattpocock/skills の SKILL.md は39件",
+        "method": "GitHub API（ユーザープロフィール、repos ページング全件、skills の Git Trees 再帰）",
+        "status": "counted"
+      },
+      "mattpocock_com": {
+        "count": "記事0件（リンクハブ）",
+        "method": "トップページ取得とリンク確認。sitemap.xml は404",
+        "status": "counted"
+      },
+      "third_party_leads": {
+        "count": "格付け2の出演3件を情報源登録（Pragmatic Engineer、Unhandled Exception Podcast、Developer's Journey）",
+        "method": "検索で実在を確認。網羅的な棚卸しは未実施（oq-005）",
+        "status": "registered"
+      },
+      "totaltypescript": {
+        "count": "サイトマップ全1,570 URL（workshops 1,188、tutorials 179、tips 35、concepts 23、books 17、bonuses 13、その他）",
+        "method": "公式 sitemap-0.xml の <loc> を集計（server-sitemap.xml は0件）",
+        "status": "counted"
+      },
+      "x": {
+        "count": "プロフィール直接確認済み（2026-11-04）: 表示名 Matt Pocock（認証バッジあり）、bio『I teach devs for a living. Author of Total TypeScript and AI Hero. Ex-@vercel. Used to be a voice coach.』、場所 Oxford, England、ウェブサイト aihero.dev、2011年8月参加、フォロー中 816。フォロワー数と総ポスト数の正確な整数は通常画面では確認できず、概数表示のみで記録する（oq-008 は 2026-11-05 に決着。2026-11-05 時点の表示はフォロワー 38.5万、ポスト 3.7万、フォロー中 816）。固定投稿（2026-10-29 の新コホート告知）を情報源登録し、カードリンクの完全 URL も 2026-11-05 に確定した。2026年1月分の遡行は再開済みで、完全確定7件を台帳へ統合した（継続中）",
+        "method": "ログイン済みブラウザ（@muse_ksk セッション、読み取り専用）でプロフィールを直接確認し、検索で1月分を走査した（2026-11-04 に2回実施）。2回目に X の検索障害で中断した。2026-11-05 の再開実行（12:47〜12:51）で検索の回復を確認し、個別ページで確定した7件を統合した。進捗の正は .scratch/x-sweep-state.json",
+        "status": "partial"
+      },
+      "youtube": {
+        "count": "動画タブ144件（チャンネル ID: UCswG6FSbgZjbWtdf_hMLaow）",
+        "method": "チャンネルページ初期データ＋youtubei 継続取得で videoId の重複なし件数を集計。公式 RSS は直近15件",
+        "status": "counted"
+      }
+    },
+    "measured_on": "2026-11-04",
+    "record": "docs/non-x-inventory.md",
+    "status": "done"
   },
-  "measured_on": "2026-11-04",
-  "record": "docs/non-x-inventory.md",
-  "status": "done"
- },
- "next_chunks": [
-  "深掘り第1チャンク: AI Hero 記事とスキルカタログ、mattpocock/skills の精読（開始点: 2026-11-05）",
-  "深掘り第2チャンク: YouTube 一覧確定と主要動画の字幕・音声確認",
-  "深掘り第3チャンク: GitHub 主要リポジトリ README 精読、第三者出演の網羅的棚卸し",
-  "X 遡行: 2026 年 1 月分を再開済み（完全確定7件を台帳へ統合。残作業は日別検索が未実施の日の取得、1月22〜30日の取り直し、1月31日の境界確定であり、定期実行 matt-pocock-x-sweep-jan-retry（2026-11-05 21:20 JST）が継続する）"
- ],
- "open_caveats": [
-  "棚卸しの件数は公開ページとプラットフォームメタデータの実測であり、有料コース本文や非公開範囲を含まない",
-  "AI Hero のサイトマップと記事一覧ページの件数の一致は未照合（oq-002）",
-  "YouTube の Shorts／ライブ配信タブは未確認（oq-001）",
-  "X プロフィールは直接確認済み（2026-11-04、oq-004 を解決）。oq-008 は 2026-11-05 に決着した（固定投稿のカードリンクの完全 URL を確定。フォロワー数・総ポスト数の正確な整数は X の通常画面では確認できず、概数表示のみで記録する）。X の遡行範囲は当面 2026 年分のみ",
-  "記録コミット（手順6確認行）の Actions 結論は状態ファイルのローカル写しと次の記録更新に同梱して追う",
-  "2026年1月分の遡行は X の検索障害で中断したが（2026-11-04）、2026-11-05 に再開して検索の回復を確認し、完全確定7件を台帳へ統合した。残作業（日別検索が未実施の日の取得、1月22〜30日の取り直し、1月31日の境界確定）の継続は定期実行 matt-pocock-x-sweep-jan-retry（2026-11-05 21:20 JST）が担う",
-  "前方キャッチアップ試行の評価（2026-11-12）の結果は、必要があれば X 調査手順の改訂として反映する。2026年1月分の開始は試行評価を待たない"
- ],
- "project": "matt-pocock-research",
- "updated_on": "2026-11-05",
- "x_sweep": {
-  "actions": "基盤コミット 25f7bc51: checks success（run 41824947157）、release success（run 41824947055）。発行コミット 2707ba9f（v0.2.0）が main 先端、タグ v0.2.0 は同コミットを指す（2026-11-04 に API 照合済み）。対象8ファイルのリモートとのバイト一致も確認済み",
-  "attempts": 3,
-  "checker": "scripts/check_x_ledger.py（必須項目・links・重複 id・2026年の日付範囲を検証。--self-test で故障ケース16件を確認）",
-  "coverage": "docs/x-coverage.md（2026年の月表をすべて未着手で初期化）",
-  "current_month": null,
-  "infrastructure_built_on": "2026-11-04",
-  "integration_commit_actions": "統合コミット 8212994b: checks success（run 41827240248）、release success（run 41827240188）。発行コミット 6d4e79f8（chore(release): v0.2.2 を発行）が main 先端、タグ v0.2.2 は同コミットを指す（2026-11-04 に API 照合済み。対象7ファイルのリモートとのバイト一致も確認済み）。この結論は 2026-11-05 の記録更新でリポジトリ側へ同梱した",
-  "january_progress": "2026-11-04 に主検索で1月15日分の一部と1月22〜30日分をバッチ単位で目視し、1月1日クエリで約39件を確認したが、X の検索障害で中断した。2026-11-05 の再開実行（12:47〜12:51）で検索の回復を確認し、個別ページで完全確定した7件（1月1〜2日、15日。うち実質的5件を情報源登録）を台帳へ統合した。あわせて 2026-11-04 の証拠メモ由来の ID 対応付け（本文・返信先）の誤りを訂正した（旧対応付けは破棄）。部分取得の ID（時刻未取得）は .scratch/x-sweep-state.json に記録した。残り: 日別検索が未実施の日（1月4、6、7〜14、17〜21日）、1月22〜30日の日別検索での取り直し、1月31日の日本時間合計の確定、短文返信の個別 ID 取得",
-  "last_failure": "2026-11-04 の2回目の実行（21:03〜21:07 JST、実測）で、X の検索がすべてのクエリ種別（日別・キーワード分割・広期間・フレーズ検索）でページ内エラーを返し続け、再読み込み・再試行・60秒の冷却でも復旧しなかった。プロフィール画面は読み込めた。ログインウォール・レート制限の明示・ボットチェック・CAPTCHA は無し。原因は未確認",
-  "ledger": "data/x-ledger.jsonl（空で作成済み）",
-  "next_retry": "2026-11-05 12:47 の再開実行で検索の回復を確認し、確定7件を統合した。残作業の継続は定期実行 matt-pocock-x-sweep-jan-retry（2026-11-05 21:20 JST）が担う",
-  "open_caveats": [
-   "X プロフィールの直接確認は実施済み（2026-11-04、oq-004 を解決）。oq-008 は 2026-11-05 に決着した（固定投稿リンクの完全 URL を確定。フォロワー数・総ポスト数は通常画面で確認できず概数表示のみ）",
-   "2026年1月分の遡行は 2026-11-05 に再開し、完全確定7件を台帳へ統合した。日別検索が未実施の日と1月22〜30日の取り直し、1月31日の境界確定が残り、継続は matt-pocock-x-sweep-jan-retry（2026-11-05 21:20 JST）が担う",
-   "前方キャッチアップ試行（2026-11-05〜2026-11-11）の評価は2026-11-12。試行で得た投稿パターンの実測は必要があれば手順書の改訂として反映する（1月分の開始は試行評価を待たない）"
+  "next_chunks": [
+    "深掘り第1チャンク: 完了（2026-11-05。記録は docs/deep-aihero-skills.md ほか4ファイル、コミット 5b0a9ae8 と修正 cbd542f4）",
+    "深掘り第2チャンク: YouTube 一覧確定と主要動画の字幕・音声確認",
+    "深掘り第3チャンク: GitHub 主要リポジトリ README 精読、第三者出演の網羅的棚卸し",
+    "X 遡行: 2026 年 1 月分を再開済み（完全確定7件を台帳へ統合。残作業は日別検索が未実施の日の取得、1月22〜30日の取り直し、1月31日の境界確定であり、定期実行 matt-pocock-x-sweep-jan-retry（2026-11-05 21:20 JST）が継続する）"
   ],
-  "procedure": "docs/x-sweep-procedure.md",
-  "profile_direct_confirmed": "実施済み（2026-11-04、oq-004 を解決。残る留保は oq-008）",
-  "record_commit_actions": "記録コミット 9a15e8f3: checks success（run 41825109286）、release success（run 41825109311）。発行コミット fae3c923（v0.2.1）が main 先端、タグ v0.2.1 は同コミットを指す（2026-11-04 に API 照合済み。ローカル写しにのみ記録し、リポジトリ側へは次の記録更新で同梱する）",
-  "scope": "2026-01-01〜2026-12-31（Asia/Tokyo）の @mattpocockuk の投稿・返信（当面は2026年分のみ。ユーザー決定 2026-11-04）",
-  "start_point": "基盤の検証（プッシュ後の Actions 成功確認）完了直後に2026年1月分から開始する。日付は待たない",
-  "state_file": ".scratch/x-sweep-state.json（進捗の正はこちら。status: partial_interrupted、next_range は2026年1月分（継続中））",
-  "status": "partial_interrupted"
- }
+  "open_caveats": [
+    "棚卸しの件数は公開ページとプラットフォームメタデータの実測であり、有料コース本文や非公開範囲を含まない",
+    "AI Hero の記事一覧とサイトマップの照合は 2026-11-05 に完了した（oq-002 解決。不一致であり、/posts は記事以外を含む直近の掲載）。残る未確認は oq-009（/posts の全掲載件数、サイトマップ外ページとレッスン URL の総数）と oq-010（ニュースレターの頻度と Discord の内部）",
+    "YouTube の Shorts／ライブ配信タブは未確認（oq-001）",
+    "X プロフィールは直接確認済み（2026-11-04、oq-004 を解決）。oq-008 は 2026-11-05 に決着した（固定投稿のカードリンクの完全 URL を確定。フォロワー数・総ポスト数の正確な整数は X の通常画面では確認できず、概数表示のみで記録する）。X の遡行範囲は当面 2026 年分のみ",
+    "記録コミット（手順6確認行）の Actions 結論は状態ファイルのローカル写しと次の記録更新に同梱して追う",
+    "2026年1月分の遡行は X の検索障害で中断したが（2026-11-04）、2026-11-05 に再開して検索の回復を確認し、確定29件を台帳へ統合した（実質的16件を情報源登録）。残作業（日別検索が未実施の日の取得、1月22〜30日の取り直し、1月31日の境界確定、短文返信の個別 ID 取得）の継続は定期実行 matt-pocock-x-sweep-jan-retry（2026-11-05 21:20 JST）が担う",
+    "前方キャッチアップ試行の評価（2026-11-12）の結果は、必要があれば X 調査手順の改訂として反映する。2026年1月分の開始は試行評価を待たない"
+  ],
+  "project": "matt-pocock-research",
+  "updated_on": "2026-11-05",
+  "x_sweep": {
+    "actions": "基盤コミット 25f7bc51: checks success（run 41824947157）、release success（run 41824947055）。発行コミット 2707ba9f（v0.2.0）が main 先端、タグ v0.2.0 は同コミットを指す（2026-11-04 に API 照合済み）。対象8ファイルのリモートとのバイト一致も確認済み",
+    "attempts": 3,
+    "checker": "scripts/check_x_ledger.py（必須項目・links・重複 id・2026年の日付範囲を検証。--self-test で故障ケース16件を確認）",
+    "coverage": "docs/x-coverage.md（2026年の月表をすべて未着手で初期化）",
+    "current_month": null,
+    "infrastructure_built_on": "2026-11-04",
+    "integration_commit_actions": "統合コミット 8212994b: checks success（run 41827240248）、release success（run 41827240188）。発行コミット 6d4e79f8（chore(release): v0.2.2 を発行）が main 先端、タグ v0.2.2 は同コミットを指す（2026-11-04 に API 照合済み。対象7ファイルのリモートとのバイト一致も確認済み）。この結論は 2026-11-05 の記録更新でリポジトリ側へ同梱した。統合コミット 0c9c88a9（X 遡行 1 月分の確定7件）: checks success（run 41965137652）、release success（run 41965137744）。発行コミット 8c79c480（v0.2.6）が main 先端、タグ v0.2.6 は同コミットを指す（2026-11-05 に API 照合済み）。この結論は 2026-11-05 の統合バッチ2でリポジトリ側へ同梱した",
+    "integration_pending_bundle": "統合バッチ2（2026-11-05）のコミットの Actions 結論はプッシュ後に確認し、ローカル写しにのみ記録して、リポジトリ側へは次の記録更新で同梱する",
+    "january_progress": "2026-11-04 に主検索で1月15日分の一部と1月22〜30日分をバッチ単位で目視し、1月1日クエリで約39件を確認したが、X の検索障害で中断した。2026-11-05 の再開実行（12:47〜12:51）で検索の回復を確認し、個別ページで完全確定した7件（1月1〜2日、15日。うち実質的5件を情報源登録）を台帳へ統合した。あわせて 2026-11-04 の証拠メモ由来の ID 対応付け（本文・返信先）の誤りを訂正した（旧対応付けは破棄）。部分取得の ID（時刻未取得）は .scratch/x-sweep-state.json に記録した。残り: 日別検索が未実施の日（1月4、6、7〜14、17〜21日）、1月22〜30日の日別検索での取り直し、1月31日の日本時間合計の確定、短文返信の個別 ID 取得。同日の統合バッチ2で、第3・第4パス（12:52〜13:03）の確定分を追加統合した: 個別ページで完全確定した13件（1月7〜14日、23日）と、ID 確認済みで表示日ベースの9件（1月4・5日）を台帳へ追加し（台帳の 1 月分は計29件、実質的16件を情報源登録）、時系列に6項目、主張監査に5件（#17〜#21）を追加した。あわせて第三者出演の確認済み24件を情報源へ登録した（oq-005 の統合完了。情報源は計158件）。第1パスの一覧抽出には言い換え・混同が含まれていたことが判明し、文言候補は個別ページで確定するまで未確認として扱う注意を手順書と状態ファイルに記録した",
+    "last_failure": "2026-11-04 の2回目の実行（21:03〜21:07 JST、実測）で、X の検索がすべてのクエリ種別（日別・キーワード分割・広期間・フレーズ検索）でページ内エラーを返し続け、再読み込み・再試行・60秒の冷却でも復旧しなかった。プロフィール画面は読み込めた。ログインウォール・レート制限の明示・ボットチェック・CAPTCHA は無し。原因は未確認",
+    "ledger": "data/x-ledger.jsonl（空で作成済み）",
+    "next_retry": "2026-11-05 12:47 の再開実行で検索の回復を確認し、確定7件を統合した。残作業の継続は定期実行 matt-pocock-x-sweep-jan-retry（2026-11-05 21:20 JST）が担う",
+    "open_caveats": [
+      "X プロフィールの直接確認は実施済み（2026-11-04、oq-004 を解決）。oq-008 は 2026-11-05 に決着した（固定投稿リンクの完全 URL を確定。フォロワー数・総ポスト数は通常画面で確認できず概数表示のみ）",
+      "2026年1月分の遡行は 2026-11-05 に再開し、完全確定7件を台帳へ統合した。日別検索が未実施の日と1月22〜30日の取り直し、1月31日の境界確定が残り、継続は matt-pocock-x-sweep-jan-retry（2026-11-05 21:20 JST）が担う",
+      "前方キャッチアップ試行（2026-11-05〜2026-11-11）の評価は2026-11-12。試行で得た投稿パターンの実測は必要があれば手順書の改訂として反映する（1月分の開始は試行評価を待たない）"
+    ],
+    "procedure": "docs/x-sweep-procedure.md",
+    "profile_direct_confirmed": "実施済み（2026-11-04、oq-004 を解決。残る留保は oq-008）",
+    "record_commit_actions": "記録コミット 9a15e8f3: checks success（run 41825109286）、release success（run 41825109311）。発行コミット fae3c923（v0.2.1）が main 先端、タグ v0.2.1 は同コミットを指す（2026-11-04 に API 照合済み。ローカル写しにのみ記録し、リポジトリ側へは次の記録更新で同梱する）",
+    "scope": "2026-01-01〜2026-12-31（Asia/Tokyo）の @mattpocockuk の投稿・返信（当面は2026年分のみ。ユーザー決定 2026-11-04）",
+    "start_point": "基盤の検証（プッシュ後の Actions 成功確認）完了直後に2026年1月分から開始する。日付は待たない",
+    "state_file": ".scratch/x-sweep-state.json（進捗の正はこちら。status: partial_interrupted、next_range は2026年1月分（継続中））",
+    "status": "partial_interrupted"
+  },
+  "deep_chunk1": {
+    "status": "completed",
+    "completed_on": "2026-11-05",
+    "records": [
+      "docs/deep-aihero-skills.md",
+      "docs/deep-aihero-articles.md",
+      "docs/deep-aihero-dictionary-sandcastle.md",
+      "docs/deep-skills-detail.md"
+    ],
+    "sources_total": 123,
+    "sources_added": 102,
+    "ledgers": {
+      "data/web-ledger.jsonl": 223,
+      "data/github-ledger.jsonl": 44
+    },
+    "timeline_added": 15,
+    "claims_added": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "claims_resolved": [
+      3
+    ],
+    "oq_resolved": [
+      "oq-002",
+      "oq-006",
+      "oq-007"
+    ],
+    "oq_split": [
+      "oq-009",
+      "oq-010"
+    ],
+    "integration_commit": "5b0a9ae85b83e2a664851fb4cb6f25208b1d18b1",
+    "integration_actions": "checks run 41965831062 は failure（行数チェック: docs/deep-aihero-skills.md 1,582行が上限600行に違反）、release run 41965831014 は success",
+    "fix_commit": "cbd542f4047295048ec3e1118b09cc64d616a646",
+    "fix_actions": "精読記録を4ファイルへ分割して再プッシュ。checks run 41966090207 success、release run 41966090447 success（2026-11-05 に API で照合済み）。この結論はローカル写しに記録し、リポジトリ側へは次の記録更新で同梱する"
+  }
 }

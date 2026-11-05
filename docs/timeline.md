@@ -41,6 +41,106 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 - 主張の状態: 新規
 - メモ: 参照先: https://github.com/mattpocock
 
+### 2021-09-01: React Finland 2021 で statecharts の講演をした
+
+- 要約: カンファレンス React Finland 2021 に登壇し、「Make legacy code delightful with statecharts」と題して講演した。
+- 原文引用: 引用なし（出演の事実のみを記録する。発言内容の精読は未実施）
+- 情報源: third-party-react-finland-2021-statecharts
+- 出所の確かさ: 高（主催・番組側の公式ページで確認、2026-11-05 の棚卸し oq-005）
+- 内容の裏付け: 対象外（出演の存在自体が主題）
+- 主張の状態: 新規
+- メモ: XState 期の登壇。カンファレンス公式の登壇者ページと GitNation の人物ページで確認。参照先: https://react-finland.fi/2021/speakers/
+
+### 2022-05-04: PodRocket に出演し XState と Stately を語った
+
+- 要約: LogRocket のポッドキャスト PodRocket に出演し、XState と Stately について語った。
+- 原文引用: 引用なし（出演の事実のみを記録する。発言内容の精読は未実施）
+- 情報源: third-party-podrocket-xstate-stately
+- 出所の確かさ: 高（主催・番組側の公式ページで確認、2026-11-05 の棚卸し oq-005）
+- 内容の裏付け: 対象外（出演の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 個別エピソードの URL は未取得のため、番組公式のタグ別アーカイブを参照先とする。参照先: https://podrocket.logrocket.com/tags/typescript?page=2
+
+### 2023-01-11: This Month in React の Office Hours に出演した
+
+- 要約: Reactiflux のポッドキャスト This Month in React の「Office Hours with Matt Pocock and MapleLeaf」に出演した。
+- 原文引用: 引用なし（出演の事実のみを記録する。発言内容の精読は未実施）
+- 情報源: third-party-tmir-office-hours
+- 出所の確かさ: 高（主催・番組側の公式ページで確認、2026-11-05 の棚卸し oq-005）
+- 内容の裏付け: 対象外（出演の存在自体が主題）
+- 主張の状態: 新規
+- メモ: MapleLeaf との共演回。参照先: https://tmir.transistor.fm/episodes/office-hours-with-matt-pocock-and-mapleleaf
+
+### 2023-01-17: PodRocket に出演し Zod を語った
+
+- 要約: PodRocket に出演し、Zod について語った。
+- 原文引用: 引用なし（出演の事実のみを記録する。発言内容の精読は未実施）
+- 情報源: third-party-podrocket-zod
+- 出所の確かさ: 高（主催・番組側の公式ページで確認、2026-11-05 の棚卸し oq-005）
+- 内容の裏付け: 対象外（出演の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 2023-07-04 に再放送回（Repeat）として再配信された同一回を含む。参照先: https://podrocket.logrocket.com/tags/typescript?page=1
+
+### 2023-02-06: Unfiltered Build 第19回に出演した
+
+- 要約: ポッドキャスト Unfiltered Build の第19回に出演し、TypeScript について語った。
+- 原文引用: 引用なし（出演の事実のみを記録する。発言内容の精読は未実施）
+- 情報源: third-party-unfiltered-build-ep19
+- 出所の確かさ: 高（主催・番組側の公式ページで確認、2026-11-05 の棚卸し oq-005）
+- 内容の裏付け: 対象外（出演の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://podcast.unfilteredbuild.com/episodes/ep19-typescript-wizardry-matt-pocock/
+
+### 2023-04-04: This Month in React の2023年3月号に代役として参加した
+
+- 要約: This Month in React の「This Month In React – March 2023」に、通常ホストの代役として参加した。
+- 原文引用: 引用なし（出演の事実のみを記録する。発言内容の精読は未実施）
+- 情報源: third-party-tmir-march-2023
+- 出所の確かさ: 高（主催・番組側の公式ページで確認、2026-11-05 の棚卸し oq-005）
+- 内容の裏付け: 対象外（出演の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 参照先は番組公式のエピソード一覧。参照先: https://tmir.transistor.fm/episodes?page=2&per=20
+
+### 2023-07-31: PodRocket で TypeScript の質問に答えた
+
+- 要約: PodRocket の「Matt Pocock answers your TypeScript questions」に出演し、TypeScript の質問に答えた。
+- 原文引用: 引用なし（出演の事実のみを記録する。発言内容の精読は未実施）
+- 情報源: third-party-podrocket-typescript-questions
+- 出所の確かさ: 高（書き起こしの公開ファイルで確認、2026-11-05 の棚卸し oq-005）
+- 内容の裏付け: 対象外（出演の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 書き起こしが公開されている（参照先は書き起こしの公開ファイル）。発言内容の記録は書き起こしの精読を待つ。参照先: https://assets.fireside.fm/file/fireside-images-2024/podcasts/transcripts/3/3911462c-bca2-48c2-9103-610ba304c673/episodes/5/5ad0d6a2-8f2a-40c6-80ca-01aa48508f1a/transcript.txt
+
+### 2023-08-02: Whiskey Web and Whatnot 第102回に出演した
+
+- 要約: ポッドキャスト Whiskey Web and Whatnot の第102回に出演し、TypeScript、React、API の問題について語った。
+- 原文引用: 引用なし（出演の事実のみを記録する。発言内容の精読は未実施）
+- 情報源: third-party-whiskey-web-ep102
+- 出所の確かさ: 高（主催・番組側の公式ページで確認、2026-11-05 の棚卸し oq-005）
+- 内容の裏付け: 対象外（出演の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 日付は配信サービス側の表示が8月2〜3日で揺れるため、8月2日を採用し留保とする。番組公式エピソードページと書き起こしで確認。参照先: https://whiskey.fm/typescript-react-and-api-issues-with-matt-pocock
+
+### 2023-08-11: PodRocket の roundup 回で発言の抜粋が再利用された
+
+- 要約: 複数ゲストの発言を再編集した PodRocket の roundup 回「Matt Pocock, Minko Gechev, and next-gen React」が配信され、Pocock の発言は 2023-07-31 回の抜粋の再利用だった。
+- 原文引用: 引用なし（出演の事実のみを記録する。発言内容の精読は未実施）
+- 情報源: third-party-podrocket-nextgen-react-roundup
+- 出所の確かさ: 高（主催・番組側の公式ページで確認、2026-11-05 の棚卸し oq-005）
+- 内容の裏付け: 対象外（出演の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 新規の発言源としては扱わない。参照先: https://podrocket.logrocket.com/tags/typescript?page=1
+
+### 2023-12-12: React Day Berlin 2023 で React の型についてリモート登壇した
+
+- 要約: React Day Berlin 2023 にリモートで登壇し、「React's Most Useful Types」と題して講演した。
+- 原文引用: 引用なし（出演の事実のみを記録する。発言内容の精読は未実施）
+- 情報源: third-party-react-day-berlin-2023-useful-types
+- 出所の確かさ: 高（主催・番組側の公式ページで確認、2026-11-05 の棚卸し oq-005）
+- 内容の裏付け: 対象外（出演の存在自体が主題）
+- 主張の状態: 新規
+- メモ: GitNation の講演ページで確認（同ページに Vimeo 888245373 の録画への言及がある。録画の音声確認は未了）。参照先: https://gitnation.com/contents/typescript-tricks-for-building-better-react-apps
+
 ### 2024-11-18: 記事「Your App Is Only As Good As Its Evals」を公開した
 
 - 要約: 確率的な LLM システムでは小さな変更でも出力全体が変わりうるため、eval が AI エンジニアにとっての単体テストになると論じた長文解説。決定的 eval、人間評価、LLM-as-a-judge の3種と、利用者のフィードバックから eval を増やすデータフライホイールを説明した。後の Evalite や AI エンジニア論につながる初期の評価論である。
@@ -50,6 +150,26 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 - 内容の裏付け: 対象外（本人の方法論の表明自体が主題）
 - 主張の状態: 新規
 - メモ: 参照先: https://www.aihero.dev/what-are-evals
+
+### 2024-11-18: ConTejas Code に出演し TypeScript とキャリアを語った
+
+- 要約: Tejas Kumar のポッドキャスト ConTejas Code に出演し、TypeScript の活かし方とキャリアについて語った。
+- 原文引用: 引用なし（出演の事実のみを記録する。発言内容の精読は未実施）
+- 情報源: third-party-contejas-code
+- 出所の確かさ: 高（主催・番組側の公式ページで確認、2026-11-05 の棚卸し oq-005）
+- 内容の裏付け: 対象外（出演の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 同日付の AI Hero 記事（evals 論）とは別の出演記録である。参照先: https://shows.acast.com/contejas-code/episodes/matt-pocock-total-typescript
+
+### 2024-12-03: JavaScript Jabber 第660回に出演した
+
+- 要約: ポッドキャスト JavaScript Jabber の第660回「TypeScript Success: Integration, Type Checking, and Generics」に出演した。
+- 原文引用: 引用なし（出演の事実のみを記録する。発言内容の精読は未実施）
+- 情報源: third-party-javascript-jabber-660
+- 出所の確かさ: 高（主催・番組側の公式ページで確認、2026-11-05 の棚卸し oq-005）
+- 内容の裏付け: 対象外（出演の存在自体が主題）
+- 主張の状態: 新規
+- メモ: URL は運営元 Top End Devs の公式エピソード一覧ページ。参照先: https://topenddevs.com/podcasts/javascript-jabber?p=489&page=5
 
 ### 2025-01-02: AI SDK の採用方針を記事で明言した
 
@@ -91,6 +211,56 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 - 主張の状態: 新規
 - メモ: 参照先: https://www.aihero.dev/getting-started-with-ralph
 
+### 2026-01-08: X で 11 Tips の完成を告知し、X 記事「Getting Started With Ralph」を公開した
+
+- 要約: AI Hero 記事「11 Tips For AI Coding With Ralph Wiggum」について、Ralph を最大限活かす11のヒントとして3,000語を書き上げたと X で告知し（同スレッドで記事へのリンクを続けた）、同日に X 上の長文記事「Getting Started With Ralph」も公開した（構成は、PRD の作成、Ralph をあらゆることに使う、プロンプトの取得、導入、ループの記述、プロンプト改善）。AI Hero に同名の入門記事も同日公開されており、X 記事はそれとは別の公開である。
+- 原文引用: 引用なし（ブラウザでの確認は要旨の取得であり、原文は参照先の各投稿で確認できる）
+- 情報源: x-ralph-11-tips-announce-2026-01-08、x-article-getting-started-with-ralph-2026-01-08、aihero-tips-for-ai-coding-with-ralph-wiggum、aihero-getting-started-with-ralph
+- 出所の確かさ: 高（本人の投稿を個別ページで確認、2026-11-05。X 遡行の第4パス）
+- 内容の裏付け: あり（aihero-tips-for-ai-coding-with-ralph-wiggum、aihero-getting-started-with-ralph。両記事の実物は AI Hero に存在し、2026-11-05 に精読済み。ただし「3,000語」という分量は本人の申告であり、語数の実測はしていない）
+- 主張の状態: 新規
+- メモ: 告知投稿のカードの完全な展開 URL は投稿からは未確認であり（ドメイン aihero.dev とカードのタイトルを確認）、台帳のリンク先には当該記事の URL を記録した。参照先: https://x.com/mattpocockuk/status/2009243550446469143 、 https://x.com/mattpocockuk/status/2009276031622918474
+
+### 2026-01-09: X 記事「Why You Think AI Coding Sucks (just use plan mode)」を公開した
+
+- 要約: AI コーディングがうまくいかないと感じる原因を論じ、Plan Mode による解決を説く長文の X 記事を公開した。同日に自記事を引用し、Plan Mode は AI コーディングを本当に機能させる基礎であり、新しい世界は shift-tab の先にある、と補足した。
+- 原文引用: 引用なし（長文記事のため冒頭のみ確認し、全文は転記しない。原文は参照先で確認できる）
+- 情報源: x-article-plan-mode-2026-01-09、x-plan-mode-quote-2026-01-09
+- 出所の確かさ: 高（本人の投稿を個別ページで確認、2026-11-05。X 遡行の第4パス）
+- 内容の裏付け: なし（Plan Mode の有効性は本人の主張であり、独立した裏付けはない。主張監査 #18）
+- 主張の状態: 新規
+- メモ: X 記事の投稿時刻は未取得であり、項目の日付は表示日1月9日による。参照先: https://x.com/mattpocockuk/status/2009611147389829555 、 https://x.com/mattpocockuk/status/2009611502173704325
+
+### 2026-01-10: ウォーターフォールの罠への戒めと JIT Documentation の着想を述べた
+
+- 要約: 全てを先に計画して仕様を LLM に渡す進め方は、50年前の罠（ウォーターフォール）に陥ることだと戒めた。仕様からコードへの変換はコンパイラとは違い、一部の問いはコードの中でしか答えが出ないため、危険な部分を先に検証せよ、という立場である。同スレッドの返信で、Ralph のスプリント開始前に必要になりそうな文書を全部生成し、終わったらすぐ削除する「JIT Documentation」の着想も述べた。
+- 原文引用: 引用なし（ブラウザでの確認は要旨の取得であり、原文は参照先の各投稿で確認できる）
+- 情報源: x-waterfall-warning-2026-01-10、x-jit-documentation-2026-01-10
+- 出所の確かさ: 高（本人の投稿を個別ページで確認、2026-11-05。X 遡行の第4パス）
+- 内容の裏付け: なし（方法論上の立場表明であり、根拠は本人の発言のみ。主張監査 #19）
+- 主張の状態: 新規
+- メモ: PRD を先に用意する従来の進め方（2026-01-02 の各発言）との使い分けの説明は、この時点では材料内に無い。参照先: https://x.com/mattpocockuk/status/2009963848078594184 、 https://x.com/mattpocockuk/status/2009976847564734836
+
+### 2026-01-12: Ralph の頭字語（Relentless Agentic Looping Programming Helper）を示した
+
+- 要約: Ralph を企業に忍び込ませるなら頭字語にせよ、と述べ、Ralph の展開として Relentless Agentic Looping Programming Helper を示した。
+- 原文引用: 引用なし（ブラウザでの確認は要旨の取得であり、原文は参照先の各投稿で確認できる）
+- 情報源: x-ralph-acronym-2026-01-12
+- 出所の確かさ: 高（本人の投稿を個別ページで確認、2026-11-05。X 遡行の第4パス）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2010636784116601226
+
+### 2026-01-14: 発信の再編を宣言し、ソフトウェア開発の現在の姿を示した
+
+- 要約: 発信を「数秒でダウンロードして使える有用な小ネタ」中心に再編すると宣言した（編集済み投稿）。進行中のものとして、優れた PRD を作るスキル、GitHub issue を処理する Ralph スクリプト、AI にインタビューさせる plan mode スキルを挙げ、他に何を作るべきか募集した。同日、ソフトウェア開発の現在は「GitHub issue を追加し、ローカルで Ralph を実行し、繰り返すこと」だという現状認識も示した。
+- 原文引用: 引用なし（ブラウザでの確認は要旨の取得であり、原文は参照先の各投稿で確認できる）
+- 情報源: x-content-refocus-2026-01-14、x-state-of-software-development-2026-01-14
+- 出所の確かさ: 高（本人の投稿を個別ページで確認、2026-11-05。X 遡行の第4パス）
+- 内容の裏付け: なし（方針表明と現状認識は本人の発言のみ。主張監査 #21）
+- 主張の状態: 新規
+- メモ: 再編宣言の投稿は編集済みであり（X の表示では最終更新 21:04）、編集前の文面は未確認。参照先: https://x.com/mattpocockuk/status/2011409093739635015 、 https://x.com/mattpocockuk/status/2011428939810357628
+
 ### 2026-01-15: Ralph の HITL／AFK 実践を報告した
 
 - 要約: 前日（1月14日）は HITL Ralph の一日で、見張りながらプロンプトを改善した。当日はほぼ AFK で、長く放置して戻ると良いコードができていた。プロンプトとセットアップはきれいに整い、ほぼ公開できる状態だと述べた。
@@ -110,6 +280,16 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 - 内容の裏付け: 対象外（本人の方法論の表明自体が主題）
 - 主張の状態: 新規
 - メモ: 参照先: https://www.aihero.dev/a-complete-guide-to-agents-md
+
+### 2026-01-23: progress.txt をやめる実験案と、エージェント CLI の比較を尋ねる投稿をした
+
+- 要約: Ralph の実験案として、progress.txt をやめ、直近10件のコミットメッセージをエージェントへ流し、進捗情報をコミットメッセージに書かせる案を示した（progress.txt の手作業での間引き問題への対処）。同日、Ralph のセットアップで OpenCode、Codex、Gemini CLI、Copilot CLI を使っている人に、実際どう機能しているか教わりたい、と尋ねる投稿もした。
+- 原文引用: 引用なし（ブラウザでの確認は要旨の取得であり、原文は参照先の各投稿で確認できる）
+- 情報源: x-progress-txt-commits-experiment-2026-01-23、x-agent-cli-comparison-ask-2026-01-23
+- 出所の確かさ: 高（本人の投稿を個別ページで確認、2026-11-05。X 遡行の第4パス）
+- 内容の裏付け: なし（実験案は表明段階であり、結果の報告は材料内に無い。主張監査 #20）
+- 主張の状態: 改訂された（進捗ファイルで状態を外部化する従来方式（2026-01-02 の各発言）への変更候補として提示された）
+- メモ: 参照先: https://x.com/mattpocockuk/status/2014676492538565085 、 https://x.com/mattpocockuk/status/2014659495817838985
 
 ### 2026-02-03: mattpocock/skills を公開した
 
@@ -161,6 +341,16 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 - 主張の状態: 新規
 - メモ: 参照先: https://www.aihero.dev/my-grill-me-skill-has-gone-viral
 
+### 2026-04-24: AI Engineer のワークショップ解説「Full Walkthrough: Workflow for AI Coding」の動画が公開された
+
+- 要約: AI Engineer 公式の講演ページで、AI コーディングのワークフローを歩行解説する96分の動画が公開された（2026-04-24 は動画の公開日）。
+- 原文引用: 引用なし（出演の事実のみを記録する。発言内容の精読は未実施）
+- 情報源: third-party-aie-workshop-ai-coding-walkthrough
+- 出所の確かさ: 高（主催・番組側の公式ページで確認、2026-11-05 の棚卸し oq-005）
+- 内容の裏付け: 対象外（出演の存在自体が主題）
+- 主張の状態: 新規
+- メモ: どの回（edition）のワークショップかは未特定。音声での発言確認は未了であり、格付けは2のままである。参照先: https://ai.engineer/talks/-QFHIoCo-Ko
+
 ### 2026-04-30: スキル変更履歴でユビキタス言語と grill-with-docs の導入を告知した
 
 - 要約: 版番号なしの変更履歴で、ドメインのユビキタス言語を整備し、それをその場で書き出す grill-with-docs の方式を導入したことを告知した。当時リポジトリは46.6k スターとページ内に記されている。変更履歴を動画形式で定期発信する旨の宣言も含む。この記録はルート版と /skills/ 配下版の2つの URL で同一内容が公開されている。
@@ -190,6 +380,26 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 - 内容の裏付け: なし（削減率やダウンロード数は本人の記述であり、独立した裏付けはない）
 - 主張の状態: 新規
 - メモ: 参照先: https://www.aihero.dev/skills/skills-changelog-v1-announcement
+
+### 2026-06-18: David Ondrej の動画でエージェント的エンジニアリングのワークフローを語った
+
+- 要約: David Ondrej の YouTube 動画「Matt Pocock's Agentic Engineering Workflow (just copy him)」に出演し、エージェント的エンジニアリングのワークフローを語った。
+- 原文引用: 引用なし（出演の事実のみを記録する。発言内容の精読は未実施）
+- 情報源: third-party-david-ondrej-agentic-workflow
+- 出所の確かさ: 中（動画ページは直接確認したが、公開日は第三者の書き起こしリポジトリ由来、2026-11-05 の棚卸し oq-005）
+- 内容の裏付け: 対象外（出演の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 公開日 2026-06-18 は第三者の書き起こしリポジトリ由来であり、留保とする。音声での発言確認は未了。参照先: https://www.youtube.com/watch?v=nQwJVHCtDDY
+
+### 2026-06-30: AI Engineer World's Fair 2026 でエージェントスキルの講演（収録）が使われた
+
+- 要約: AI Engineer World's Fair 2026 で「Building Great Agent Skills: The Missing Manual」と題して講演した。本人は家庭の事情で現地に参加できず、収録した講演が使われた。
+- 原文引用: 引用なし（出演の事実のみを記録する。発言内容の精読は未実施）
+- 情報源: third-party-aie-worlds-fair-2026-agent-skills
+- 出所の確かさ: 高（主催・番組側の公式ページで確認、2026-11-05 の棚卸し oq-005）
+- 内容の裏付け: 対象外（出演の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 音声での発言確認は未了であり、格付けは2のままである。参照先: https://ai.engineer/talks/UNzCG3lw6O0
 
 ### 2026-07-08: スキル v1.1 を告知した（wayfinder 新設と改名）
 
@@ -221,6 +431,16 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 - 主張の状態: 新規
 - メモ: 日付は項目ページの更新日表示によるもので、初回の公開日ではない。参照先: https://www.aihero.dev/ai-coding-dictionary
 
+### 2026-09-26: AI Engineer Paris 2026 の講演ページ「Fixing the PR Bottleneck」が公開された
+
+- 要約: AI Engineer Paris 2026 の公式講演ページに「Fixing the PR Bottleneck」が掲載された（Coding Agents & Software Factories トラック）。
+- 原文引用: 引用なし（出演の事実のみを記録する。発言内容の精読は未実施）
+- 情報源: third-party-aie-paris-2026-pr-bottleneck
+- 出所の確かさ: 高（主催・番組側の公式ページで確認、2026-11-05 の棚卸し oq-005）
+- 内容の裏付け: 対象外（出演の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 日付 2026-09-26 は公式講演ページの公開日表示によるもので、講演当日の日付とは限らない。音声での発言確認は未了。参照先: https://ai.engineer/talks/LlgiOCmFG_w
+
 ### 2026-10-05: スキル v1.3 を告知した（3スキルの卒業と1件の削除）
 
 - 要約: v1.3 の変更履歴。implement-spec、pr、retro の3スキルが in-progress から engineering へ卒業し、CONTEXT.md から GLOSSARY.md（CONTEXT-MAP.md から GLOSSARY-MAP.md）へのファイル改名、resolving-merge-conflicts の削除（後継なし。プラグイン・README・ask-matt から除外し、docs ページはアーカイブとして残置）を告知した。本文は完全な変更一覧は v1.3.1 リリースへの案内である。
@@ -230,6 +450,16 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 - 内容の裏付け: 対象外（告知の存在自体が主題）
 - 主張の状態: 新規
 - メモ: 参照先: https://www.aihero.dev/skills-changelog-v13-implement-spec-pr-retro-and-glossary-md
+
+### 2026-10-23: React Advanced London 2026 で講演と Q&A を行った
+
+- 要約: React Advanced London 2026 に現地で登壇し、「Why Software Fundamentals Still Matter」の講演と Q&A の2枠を行った。
+- 原文引用: 引用なし（出演の事実のみを記録する。発言内容の精読は未実施）
+- 情報源: third-party-react-advanced-london-2026-fundamentals
+- 出所の確かさ: 高（主催・番組側の公式ページで確認、2026-11-05 の棚卸し oq-005）
+- 内容の裏付け: 対象外（出演の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 同一枠は併催の TechLead Conf 2026 側にも掲載されるが、出演としては1件と数える。参照先: https://reactadvanced.com/schedule-offline
 
 ### 2026-10-29: X の固定投稿で新コホート「Software Factories for Real Engineers」の開始を告知した
 
