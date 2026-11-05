@@ -1,6 +1,6 @@
 # 主張の監査：Matt Pocock 調査
 
-作成日: 2026-11-04（材料は `docs/timeline.md` と `data/sources.json`、棚卸し `docs/non-x-inventory.md`。この監査では新規の裏付け取得は行っていない。材料が増えたら再分類する）
+作成日: 2026-11-04（材料は `docs/timeline.md` と `data/sources.json`、棚卸し `docs/non-x-inventory.md`。この監査では新規の裏付け取得は行っていない。材料が増えたら再分類する。2026-11-05 に X 遡行 2026 年 1 月分の統合で #6〜#9 を追加した）
 
 ## 目的
 
@@ -23,3 +23,7 @@
 | 3 | 公開スキルの件数は27件である | （timeline 未掲載） | aihero-site、github-mattpocock-skills | 検証不能 | AI Hero トップは『27 skills』と表示する一方、リポジトリのツリーには SKILL.md が39件ある。数え方の範囲が材料内に無い（oq-006） | AI Hero のスキルカタログページとリポジトリの構成を照合する |
 | 4 | YouTube 本人チャンネルの動画は144件である | （timeline 未掲載。棚卸しの件数） | youtube-mattpocockuk | 独立裏付けあり | チャンネルページと youtubei 継続取得で videoId の重複なし件数を実測した（動画タブのみ。Shorts／ライブは oq-001） | 深掘りでタブ別に再実測する |
 | 5 | Total TypeScript のコース売上は250万ドル超である | （timeline 未掲載） | pragmatic-engineer-ai-skills | 第三者情報のみ | Pragmatic Engineer 側の紹介文の記述であり、本人の一次発言の確認は未実施。timeline には載せない | 本人の発言（インタビュー音声・記事）で確認する |
+| 6 | AFK で回すための自分の改変は、成功に足る文脈の与え方、AFK Ralph と HOTL Ralph の区別、PRD 形式であり、多段階計画は終わった | 2026-01-02: Ralph ループの試行を始め、設計の要旨を X で相次いで述べた | x-ralph-modifications-2026-01-02 | 本人申告のみ | 根拠は本人の投稿のみであり、Geoffrey Huntley の当初の構想（原典）は材料内に無い | Huntley 側の Ralph の原典（記事・リポジトリ）を取得し、改変点の差分を確認する |
+| 7 | Ralph ループの入力は git status、progress.txt、ユーザーストーリー形式の TODO リストの3つであり、完了時は特殊トークンを出力させるか最大反復回数（10回程度）で制約する | 2026-01-02: Ralph ループの試行を始め、設計の要旨を X で相次いで述べた | x-ralph-loop-inputs-2026-01-02、x-ralph-completion-token-2026-01-02 | 本人申告のみ | 本人の返信のみが根拠。実際の設定・プロンプトの公開物は材料内に無い | 後日公開されたプロンプトとセットアップ（AI Hero の記事・動画、リポジトリ）で照合する |
+| 8 | 機能ごとに新しいコンテキストウィンドウを使い、各エージェントが追記する claude-progress.txt を保つ運用をしている | 2026-01-02: Ralph ループの試行を始め、設計の要旨を X で相次いで述べた | x-ralph-fresh-context-2026-01-02 | 本人申告のみ | 本人の返信のみが根拠。同日の別の返信で Anthropic の記事『Effective harnesses for long-running agents』を出典として挙げており（台帳 ID 2006983684050792833、展開 URL は未確認）、方法の一部は第三者資料に由来する可能性がある | Anthropic の当該記事を取得し、進捗ファイル方式との対応を確認する |
+| 9 | 2026-01-14 は HITL Ralph、1月15日はほぼ AFK で回し、良いコードが得られた。プロンプトとセットアップはほぼ公開できる状態になった | 2026-01-15: Ralph の HITL／AFK 実践を報告した | x-ralph-hitl-afk-practice-2026-01-15 | 本人申告のみ | 実践報告と成果の評価は本人の投稿のみであり、成果物そのものは材料内に無い | 公開されたセットアップ（記事・リポジトリ）と成果物で照合する |

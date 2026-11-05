@@ -34,12 +34,6 @@
 - 手がかり: サイトマップに newsletter 関連ページが含まれること、mattpocock.com に /discord への導線があることは確認済み（2026-11-04）。中身は未確認。
 - 状態: 未着手（深掘り調査でチャンネルとして扱うかを判断する）
 
-### oq-008: X プロフィールの概数表示の正確な値と、固定投稿リンクの完全な展開 URL
-
-- 問い: @mattpocockuk のフォロワー数（表示は約38.4万）と総ポスト数（表示は約3.7万）の正確な整数は何か。固定投稿（2026-10-29）のカードリンク「Software Factories for Real Engineers」の完全な展開 URL は何か（現時点でドメイン aihero.dev のみ確認済み）。
-- 手がかり: 2026-11-04 のプロフィール直接確認（情報源 x-mattpocockuk、x-mattpocockuk-pinned-software-factories）。表示はいずれも X の概数表示である。
-- 状態: 未着手（X 遡行の再試行時に個別ページとリンク展開で確認する。取れなければ概数表示のまま記録し続ける）
-
 ## 解決済み
 
 ### oq-005: 第三者の出演・登壇の網羅的な棚卸し
@@ -55,3 +49,10 @@
 - 根拠: 情報源 x-mattpocockuk（ログイン済みブラウザ（@muse_ksk セッション、読み取り専用）でプロフィールを直接確認、2026-11-04）
 - 確認した内容: 表示名 Matt Pocock（認証バッジあり）、bio の現行表記『I teach devs for a living. Author of Total TypeScript and AI Hero. Ex-@vercel. Used to be a voice coach.』、場所 Oxford, England、ウェブサイト aihero.dev、参加 2011年8月、フォロー中 816、固定投稿あり（2026-10-29 の新コホート『Software Factories for Real Engineers』の告知。情報源 x-mattpocockuk-pinned-software-factories として登録し、時系列へ統合した）
 - 残した留保: フォロワー数（約38.4万）と総ポスト数（約3.7万）は概数表示のみで正確な整数は未確認であり、固定投稿のカードリンクの完全な展開 URL も未確認のため、oq-008 として分離した
+
+### oq-008: X プロフィールの概数表示の正確な値と、固定投稿リンクの完全な展開 URL
+
+- 解決日: 2026-11-05
+- 根拠: 情報源 x-mattpocockuk-pinned-software-factories（固定投稿のカードリンクの t.co 短縮リンク https://t.co/QAsWNp075r を実際に遷移して確認、2026-11-05。X 遡行の再開実行）。プロフィールも同日に再確認した
+- 確認した内容: 固定投稿のカードリンクの完全な展開 URL は https://www.aihero.dev/cohorts/software-factories-for-real-engineers-xdy1m（タイトル『Software Factories for Real Engineers』）と確定した。情報源と時系列の記録は同 URL で更新済み
+- 件数についての結論: フォロワー数・総ポスト数の正確な整数は、X の通常画面（フォロワー一覧ページを含む）では表示されず、確認できなかった。2026-11-05 時点の表示は、フォロー中 816（整数で正確）、フォロワー 38.5万（概数。2026-11-04 の 38.4万から増加）、ポスト 3.7万（概数）であり、今後も概数表示のまま記録を続ける
