@@ -1,0 +1,223 @@
+{
+  "description": "第三者出演の情報源登録候補（oq-005 棚卸し、2026-11-05）。data/sources.json への統合は別工程。本ファイルは候補の保持場所であり、統合時に ID と重複を照合すること。",
+  "verified_on": "2026-11-05",
+  "count": 24,
+  "sources": [
+    {
+      "id": "third-party-podrocket-xstate-stately",
+      "title": "PodRocket: XState and Stately with Matt Pocock",
+      "type": "podcast",
+      "url": "https://podrocket.logrocket.com/tags/typescript?page=2",
+      "grade": 2,
+      "verified_on": "2026-11-05",
+      "note": "2022-05-04 配信。番組公式のタグ別アーカイブで確認。個別エピソード URL は未取得のためアーカイブページを URL とする。"
+    },
+    {
+      "id": "third-party-podrocket-zod",
+      "title": "PodRocket: Zod with Matt Pocock",
+      "type": "podcast",
+      "url": "https://podrocket.logrocket.com/tags/typescript?page=1",
+      "grade": 2,
+      "verified_on": "2026-11-05",
+      "note": "2023-01-17 配信。2023-07-04 に再放送回として再配信された同一回を含む。番組公式のタグ別アーカイブで確認。"
+    },
+    {
+      "id": "third-party-podrocket-typescript-questions",
+      "title": "PodRocket: Matt Pocock answers your TypeScript questions",
+      "type": "podcast",
+      "url": "https://assets.fireside.fm/file/fireside-images-2024/podcasts/transcripts/3/3911462c-bca2-48c2-9103-610ba304c673/episodes/5/5ad0d6a2-8f2a-40c6-80ca-01aa48508f1a/transcript.txt",
+      "grade": 2,
+      "verified_on": "2026-11-05",
+      "note": "2023-07-31 配信。書き起こしの公開ファイルで確認。2023-08-11 の roundup 回で抜粋が再利用されている。"
+    },
+    {
+      "id": "third-party-podrocket-nextgen-react-roundup",
+      "title": "PodRocket: Matt Pocock, Minko Gechev, and next-gen React",
+      "type": "podcast",
+      "url": "https://podrocket.logrocket.com/tags/typescript?page=1",
+      "grade": 2,
+      "verified_on": "2026-11-05",
+      "note": "2023-08-11 配信の roundup 回。Pocock の発言は 2023-07-31 回の抜粋の再利用であり、新規の発言源としては扱わない。"
+    },
+    {
+      "id": "third-party-tmir-office-hours",
+      "title": "This Month in React: Office Hours with Matt Pocock and MapleLeaf",
+      "type": "podcast",
+      "url": "https://tmir.transistor.fm/episodes/office-hours-with-matt-pocock-and-mapleleaf",
+      "grade": 2,
+      "verified_on": "2026-11-05",
+      "note": "2023-01-11 配信。Reactiflux の番組。公式エピソードページ（Transistor／Spotify）で確認。"
+    },
+    {
+      "id": "third-party-tmir-march-2023",
+      "title": "This Month in React: This Month In React – March 2023",
+      "type": "podcast",
+      "url": "https://tmir.transistor.fm/episodes?page=2&per=20",
+      "grade": 2,
+      "verified_on": "2026-11-05",
+      "note": "2023-04-04 配信。通常ホストの代役として Pocock が参加した回。番組公式のエピソード一覧で確認。"
+    },
+    {
+      "id": "third-party-unfiltered-build-ep19",
+      "title": "Unfiltered Build Ep. 19: Grab your cloak and wand its TypeScript Wizardry time with Matt Pocock",
+      "type": "podcast",
+      "url": "https://podcast.unfilteredbuild.com/episodes/ep19-typescript-wizardry-matt-pocock/",
+      "grade": 2,
+      "verified_on": "2026-11-05",
+      "note": "2023-02-06 公開。番組公式エピソードページで確認。"
+    },
+    {
+      "id": "third-party-whiskey-web-ep102",
+      "title": "Whiskey Web and Whatnot Ep. 102: TypeScript, React, and API Issues with Matt Pocock",
+      "type": "podcast",
+      "url": "https://whiskey.fm/typescript-react-and-api-issues-with-matt-pocock",
+      "grade": 2,
+      "verified_on": "2026-11-05",
+      "note": "2023-08-02 配信（配信サービス側の表示は 8月2〜3日で揺れる）。番組公式エピソードページと書き起こしで確認。"
+    },
+    {
+      "id": "third-party-contejas-code",
+      "title": "ConTejas Code: Matt Pocock: How to Maximize Success with TypeScript and Career",
+      "type": "podcast",
+      "url": "https://shows.acast.com/contejas-code/episodes/matt-pocock-total-typescript",
+      "grade": 2,
+      "verified_on": "2026-11-05",
+      "note": "2024-11-18 配信。番組公式エピソードページ（Acast）で確認。"
+    },
+    {
+      "id": "third-party-javascript-jabber-660",
+      "title": "JavaScript Jabber JSJ 660: TypeScript Success: Integration, Type Checking, and Generics",
+      "type": "podcast",
+      "url": "https://topenddevs.com/podcasts/javascript-jabber?p=489&page=5",
+      "grade": 2,
+      "verified_on": "2026-11-05",
+      "note": "2024-12-03 配信。運営元 Top End Devs の公式エピソード一覧で確認（URL は一覧ページ）。"
+    },
+    {
+      "id": "third-party-house-of-code",
+      "title": "House of Code: Creating a TypeScript Course with $2.5 Million in Sales with Matt Pocock",
+      "type": "podcast",
+      "url": "https://podtail.com/fi/podcast/house-of-code/creating-a-typescript-course-with-2-5-million-in-s/",
+      "grade": 2,
+      "verified_on": "2026-11-05",
+      "note": "日付未確定（2024年末〜2025年とみられる）。書き起こし（transcripts.captivate.fm）と配信サービスの一覧で実在を確認。"
+    },
+    {
+      "id": "third-party-badass-dev-total-typescript",
+      "title": "Badass.dev: How we Shipped Total Typescript with Matt Pocock",
+      "type": "podcast",
+      "url": "https://badass.dev/creating-total-typescript-with-matt-pocock",
+      "grade": 2,
+      "verified_on": "2026-11-05",
+      "note": "日付未確定。Joel Hooks との対談の書き起こし全文を本人サイトで確認。"
+    },
+    {
+      "id": "third-party-epic-web-magic-of-typescript",
+      "title": "Epic Web Dev: The Magic of TypeScript with Matt Pocock",
+      "type": "video",
+      "url": "https://www.epicweb.dev/bonuses/interviews-with-experts/the-magic-of-typescript-with-matt-pocock",
+      "grade": 2,
+      "verified_on": "2026-11-05",
+      "note": "Kent C. Dodds の専門家インタビュー。日付未確定（2023-10 頃とみられる）。公式ページで書き起こしを確認。音声での発言確認は未了。"
+    },
+    {
+      "id": "third-party-egghead-stateful-ui",
+      "title": "egghead.io: Building Stateful UI Applications with Matt Pocock",
+      "type": "video",
+      "url": "https://www.classcentral.com/course/egghead-io-expert-react-state-management-expert-interviews-118094",
+      "grade": 2,
+      "verified_on": "2026-11-05",
+      "note": "コース「Expert React State Management Expert Interviews」内のレッスン（聞き手 Joel Hooks）。日付未確定。URL は収録レッスン一覧を持つ Class Central のコースページであり、egghead.io 側の直接 URL は未取得。"
+    },
+    {
+      "id": "third-party-david-ondrej-agentic-workflow",
+      "title": "David Ondrej: Matt Pocock's Agentic Engineering Workflow (just copy him)",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=nQwJVHCtDDY",
+      "grade": 2,
+      "verified_on": "2026-11-05",
+      "note": "2026-06-18 公開（日付は第三者の書き起こしリポジトリ由来）。動画ページを直接確認。音声での発言確認は未了。"
+    },
+    {
+      "id": "third-party-react-finland-2021-statecharts",
+      "title": "React Finland 2021: Make legacy code delightful with statecharts",
+      "type": "talk",
+      "url": "https://react-finland.fi/2021/speakers/",
+      "grade": 2,
+      "verified_on": "2026-11-05",
+      "note": "2021-09-01 の登壇。カンファレンス公式の登壇者ページと GitNation の人物ページで確認。"
+    },
+    {
+      "id": "third-party-react-advanced-2022-typescript-react",
+      "title": "React Advanced 2022: TypeScript and React: Secrets of a Happy Marriage",
+      "type": "talk",
+      "url": "https://gitnation.com/person/matt_pocock",
+      "grade": 2,
+      "verified_on": "2026-11-05",
+      "note": "GitNation の人物ページに講演として掲載（21分）。個別の日と講演ページは未確認。"
+    },
+    {
+      "id": "third-party-react-day-berlin-2023-useful-types",
+      "title": "React Day Berlin 2023: React's Most Useful Types",
+      "type": "talk",
+      "url": "https://gitnation.com/contents/typescript-tricks-for-building-better-react-apps",
+      "grade": 2,
+      "verified_on": "2026-11-05",
+      "note": "2023-12-12、リモート登壇。GitNation の講演ページで確認（Vimeo 888245373）。"
+    },
+    {
+      "id": "third-party-revojs-2023-generic",
+      "title": "revo.js 2023: There Is No Such Thing as a 'Generic'",
+      "type": "talk",
+      "url": "https://revojs.ro/2023/speakers/matt-pocock/",
+      "grade": 2,
+      "verified_on": "2026-11-05",
+      "note": "2023-10、Timișoara。カンファレンス公式の登壇者ページで確認。"
+    },
+    {
+      "id": "third-party-aie-europe-2026-keynote",
+      "title": "AI Engineer Europe 2026: It Ain't Broke: Why Software Fundamentals Matter More Than Ever",
+      "type": "talk",
+      "url": "https://www.youtube.com/watch?v=v4F1gFy-hqg",
+      "grade": 2,
+      "verified_on": "2026-11-05",
+      "note": "2026-04、London、基調講演。本人は Pragmatic Engineer の対談で同講演を「Software Fundamentals Still Matter」と呼称。音声での発言確認は未了。"
+    },
+    {
+      "id": "third-party-aie-workshop-ai-coding-walkthrough",
+      "title": "AI Engineer: Full Walkthrough: Workflow for AI Coding",
+      "type": "talk",
+      "url": "https://ai.engineer/talks/-QFHIoCo-Ko",
+      "grade": 2,
+      "verified_on": "2026-11-05",
+      "note": "2026-04-24 に動画公開（96分）。どの回（edition）のワークショップかは未特定。音声での発言確認は未了。"
+    },
+    {
+      "id": "third-party-aie-worlds-fair-2026-agent-skills",
+      "title": "AI Engineer World's Fair 2026: Building Great Agent Skills: The Missing Manual",
+      "type": "talk",
+      "url": "https://ai.engineer/talks/UNzCG3lw6O0",
+      "grade": 2,
+      "verified_on": "2026-11-05",
+      "note": "2026-06-30。本人は家庭の事情で現地不参加、収録した講演が使われた。音声での発言確認は未了。"
+    },
+    {
+      "id": "third-party-aie-paris-2026-pr-bottleneck",
+      "title": "AI Engineer Paris 2026: Fixing the PR Bottleneck",
+      "type": "talk",
+      "url": "https://ai.engineer/talks/LlgiOCmFG_w",
+      "grade": 2,
+      "verified_on": "2026-11-05",
+      "note": "公式講演ページの公開日表示は 2026-09-26。Coding Agents & Software Factories トラック。音声での発言確認は未了。"
+    },
+    {
+      "id": "third-party-react-advanced-london-2026-fundamentals",
+      "title": "React Advanced London 2026: Why Software Fundamentals Still Matter / Matt Pocock's Q&A",
+      "type": "talk",
+      "url": "https://reactadvanced.com/schedule-offline",
+      "grade": 2,
+      "verified_on": "2026-11-05",
+      "note": "2026-10-23、現地登壇。講演と Q&A の2枠。同一枠が併催の TechLead Conf 2026 にも掲載されるが1件と数える。"
+    }
+  ]
+}
