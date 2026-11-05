@@ -44,19 +44,19 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 ### 2021-09-01: React Finland 2021 で statecharts の講演をした
 
 - 要約: カンファレンス React Finland 2021 に登壇し、「Make legacy code delightful with statecharts」と題して講演した。
-- 原文引用: 引用なし（出演の事実のみを記録する。発言内容の精読は未実施）
+- 原文引用: 引用なし（発言内容は音声で確認し、要旨のみを記録する）
 - 情報源: third-party-react-finland-2021-statecharts
-- 出所の確かさ: 高（主催・番組側の公式ページで確認、2026-11-05 の棚卸し oq-005）
+- 出所の確かさ: 高（主催・番組側の公式ページで確認、2026-11-05 の棚卸し oq-005。同日に音声で本人の発言を確認し、情報源の格付けを1へ更新した）
 - 内容の裏付け: 対象外（出演の存在自体が主題）
 - 主張の状態: 新規
-- メモ: XState 期の登壇。カンファレンス公式の登壇者ページと GitNation の人物ページで確認。参照先: https://react-finland.fi/2021/speakers/
+- メモ: XState 期の登壇。カンファレンス公式の登壇者ページと GitNation の人物ページで確認。音声で本人の単独講演であることを確認した（本人の発言では講演題は『Making legacy code delightful with state charts』）。参照先: https://react-finland.fi/2021/speakers/
 
 ### 2022-05-04: PodRocket に出演し XState と Stately を語った
 
 - 要約: LogRocket のポッドキャスト PodRocket に出演し、XState と Stately について語った。
-- 原文引用: 引用なし（出演の事実のみを記録する。発言内容の精読は未実施）
+- 原文引用: 引用なし（発言内容は音声で確認し、要旨のみを記録する）
 - 情報源: third-party-podrocket-xstate-stately
-- 出所の確かさ: 高（主催・番組側の公式ページで確認、2026-11-05 の棚卸し oq-005）
+- 出所の確かさ: 高（主催・番組側の公式ページで確認、2026-11-05 の棚卸し oq-005。同日に音声で本人の発言を確認し、情報源の格付けを1へ更新した）
 - 内容の裏付け: 対象外（出演の存在自体が主題）
 - 主張の状態: 新規
 - メモ: 個別エピソードの URL は未取得のため、番組公式のタグ別アーカイブを参照先とする。参照先: https://podrocket.logrocket.com/tags/typescript?page=2
@@ -64,9 +64,9 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 ### 2023-01-11: This Month in React の Office Hours に出演した
 
 - 要約: Reactiflux のポッドキャスト This Month in React の「Office Hours with Matt Pocock and MapleLeaf」に出演した。
-- 原文引用: 引用なし（出演の事実のみを記録する。発言内容の精読は未実施）
+- 原文引用: 引用なし（発言内容は音声で確認し、要旨のみを記録する）
 - 情報源: third-party-tmir-office-hours
-- 出所の確かさ: 高（主催・番組側の公式ページで確認、2026-11-05 の棚卸し oq-005）
+- 出所の確かさ: 高（主催・番組側の公式ページで確認、2026-11-05 の棚卸し oq-005。同日に音声で本人の発言を確認し、情報源の格付けを1へ更新した）
 - 内容の裏付け: 対象外（出演の存在自体が主題）
 - 主張の状態: 新規
 - メモ: MapleLeaf との共演回。参照先: https://tmir.transistor.fm/episodes/office-hours-with-matt-pocock-and-mapleleaf
@@ -74,9 +74,9 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 ### 2023-01-17: PodRocket に出演し Zod を語った
 
 - 要約: PodRocket に出演し、Zod について語った。
-- 原文引用: 引用なし（出演の事実のみを記録する。発言内容の精読は未実施）
+- 原文引用: 引用なし（発言内容は音声で確認し、要旨のみを記録する）
 - 情報源: third-party-podrocket-zod
-- 出所の確かさ: 高（主催・番組側の公式ページで確認、2026-11-05 の棚卸し oq-005）
+- 出所の確かさ: 高（主催・番組側の公式ページで確認、2026-11-05 の棚卸し oq-005。同日に音声で本人の発言を確認し、情報源の格付けを1へ更新した）
 - 内容の裏付け: 対象外（出演の存在自体が主題）
 - 主張の状態: 新規
 - メモ: 2023-07-04 に再放送回（Repeat）として再配信された同一回を含む。参照先: https://podrocket.logrocket.com/tags/typescript?page=1
@@ -84,19 +84,19 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 ### 2023-02-06: Unfiltered Build 第19回に出演した
 
 - 要約: ポッドキャスト Unfiltered Build の第19回に出演し、TypeScript について語った。
-- 原文引用: 引用なし（出演の事実のみを記録する。発言内容の精読は未実施）
+- 原文引用: 引用なし（発言内容は音声で確認し、要旨のみを記録する）
 - 情報源: third-party-unfiltered-build-ep19
-- 出所の確かさ: 高（主催・番組側の公式ページで確認、2026-11-05 の棚卸し oq-005）
+- 出所の確かさ: 高（主催・番組側の公式ページで確認、2026-11-05 の棚卸し oq-005。同日に音声で本人の発言を確認し、情報源の格付けを1へ更新した）
 - 内容の裏付け: 対象外（出演の存在自体が主題）
 - 主張の状態: 新規
-- メモ: 参照先: https://podcast.unfilteredbuild.com/episodes/ep19-typescript-wizardry-matt-pocock/
+- メモ: 候補側の日付（2023-03-07）は、番組公式ページの公開日表示（2023-02-06）と食い違うため採用しなかった。参照先: https://podcast.unfilteredbuild.com/episodes/ep19-typescript-wizardry-matt-pocock/
 
 ### 2023-04-04: This Month in React の2023年3月号に代役として参加した
 
 - 要約: This Month in React の「This Month In React – March 2023」に、通常ホストの代役として参加した。
-- 原文引用: 引用なし（出演の事実のみを記録する。発言内容の精読は未実施）
+- 原文引用: 引用なし（発言内容は音声で確認し、要旨のみを記録する）
 - 情報源: third-party-tmir-march-2023
-- 出所の確かさ: 高（主催・番組側の公式ページで確認、2026-11-05 の棚卸し oq-005）
+- 出所の確かさ: 高（主催・番組側の公式ページで確認、2026-11-05 の棚卸し oq-005。同日に音声で本人の発言を確認し、情報源の格付けを1へ更新した）
 - 内容の裏付け: 対象外（出演の存在自体が主題）
 - 主張の状態: 新規
 - メモ: 参照先は番組公式のエピソード一覧。参照先: https://tmir.transistor.fm/episodes?page=2&per=20
@@ -104,27 +104,27 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 ### 2023-07-31: PodRocket で TypeScript の質問に答えた
 
 - 要約: PodRocket の「Matt Pocock answers your TypeScript questions」に出演し、TypeScript の質問に答えた。
-- 原文引用: 引用なし（出演の事実のみを記録する。発言内容の精読は未実施）
+- 原文引用: 引用なし（発言内容は音声で確認し、要旨のみを記録する）
 - 情報源: third-party-podrocket-typescript-questions
-- 出所の確かさ: 高（書き起こしの公開ファイルで確認、2026-11-05 の棚卸し oq-005）
+- 出所の確かさ: 高（書き起こしの公開ファイルで確認、2026-11-05 の棚卸し oq-005。同日に音声で本人の発言を確認し、情報源の格付けを1へ更新した）
 - 内容の裏付け: 対象外（出演の存在自体が主題）
 - 主張の状態: 新規
-- メモ: 書き起こしが公開されている（参照先は書き起こしの公開ファイル）。発言内容の記録は書き起こしの精読を待つ。参照先: https://assets.fireside.fm/file/fireside-images-2024/podcasts/transcripts/3/3911462c-bca2-48c2-9103-610ba304c673/episodes/5/5ad0d6a2-8f2a-40c6-80ca-01aa48508f1a/transcript.txt
+- メモ: 音声で本人の発言を確認済み。候補側の日付（2021-12-02）は、番組説明文（July mailbag）と音声内容（TypeScript 5 への質問）から 2023-07-31 が正しいと判断し、採用しなかった。参照先: https://assets.fireside.fm/file/fireside-images-2024/podcasts/transcripts/3/3911462c-bca2-48c2-9103-610ba304c673/episodes/5/5ad0d6a2-8f2a-40c6-80ca-01aa48508f1a/transcript.txt
 
 ### 2023-08-02: Whiskey Web and Whatnot 第102回に出演した
 
 - 要約: ポッドキャスト Whiskey Web and Whatnot の第102回に出演し、TypeScript、React、API の問題について語った。
-- 原文引用: 引用なし（出演の事実のみを記録する。発言内容の精読は未実施）
+- 原文引用: 引用なし（発言内容は音声で確認し、要旨のみを記録する）
 - 情報源: third-party-whiskey-web-ep102
-- 出所の確かさ: 高（主催・番組側の公式ページで確認、2026-11-05 の棚卸し oq-005）
+- 出所の確かさ: 高（主催・番組側の公式ページで確認、2026-11-05 の棚卸し oq-005。同日に音声で本人の発言を確認し、情報源の格付けを1へ更新した）
 - 内容の裏付け: 対象外（出演の存在自体が主題）
 - 主張の状態: 新規
-- メモ: 日付は配信サービス側の表示が8月2〜3日で揺れるため、8月2日を採用し留保とする。番組公式エピソードページと書き起こしで確認。参照先: https://whiskey.fm/typescript-react-and-api-issues-with-matt-pocock
+- メモ: 日付は配信サービス側の表示が8月2〜3日で揺れるため、8月2日を採用し留保とする。番組公式エピソードページと書き起こし、音声で確認（番組フィード上の公開日は8月3日）。参照先: https://whiskey.fm/typescript-react-and-api-issues-with-matt-pocock
 
 ### 2023-08-11: PodRocket の roundup 回で発言の抜粋が再利用された
 
 - 要約: 複数ゲストの発言を再編集した PodRocket の roundup 回「Matt Pocock, Minko Gechev, and next-gen React」が配信され、Pocock の発言は 2023-07-31 回の抜粋の再利用だった。
-- 原文引用: 引用なし（出演の事実のみを記録する。発言内容の精読は未実施）
+- 原文引用: 引用なし（抜粋元の TypeScript 質問回は音声で確認済み。本項目は再利用の記録である）
 - 情報源: third-party-podrocket-nextgen-react-roundup
 - 出所の確かさ: 高（主催・番組側の公式ページで確認、2026-11-05 の棚卸し oq-005）
 - 内容の裏付け: 対象外（出演の存在自体が主題）
@@ -134,12 +134,12 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 ### 2023-12-12: React Day Berlin 2023 で React の型についてリモート登壇した
 
 - 要約: React Day Berlin 2023 にリモートで登壇し、「React's Most Useful Types」と題して講演した。
-- 原文引用: 引用なし（出演の事実のみを記録する。発言内容の精読は未実施）
+- 原文引用: 引用なし（発言内容は音声で確認し、要旨のみを記録する）
 - 情報源: third-party-react-day-berlin-2023-useful-types
-- 出所の確かさ: 高（主催・番組側の公式ページで確認、2026-11-05 の棚卸し oq-005）
+- 出所の確かさ: 高（主催・番組側の公式ページで確認、2026-11-05 の棚卸し oq-005。同日に音声で本人の発言を確認し、情報源の格付けを1へ更新した）
 - 内容の裏付け: 対象外（出演の存在自体が主題）
 - 主張の状態: 新規
-- メモ: GitNation の講演ページで確認（同ページに Vimeo 888245373 の録画への言及がある。録画の音声確認は未了）。参照先: https://gitnation.com/contents/typescript-tricks-for-building-better-react-apps
+- メモ: GitNation の講演ページで確認（Vimeo 888245373 の録画の音声を確認済み。ただし書き起こしの中間部にスペイン語の区間があり、その区間は同時通訳音声の可能性があるため、英語原音声では確認できていない）。参照先: https://gitnation.com/contents/typescript-tricks-for-building-better-react-apps
 
 ### 2024-11-18: 記事「Your App Is Only As Good As Its Evals」を公開した
 
@@ -154,22 +154,22 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 ### 2024-11-18: ConTejas Code に出演し TypeScript とキャリアを語った
 
 - 要約: Tejas Kumar のポッドキャスト ConTejas Code に出演し、TypeScript の活かし方とキャリアについて語った。
-- 原文引用: 引用なし（出演の事実のみを記録する。発言内容の精読は未実施）
+- 原文引用: 引用なし（発言内容は音声で確認し、要旨のみを記録する）
 - 情報源: third-party-contejas-code
-- 出所の確かさ: 高（主催・番組側の公式ページで確認、2026-11-05 の棚卸し oq-005）
+- 出所の確かさ: 高（主催・番組側の公式ページで確認、2026-11-05 の棚卸し oq-005。同日に音声で本人の発言を確認し、情報源の格付けを1へ更新した）
 - 内容の裏付け: 対象外（出演の存在自体が主題）
 - 主張の状態: 新規
-- メモ: 同日付の AI Hero 記事（evals 論）とは別の出演記録である。参照先: https://shows.acast.com/contejas-code/episodes/matt-pocock-total-typescript
+- メモ: 同日付の AI Hero 記事（evals 論）とは別の出演記録である。候補側の日付（2024-02-08）は、番組公式ページの表示（2024-11-18）と音声内容と食い違うため採用しなかった。参照先: https://shows.acast.com/contejas-code/episodes/matt-pocock-total-typescript
 
 ### 2024-12-03: JavaScript Jabber 第660回に出演した
 
 - 要約: ポッドキャスト JavaScript Jabber の第660回「TypeScript Success: Integration, Type Checking, and Generics」に出演した。
-- 原文引用: 引用なし（出演の事実のみを記録する。発言内容の精読は未実施）
+- 原文引用: 引用なし（発言内容は音声で確認し、要旨のみを記録する）
 - 情報源: third-party-javascript-jabber-660
-- 出所の確かさ: 高（主催・番組側の公式ページで確認、2026-11-05 の棚卸し oq-005）
+- 出所の確かさ: 高（主催・番組側の公式ページで確認、2026-11-05 の棚卸し oq-005。同日に音声で本人の発言を確認し、情報源の格付けを1へ更新した）
 - 内容の裏付け: 対象外（出演の存在自体が主題）
 - 主張の状態: 新規
-- メモ: URL は運営元 Top End Devs の公式エピソード一覧ページ。参照先: https://topenddevs.com/podcasts/javascript-jabber?p=489&page=5
+- メモ: URL は運営元 Top End Devs の公式エピソード一覧ページ。音声確認の留保として、エピソード内に動的に挿入された広告区間があり、その区間は本人の発言ではない。参照先: https://topenddevs.com/podcasts/javascript-jabber?p=489&page=5
 
 ### 2025-01-02: AI SDK の採用方針を記事で明言した
 
@@ -180,6 +180,16 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 - 内容の裏付け: 対象外（本人の方針表明自体が主題）
 - 主張の状態: 新規
 - メモ: 参照先: https://www.aihero.dev/vercel-ai-sdk
+
+### 2025-08-04: The Developer's Journey に出演しキャリア遍歴を語った
+
+- 要約: ポッドキャスト The Developer's Journey の回『Imposter Syndrome is Lying to You』に出演した。演劇専攻・歌唱講師という非伝統的な経歴から開発者になった経緯、インポスター症候群との付き合い方、DevRel という職種との出会い、昇進・昇給は社内で声を上げることと転職で得られるという持論を語った。AI エンジニアリング論は薄めである。
+- 原文引用: 引用なし（発言内容は音声で確認し、要旨のみを記録する）
+- 情報源: developers-journey-ep4
+- 出所の確かさ: 高（番組公式ページで確認し、2026-11-05 に音声で本人の発言と話者を確認）
+- 内容の裏付け: 対象外（本人の経歴の語り自体が主題）
+- 主張の状態: 新規
+- メモ: ホストは Ronald Dolph と Olivia McVicker。参照先: https://shows.acast.com/the-developers-journey/episodes/developers-journey-episode-4-matt-pocock
 
 ### 2025-11-28: Evalite v1 プレビューを公開した
 
@@ -723,13 +733,13 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 
 ### 2026-04-24: AI Engineer のワークショップ解説「Full Walkthrough: Workflow for AI Coding」の動画が公開された
 
-- 要約: AI Engineer 公式の講演ページで、AI コーディングのワークフローを歩行解説する96分の動画が公開された（2026-04-24 は動画の公開日）。
-- 原文引用: 引用なし（出演の事実のみを記録する。発言内容の精読は未実施）
+- 要約: AI Engineer 公式の講演ページで、AI コーディングのワークフローを歩行解説する96分の動画が公開された（2026-04-24 は動画の公開日）。音声で確認した内容は、/grill-me による要件の詰め、垂直スライスへの分解、曳光弾（tracer bullet）による即時フィードバックの確保、issue 運用を演習で示すものである。
+- 原文引用: 引用なし（発言内容は音声で確認し、要旨のみを記録する）
 - 情報源: third-party-aie-workshop-ai-coding-walkthrough
-- 出所の確かさ: 高（主催・番組側の公式ページで確認、2026-11-05 の棚卸し oq-005）
+- 出所の確かさ: 高（主催・番組側の公式ページで確認、2026-11-05 の棚卸し oq-005。同日に音声で本人の発言を確認し、情報源の格付けを1へ更新した）
 - 内容の裏付け: 対象外（出演の存在自体が主題）
 - 主張の状態: 新規
-- メモ: どの回（edition）のワークショップかは未特定。音声での発言確認は未了であり、格付けは2のままである。参照先: https://ai.engineer/talks/-QFHIoCo-Ko
+- メモ: どの回（edition）のワークショップかは未特定。音声で確認したところ、実施は AI Engineer Europe 2026 の前日で、翌日の基調講演と対をなす。参照先: https://ai.engineer/talks/-QFHIoCo-Ko
 
 ### 2026-04-30: スキル変更履歴でユビキタス言語と grill-with-docs の導入を告知した
 
@@ -763,23 +773,23 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 
 ### 2026-06-18: David Ondrej の動画でエージェント的エンジニアリングのワークフローを語った
 
-- 要約: David Ondrej の YouTube 動画「Matt Pocock's Agentic Engineering Workflow (just copy him)」に出演し、エージェント的エンジニアリングのワークフローを語った。
-- 原文引用: 引用なし（出演の事実のみを記録する。発言内容の精読は未実施）
+- 要約: David Ondrej の YouTube 動画「Matt Pocock's Agentic Engineering Workflow (just copy him)」に出演し、エージェント的エンジニアリングのワークフローを語った。音声で確認した中心は、モデルそのものよりハーネス（実行環境）を改善せよという主張と、計画は Claude Code、実装は自作の Sandcastle で AFK に回すという本人の運用である。
+- 原文引用: 引用なし（発言内容は音声で確認し、要旨のみを記録する）
 - 情報源: third-party-david-ondrej-agentic-workflow
-- 出所の確かさ: 中（動画ページは直接確認したが、公開日は第三者の書き起こしリポジトリ由来、2026-11-05 の棚卸し oq-005）
+- 出所の確かさ: 中（動画ページは直接確認したが、公開日は第三者の書き起こしリポジトリ由来、2026-11-05 の棚卸し oq-005。同日に音声で本人の発言を確認し、情報源の格付けを1へ更新した）
 - 内容の裏付け: 対象外（出演の存在自体が主題）
 - 主張の状態: 新規
-- メモ: 公開日 2026-06-18 は第三者の書き起こしリポジトリ由来であり、留保とする。音声での発言確認は未了。参照先: https://www.youtube.com/watch?v=nQwJVHCtDDY
+- メモ: 公開日 2026-06-18 は第三者の書き起こしリポジトリ由来であり、留保とする。発言内容は音声で確認済み（モデル名や版への言及は収録日 2026-05-17 時点のもの）。参照先: https://www.youtube.com/watch?v=nQwJVHCtDDY
 
 ### 2026-06-30: AI Engineer World's Fair 2026 でエージェントスキルの講演（収録）が使われた
 
-- 要約: AI Engineer World's Fair 2026 で「Building Great Agent Skills: The Missing Manual」と題して講演した。本人は家庭の事情で現地に参加できず、収録した講演が使われた。
-- 原文引用: 引用なし（出演の事実のみを記録する。発言内容の精読は未実施）
+- 要約: AI Engineer World's Fair 2026 で「Building Great Agent Skills: The Missing Manual」と題して講演した。本人は家庭の事情で現地に参加できず、収録した講演が使われた。音声で確認した内容は、Skill Hell の問題提起と、スキルを steps と reference の2単位で構成し SKILL.md を小さく保つ設計論である。
+- 原文引用: 引用なし（発言内容は音声で確認し、要旨のみを記録する）
 - 情報源: third-party-aie-worlds-fair-2026-agent-skills
-- 出所の確かさ: 高（主催・番組側の公式ページで確認、2026-11-05 の棚卸し oq-005）
+- 出所の確かさ: 高（主催・番組側の公式ページで確認、2026-11-05 の棚卸し oq-005。同日に音声で本人の発言を確認し、情報源の格付けを1へ更新した）
 - 内容の裏付け: 対象外（出演の存在自体が主題）
 - 主張の状態: 新規
-- メモ: 音声での発言確認は未了であり、格付けは2のままである。参照先: https://ai.engineer/talks/UNzCG3lw6O0
+- メモ: 参照先: https://ai.engineer/talks/UNzCG3lw6O0
 
 ### 2026-07-08: スキル v1.1 を告知した（wayfinder 新設と改名）
 
@@ -791,6 +801,16 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 - 主張の状態: 新規
 - メモ: 参照先: https://www.aihero.dev/skills/skills-changelog-v1-1-wayfinder-to-spec-to-tickets-grilling-improvements
 
+### 2026-07-31: The Unhandled Exception Podcast でエージェントスキルと戦略的プログラミングを語った
+
+- 要約: ポッドキャスト The Unhandled Exception Podcast の第88回『Agent Skills - with Matt Pocock』に出演した。戦術的なプログラミング作業は AI が担うようになったため、採用や育成は戦略的なプログラミング（正しいものを作っているか、CI 等の基盤が機能しているか）を問う形へ移るべきだと論じ、本人の /grill-me をその方向の試みと位置づけた。戦略的思考は失敗が戻ってくる長いフィードバックループでしか学べず、若手の育成が課題になるという指摘を含む。
+- 原文引用: 引用なし（発言内容は音声で確認し、要旨のみを記録する）
+- 情報源: unhandled-exception-ep88
+- 出所の確かさ: 高（番組公式ページで確認し、2026-11-05 に音声で本人の発言と話者を確認）
+- 内容の裏付け: 対象外（本人の方法論の表明自体が主題）
+- 主張の状態: 新規
+- メモ: ホストは Dan Clarke（音声の聞き取りでは表記が揺れるため、番組の公表情報で同定した）。参照先: https://unhandledexceptionpodcast.com/posts/0088-mattpocock/
+
 ### 2026-08-05: スキル v1.2 を告知した（プラグイン配布の開始）
 
 - 要約: v1.2 の変更履歴。スキル群を Claude Code プラグインとして配布開始し、全スキルに Codex 用メタデータを付けた。wait-what の新設、writing-great-skills から writing-for-agents への改名、wizard と to-questionnaire の卒業、6件の削除、grilling のラウンド制への移行を告知した。ドキュメントサイト aihero.dev/skills の開設もこの版である。
@@ -800,6 +820,16 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 - 内容の裏付け: 対象外（告知の存在自体が主題）
 - 主張の状態: 新規
 - メモ: 参照先: https://www.aihero.dev/skills/skills-changelog-v12-wait-what-writing-for-agents-claude-code-plugin-and-more
+
+### 2026-09-17: The Pragmatic Engineer のインタビューで AI スキルとソフトウェアの基礎を語った
+
+- 要約: Gergely Orosz によるインタビュー『AI Skills with Matt Pocock』（The Pragmatic Engineer）に出演した。スキル集は利用者が監査しやすく改変しやすい単純さを意図して設計したこと、エージェントの振る舞いを導く短い合言葉（leading words。例として tracer bullet）をプロンプトに繰り返し使う実践、戦略的プログラミングは多数のトレードオフの調整であり習得が難しいこと、コードベースを清潔に保つことはエージェントにとっても重要であることを語った。Total TypeScript の売上については、本人がフルコース公開時に売上が7桁に急速に達したと述べた（250万ドルという数字自体はホスト側の言及であり、主張監査 #5 に記録した）。
+- 原文引用: 引用なし（発言内容は音声で確認し、要旨のみを記録する）
+- 情報源: pragmatic-engineer-ai-skills
+- 出所の確かさ: 高（2026-11-05 にポッドキャスト／YouTube 版の音声で本人の発言と話者を確認）
+- 内容の裏付け: 対象外（本人の方法論と経験の語り自体が主題。売上数字の裏付けは主張監査 #5）
+- 主張の状態: 新規
+- メモ: 登録の正の URL はニュースレター記事であり、内容は YouTube 版（動画 ID 4DhcSPkEbwI）の音声で確認した。導入部と締めは別収録の構成で、書き起こしは会話の途中から始まる。参照先: https://newsletter.pragmaticengineer.com/p/ai-skills-with-matt-pocock
 
 ### 2026-09-24: AI Coding Dictionary の現行版（71項目）を確認した
 
@@ -813,13 +843,13 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 
 ### 2026-09-26: AI Engineer Paris 2026 の講演ページ「Fixing the PR Bottleneck」が公開された
 
-- 要約: AI Engineer Paris 2026 の公式講演ページに「Fixing the PR Bottleneck」が掲載された（Coding Agents & Software Factories トラック）。
-- 原文引用: 引用なし（出演の事実のみを記録する。発言内容の精読は未実施）
+- 要約: AI Engineer Paris 2026 の公式講演ページに「Fixing the PR Bottleneck」が掲載された（Coding Agents & Software Factories トラック）。音声で確認した内容は、ソフトウェアファクトリーのブレーキとして自動チェックと自動レビューを積み重ね、可逆な変更については人間のレビューを任意化できるという主張である。
+- 原文引用: 引用なし（発言内容は音声で確認し、要旨のみを記録する）
 - 情報源: third-party-aie-paris-2026-pr-bottleneck
-- 出所の確かさ: 高（主催・番組側の公式ページで確認、2026-11-05 の棚卸し oq-005）
+- 出所の確かさ: 高（主催・番組側の公式ページで確認、2026-11-05 の棚卸し oq-005。同日に音声で本人の発言を確認し、情報源の格付けを1へ更新した）
 - 内容の裏付け: 対象外（出演の存在自体が主題）
 - 主張の状態: 新規
-- メモ: 日付 2026-09-26 は公式講演ページの公開日表示によるもので、講演当日の日付とは限らない。音声での発言確認は未了。参照先: https://ai.engineer/talks/LlgiOCmFG_w
+- メモ: 日付 2026-09-26 は公式講演ページの公開日表示によるもので、講演当日の日付とは限らない。発言内容は音声で確認済み。参照先: https://ai.engineer/talks/LlgiOCmFG_w
 
 ### 2026-10-05: スキル v1.3 を告知した（3スキルの卒業と1件の削除）
 
