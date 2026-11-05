@@ -13,6 +13,10 @@
 # それへの push では何もしない（ループ防止）。収集時にも発行コミットは対象から除く。
 # 版上げ漏れは週次監査（最新のタグと main の先頭の一致確認）が安全網として検出する。
 # 同時実行は concurrency で直列化する（連続した push で複数の発行が競合しないように）。
+# CHANGELOG への節の追加は冪等にする: 同じ版の節が既にある場合は追加しない
+# （途中失敗で節だけが残った後の再発行で、0.8.2 の節が重複した前例がある）。
+# 既存の節と今回生成した節の内容が食い違う場合は、上書きも取りこぼしもせず、
+# 失敗させて人手の判断に委ねる。
 
 name: release
 
@@ -113,15 +117,51 @@ jobs:
             done
             echo
           } > /tmp/section.md
-          awk 'FNR==NR { sec = sec $0 "\n"; next } /^## \[/ && !done { printf "%s", sec; done = 1 } { print }' /tmp/section.md CHANGELOG.md > /tmp/changelog.new
-          mv /tmp/changelog.new CHANGELOG.md
+          # 冪等化: 同じ版の節が既にある場合は二重に追加しない。release が節を
+          # 書いた後に途中失敗すると、節だけが先行して残り、タグが無いため後続の
+          # run が同じ版を再発行して重複する（0.8.2 で実際に発生した）。
+          # 既存の節を正とし、今回生成した節と内容が一致すれば挿入を省いて発行を
+          # 続ける。食い違う場合は、黙って上書きすると生成済み節の内容が変わり、
+          # 黙って省くと対象コミットが変更履歴から落ちるため、どちらもせずに
+          # 失敗させて人手の判断に委ねる。
+          esc_version="${new_version//./\\.}"
+          if grep -qE "^## \[${esc_version}\]" CHANGELOG.md; then
+            awk -v pat="^## \\[${esc_version}\\]" '
+              $0 ~ pat { in_sec = 1 }
+              in_sec && /^## \[/ && $0 !~ pat { exit }
+              in_sec { print }
+            ' CHANGELOG.md > /tmp/section.existing
+            # 比較は見出しの日付と空行を除いた内容で行う。再実行が日を跨いでも
+            # 同じ内容なら一致とみなすためであり、空行は生成形式で固定されていて
+            # 内容としての情報を持たないためである。
+            for f in /tmp/section.md /tmp/section.existing; do
+              sed -e '1s/ - [0-9][0-9-]*$//' "$f" | grep -v '^$' > "${f}.canon"
+            done
+            if diff -q /tmp/section.md.canon /tmp/section.existing.canon > /dev/null; then
+              echo "CHANGELOG.md に v${new_version} の節が既にあり、内容が一致するため追加しません"
+            else
+              echo "::error::CHANGELOG.md の既存の v${new_version} 節と今回生成した節の内容が食い違います。重複も上書きもせずに失敗します。既存の節を正として、人手で判断してください" >&2
+              diff /tmp/section.existing.canon /tmp/section.md.canon >&2 || true
+              exit 1
+            fi
+          else
+            awk 'FNR==NR { sec = sec $0 "\n"; next } /^## \[/ && !done { printf "%s", sec; done = 1 } { print }' /tmp/section.md CHANGELOG.md > /tmp/changelog.new
+            mv /tmp/changelog.new CHANGELOG.md
+          fi
           sed -i -E "s/現在の版: v[0-9]+\.[0-9]+\.[0-9]+/現在の版: v${new_version}/" README.md
           git config user.name "ksk-muse-bot"
           git config user.email "ksk-muse-bot@users.noreply.github.com"
           git checkout -B main
           git add CHANGELOG.md README.md
-          git commit -m "chore(release): v${new_version} を発行"
-          git push origin main
+          # 節の追加を省いた場合など、変更が無いときは発行コミットを作らない
+          # （変更なしの commit は失敗するため、そのままでは再発行が完走できない）。
+          # タグ付けは従来どおり行う: 節だけが残ってタグが無い状態の回復が目的のため。
+          if git diff --cached --quiet; then
+            echo "CHANGELOG.md と README.md に変更がないため、発行コミットは作りません"
+          else
+            git commit -m "chore(release): v${new_version} を発行"
+            git push origin main
+          fi
           git tag "v${new_version}"
           git push origin "v${new_version}"
           echo "v${new_version} を発行しました（分類: ${bump}）"
