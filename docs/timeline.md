@@ -1120,3 +1120,14 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 - 内容の裏付け: なし（告知の存在自体は直接確認したが、コースの規模見込み等は本人の自己申告であり、独立した裏付けはない）
 - 主張の状態: 新規
 - メモ: 投稿時刻は個別ページの表示で 2026-10-29 05:18（タイムゾーンの明記なし。項目の日付はこの表示日による）。カードリンク「Software Factories for Real Engineers」の完全な展開 URL は https://www.aihero.dev/cohorts/software-factories-for-real-engineers-xdy1m と確定した（2026-11-05、oq-008 は解決済み）。AI Hero 側のコース資料との対応付けは oq-002 の照合と該当月の遡行で扱う。参照先: https://x.com/mattpocockuk/status/2115538750147023323
+
+### 2026-11-05: CRAP は検証可能性の部分だけが有用だと述べた
+
+- 要約: @satmca110 の「Cyclomatic complexity and function size don't matter to agents」への返信（@unclebobmartin にも言及）で、CRAP は検証可能性（カバレッジ）と可読性（循環的複雑度）を混ぜたものだが、有用なのは検証可能性の部分だけだという立場を示した。
+- 原文引用: "Yeah CRAP blends verifiability (coverage) with readability (cyclomatic complexity)
+  IMO only the verifiability part of that is useful"（2026-11-05 17:00 JST の返信。個別ページで全文を確認）
+- 情報源: x-crap-verifiability-only-useful-2026-11-05
+- 出所の確かさ: 高（本人の返信をログイン済みブラウザで直接確認、2026-11-05 の前方キャッチアップ）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2118251972608336351。循環的複雑度への評価はソフトウェア品質の議論と関連するが、継続は後の発言で確認する。

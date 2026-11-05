@@ -687,3 +687,4 @@
 {"id": "2038933558740308017", "date": "2026-03-31", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
 {"id": "2038934228826464378", "date": "2026-03-31", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
 {"id": "2038976107978904007", "date": "2026-03-31", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2118251972608336351", "date": "2026-11-05", "kind": "reply", "substantive": true, "source_id": "x-crap-verifiability-only-useful-2026-11-05", "gist": "@satmca110 への返信。CRAP は検証可能性（カバレッジ）と可読性（循環的複雑度）を混ぜたものだが、有用なのは検証可能性の部分だけだという立場。", "links": []}
