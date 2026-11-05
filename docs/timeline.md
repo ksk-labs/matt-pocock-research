@@ -451,6 +451,96 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 - 主張の状態: 新規
 - メモ: 両告知のカードの完全な展開 URL は投稿からは未確認であり、台帳ではリンク先としてコースページの URL を記録した。参照先: https://x.com/mattpocockuk/status/2016612469578314123 、 https://x.com/mattpocockuk/status/2016836177534267449 、 https://x.com/mattpocockuk/status/2016806934465163374
 
+### 2026-02-01: AI には趣味がなく、重要な判断には人間が必要だと述べた
+
+- 要約: どうプロンプトし、自動化し、Ralph 化しても、AI には依然として趣味（taste）が全くないと述べた。続く自分宛ての返信で、設計、ソフトウェアアーキテクチャ、単体テスト、ライブラリ選定など重要なものについては、依然として人間がループ内に必要だとした。また別の返信では、AI はテストを書けるが、苦手なのはリポジトリの最初のテスト、すなわちテストすべき抽象の選択だと述べた
+- 原文引用: 引用なし（ブラウザでの確認は要旨の取得であり、原文は参照先の各投稿で確認できる）
+- 情報源: x-ai-no-taste-2026-02-01、x-human-in-loop-critical-2026-02-01、x-first-test-abstraction-2026-02-01
+- 出所の確かさ: 高（本人の投稿を個別ページで確認、2026-11-05。X 遡行 2026 年 2 月分の第1部）
+- 内容の裏付け: なし（本人の見解の表明のみ。主張監査 #37、#38）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2017944093720989969 、 https://x.com/mattpocockuk/status/2017944286071763384 、 https://x.com/mattpocockuk/status/2017949996797116891
+
+### 2026-02-02: AI 入門の手順を示す引用に賛同し、スキルは目的別であるべきだと述べた
+
+- 要約: 圧倒されている開発者への1時間の AI 入門手順（Anthropic Pro の契約、Claude Code と Opus 4.5 の用意、plan mode で小さな機能を計画して自動承認で実行し、文脈を消して次へ進む練習）を示す Dmitrii Kovanikov の投稿を引用し、自分宛ての返信で、人間がループ内に入るコーディングでは当面 Plan → Execute のままだろうと述べた。TypeScript スキルの要望には、「ベストプラクティス」のようなスキルにはせず、スキルは目的のために使うものだとして、移行・型の修正・性能改善・型の抽出といった目的別の例を挙げた。ほかに、道具は1つ選んで上手くなるべきだということ、課金が遅すぎることが多くの人の間違いだということ、LLM の知識はナプキンの裏書きを一度見たようなものだという比喩を返信で述べた
+- 原文引用: 引用なし（ブラウザでの確認は要旨の取得であり、原文は参照先の各投稿で確認できる）
+- 情報源: x-plan-execute-hitl-2026-02-02、x-typescript-skills-purpose-2026-02-02、x-pick-one-tool-2026-02-02、x-pay-early-2026-02-02、x-llm-napkin-metaphor-2026-02-02
+- 出所の確かさ: 高（本人の投稿を個別ページで確認、2026-11-05。X 遡行 2026 年 2 月分の第1部）
+- 内容の裏付け: なし（本人の見解と方針の表明のみ。主張監査 #39）
+- 主張の状態: 新規
+- メモ: 引用投稿そのもの（ID 2018085282743284004）は台帳のみに記録した。参照先: https://x.com/mattpocockuk/status/2018086756940161229 、 https://x.com/mattpocockuk/status/2018306028702416972 、 https://x.com/mattpocockuk/status/2018280443049652306 、 https://x.com/mattpocockuk/status/2018303144879349828 、 https://x.com/mattpocockuk/status/2018327688725885068
+
+### 2026-02-03: 運用中のスキル一覧を示し、Plan Mode は JIT ドキュメントだと述べた
+
+- 要約: 現在運用中のスキルとして write-a-prd、make-refactor-request、tdd、design-an-interface、write-a-skill の5件を挙げ、まずニュースレターで共有する予定だとした（翌日にはスキルリポジトリが作成された。下記 2026-02-03 の項目）。返信では、/plans や /architecture のフォルダを維持するのは良くないとし、Plan Mode はコードの状態に基づく JIT ドキュメントのようなものだと述べた。あわせて、JIT ドキュメントは古い文書の危険を消すだけでなく、Claude Code が次に必要な分だけの文書を作ること、探索サブエージェントには Haiku 4.5 を使っていることを説明した。ほかに、JavaScript のパッケージ定義の道具の弱さ、AI は実装に密結合したテストを書いて「テスト済み」と言いがちだという批判、Claude Code を全てに使っていること、サイトに LLM 向けの sitemap.md を追加したことを述べた
+- 原文引用: 引用なし（ブラウザでの確認は要旨の取得であり、原文は参照先の各投稿で確認できる）
+- 情報源: x-skills-currently-running-2026-02-03、x-plan-mode-jit-docs-2026-02-03、x-jit-docs-haiku-explore-2026-02-03、x-js-packages-tooling-2026-02-03、x-tests-coupled-implementation-2026-02-03、x-cc-for-everything-2026-02-03、x-aihero-sitemap-md-2026-02-03
+- 出所の確かさ: 高（本人の投稿を個別ページで確認、2026-11-05。X 遡行 2026 年 2 月分の第1部）
+- 内容の裏付け: なし（本人の発言のみ。運用中スキルの実物との照合は未実施。主張監査 #40、#41）
+- 主張の状態: 再確認された（JIT Documentation の着想（2026-01-10、主張監査 #19）を、Plan Mode の仕組みとして具体化した）
+- メモ: 参照先: https://x.com/mattpocockuk/status/2018651995830362324 、 https://x.com/mattpocockuk/status/2018620473886572556 、 https://x.com/mattpocockuk/status/2018624908402606399 、 https://x.com/mattpocockuk/status/2018636629095702992 、 https://x.com/mattpocockuk/status/2018637171742118228 、 https://x.com/mattpocockuk/status/2018600408378118188 、 https://x.com/mattpocockuk/status/2018433549435613278
+
+### 2026-02-04: AI は悪いコードベースで悪いのであり、規模の問題ではないと述べた
+
+- 要約: AI は大きなコードベースで悪いのではなく、悪いコードベースで悪いと述べた。AI には記憶がなく、人間のように頭をぶつけ続けて理解を蓄積できないためであり、良く構造化されたコードベース（関連コードの集約、深いモジュールの単純なインターフェース、型とテストのフィードバックループ）では新しい開発者がすぐ貢献できる。問題は AI ではなく、あなたのコードかもしれない、というのが趣旨である。一連の返信で、問題は規模ではなく質（新しい開発者がどれだけ速く立ち上がって貢献できるか）であること、20年前の本が AI 向けのコードベース構造を正確に述べていること、文書は必要最小限でよく Plan mode が JIT ドキュメントを生成すること、人間は記憶を蓄積できるが LLM は映画『メメント』の主人公のようだということ、文脈を毎回ゼロから構築するのは古いキャッシュを心配しなくてよい強みだということを補足した
+- 原文引用: 引用なし（ブラウザでの確認は要旨の取得であり、原文は参照先の各投稿で確認できる）
+- 情報源: x-ai-bad-codebases-2026-02-04、x-quality-not-size-2026-02-04、x-old-books-codebase-structure-2026-02-04、x-minimal-docs-jit-2026-02-04、x-llm-memento-2026-02-04、x-fresh-context-strength-2026-02-04
+- 出所の確かさ: 高（本人の投稿を個別ページで確認、2026-11-05。X 遡行 2026 年 2 月分の第1部）
+- 内容の裏付け: なし（本人の投稿と返信のみ。主張監査 #42）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2019042507871429104 、 https://x.com/mattpocockuk/status/2019045280436687166 、 https://x.com/mattpocockuk/status/2019051485321904597 、 https://x.com/mattpocockuk/status/2019058549649703331 、 https://x.com/mattpocockuk/status/2019061350899548393 、 https://x.com/mattpocockuk/status/2019063291117502507
+
+### 2026-02-05: PRD はスプリント後に捨て、進捗はコミットメッセージで受け渡すと述べた。あわせて AI コーディングコースの構成案を示した
+
+- 要約: @TomasJansson とのやり取りで、PRD はいずれ古くなるので捨てるべきだが、スプリントの間は範囲決めの文脈として残すこと、計画の成果物は即座にアーカイブしコードとテストが最終的な証明であることを述べた。進捗の受け渡しについては、1月23日の実験案（progress.txt をやめる）から進み、コミットメッセージへ移行したと述べた。進捗記録は進捗報告ではなく、タスク選択の平滑化関数（比較的一定のタスク量にするため）だという位置づけも示した。同日、AI コーディングコースの構成案（Day 1 基礎、Day 2 ステアリング、Day 3 計画、Day 4 フィードバックループ、Day 5 Ralph、Day 6 高度なパターン）と制作中であることを示した。実践面では、ai-interviewer の PRD で Ralph を AFK 実行すること、Ralph プロンプトの優先順位（重大なバグ修正、開発基盤、新機能の tracer bullet、仕上げ、リファクタ）、タスクリストは作らない実験、プロンプトで「起きにくく」せずリントルールで「不可能」にすること、PRD を行ごとにレビューしないこと（対話の質で信頼する）などを相次いで述べた
+- 原文引用: 引用なし（ブラウザでの確認は要旨の取得であり、原文は参照先の各投稿で確認できる）
+- 情報源: x-prd-kill-after-sprint-2026-02-05、x-prd-scoping-context-2026-02-05、x-archive-plan-code-is-proof-2026-02-05、x-progress-commit-messages-2026-02-05、x-ai-coding-course-outline-2026-02-05、x-ralph-afk-ai-interviewer-2026-02-05、x-ralph-prompt-priorities-2026-02-05、x-no-task-list-2026-02-05、x-not-tracking-tasks-2026-02-05、x-course-patterns-2026-02-05、x-prd-no-line-review-2026-02-05、x-lint-rules-impossible-2026-02-05、x-always-read-code-lint-2026-02-05、x-custom-eslint-rule-2026-02-05、x-specify-outcomes-loop-decides-2026-02-05、x-ralph-match-engineer-behavior-2026-02-05、x-main-branch-protection-stance-2026-02-05、x-sandbox-vs-playwright-mcp-2026-02-05
+- 出所の確かさ: 高（本人の投稿を個別ページで確認、2026-11-05。X 遡行 2026 年 2 月分の第1部）
+- 内容の裏付け: なし（本人の発言のみ。主張監査 #43〜#48）
+- 主張の状態: 改訂された（進捗の受け渡しは、2026-01-23 の実験案（主張監査 #20）からコミットメッセージ方式へ移行したと本人が述べた）
+- メモ: 参照先: https://x.com/mattpocockuk/status/2019138067807006774 、 https://x.com/mattpocockuk/status/2019138137709273522 、 https://x.com/mattpocockuk/status/2019132883261354463 、 https://x.com/mattpocockuk/status/2019151154064564449 、 https://x.com/mattpocockuk/status/2019347035733033267 、 https://x.com/mattpocockuk/status/2019371109951721661 、 https://x.com/mattpocockuk/status/2019373096873169196 、 https://x.com/mattpocockuk/status/2019378279640129981 、 https://x.com/mattpocockuk/status/2019392767328416099 、 https://x.com/mattpocockuk/status/2019386855620251767
+
+### 2026-02-06: Anthropic の記事と自分の実験の結論が一致すると述べ、並列エージェントの問いを立てた
+
+- 要約: Anthropic のエンジニアリング記事に Ralph ループが取り上げられ、自分の実験と同じ結論（フィードバックループの重要性、重要なコードでの HITL と AFK のバランス）に達しているのが嬉しいと述べた（記事は並列 Claude で C コンパイラを構築するもの）。ほかに、Claude Code のフックは端末を見る必要があるときに音を鳴らすためだけに使っていること、バイパス権限で回しつつ Git への破壊力は持たせない妥協として承認フックが良いこと、タスクロックつきで複数のエージェントを並列実行する実験（git をロック機構にする）を問いかけたこと、AI によるマージ競合の解決は非常に安いためタスクの分散は事前に計画しなくてよいことを述べた
+- 原文引用: 引用なし（ブラウザでの確認は要旨の取得であり、原文は参照先の各投稿で確認できる）
+- 情報源: x-anthropic-ralph-convergence-2026-02-06、x-claude-code-hooks-ding-2026-02-06、x-bypass-permissions-compromise-2026-02-06、x-parallel-agents-git-lock-2026-02-06、x-merge-conflict-cheap-2026-02-06
+- 出所の確かさ: 高（本人の投稿を個別ページで確認、2026-11-05。X 遡行 2026 年 2 月分の第1部）
+- 内容の裏付け: なし（Anthropic の記事自体は材料内に未取得であり、カードのタイトルとドメインのみ確認した。主張監査 #49）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2019525724453921004 、 https://x.com/mattpocockuk/status/2019460237237813571 、 https://x.com/mattpocockuk/status/2019694577117196761 、 https://x.com/mattpocockuk/status/2019755891419931067 、 https://x.com/mattpocockuk/status/2019772667742568727
+
+### 2026-02-07: フォロワーの急増を受けて自己紹介し、ワークショップの定員超過を伝えた
+
+- 要約: 一夜でのフォロワーの急増を受けて自己紹介の投稿をした。開発者であり、上位1%の開発者になるためのコースを作っていること、TypeScript の魔法使いだったが AI に移ったこと、AI のノイズと VC 資金の戯言が嫌いであり、自分が見て効果のあったことだけを教えることを述べ、最良のものはニュースレターで提供するとした。カードの表示ではニュースレターの購読者は5万人超とされていた（主張監査 #15 の表示とは時点が異なる）。また返信で、2月11日のライブ Ralph ワークショップは既に定員超過で追加の枠は出せず、教材は後日コース化される予定だと述べた
+- 原文引用: 引用なし（ブラウザでの確認は要旨の取得であり、原文は参照先の各投稿で確認できる）
+- 情報源: x-self-introduction-2026-02-07、x-ralph-workshop-oversubscribed-2026-02-07
+- 出所の確かさ: 高（本人の投稿を個別ページで確認、2026-11-05。X 遡行 2026 年 2 月分の第1部）
+- 内容の裏付け: なし（自己紹介と購読者数の表示は本人申告のみ。主張監査 #52）
+- 主張の状態: 新規
+- メモ: ワークショップの開催告知自体は 2026-01-22 の項目に記録済み。参照先: https://x.com/mattpocockuk/status/2019797030080537071 、 https://x.com/mattpocockuk/status/2019877415028420818
+
+### 2026-02-08: ソフトウェアのエントロピーは必然ではないと述べた
+
+- 要約: 返信で、ソフトウェアのエントロピーの原因は多くあるが、必然ではないと述べた。続く自分宛ての返信で、エントロピーについて考え、制御することは必然だが、エントロピーが発生すること自体は必然ではないと補足した
+- 原文引用: 引用なし（ブラウザでの確認は要旨の取得であり、原文は参照先の各投稿で確認できる）
+- 情報源: x-software-entropy-not-inevitable-2026-02-08、x-entropy-control-inevitable-2026-02-08
+- 出所の確かさ: 高（本人の投稿を個別ページで確認、2026-11-05。X 遡行 2026 年 2 月分の第1部）
+- 内容の裏付け: なし（本人の見解の表明のみ）
+- 主張の状態: 新規
+- メモ: 2月4日の「悪いコードベース」論（上記項目）と接続する返信群の中で述べられた。参照先: https://x.com/mattpocockuk/status/2020221436304953650 、 https://x.com/mattpocockuk/status/2020221529619845251
+
+### 2026-02-09: 計画を読むのをやめ、設計概念の共有と grilling を重視すると述べた
+
+- 要約: Claude が作る計画を読むのをやめたと述べた。Frederick P. Brooks のいう設計概念（design concept）は全ての設計者の間で共有され、全ての資産とは別にあるものであり、計画に先立つ対話の質から、自分と AI が同じ設計概念を共有しているかが分かる。AI に、自分の本能をはるかに超えて長く grilling させ、予想できる設計木の分岐を全て降りる。計画はその対話の圧縮版にすぎず、読む必要はない、というのが趣旨である。準備ができたら、自分を grill して PRD を書くスキルを共有する予定だともした。一連の返信では、情報は文書ではなくコードに置くべきだということ、コードはそれ自身に対して古くならないが文書は有用に保つための継続的な負荷だということ、文書をめぐる議論は30年続く同じ議論だということ、仕様からコードはきれいに導けないとして『達人プログラマー』の文言を引用したことを述べた
+- 原文引用: 引用なし（ブラウザでの確認は要旨の取得であり、原文は参照先の各投稿で確認できる）
+- 情報源: x-stopped-reading-plans-2026-02-09、x-info-in-code-not-docs-2026-02-09、x-code-never-stale-2026-02-09、x-docs-debate-thirty-years-2026-02-09、x-specs-to-code-pragmatic-2026-02-09
+- 出所の確かさ: 高（本人の投稿を個別ページで確認、2026-11-05。X 遡行 2026 年 2 月分の第1部）
+- 内容の裏付け: なし（本人の発言のみ。主張監査 #50、#51）
+- 主張の状態: 再確認された（grilling の方法論（主張監査 #10）の運用面を、本人の実践として表明した）
+- メモ: 参照先: https://x.com/mattpocockuk/status/2020828724740923456 、 https://x.com/mattpocockuk/status/2020845540658053378 、 https://x.com/mattpocockuk/status/2020855912286548001 、 https://x.com/mattpocockuk/status/2020856030549127645 、 https://x.com/mattpocockuk/status/2020874547919020214
+
 ### 2026-02-03: mattpocock/skills を公開した
 
 - 要約: エージェントスキル集のリポジトリを GitHub に作成した（2026-11-04 時点でスター 312,103）。説明文は『Skills for Real Engineers. Straight from my .agents directory.』。
