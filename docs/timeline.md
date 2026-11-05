@@ -1151,3 +1151,23 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 - 内容の裏付け: 対象外（発言の存在自体が主題）
 - 主張の状態: 新規
 - メモ: 参照先: https://x.com/mattpocockuk/status/2118297332383191142。抽象化の価値をめぐる立場であり、深いモジュールとインターフェースの議論（#70 ほか）と関連する。
+
+### 2026-11-05: 「Prompt of the day」— 変更を完全に検証可能にする問い
+
+- 要約: 「Prompt of the day」として「この変更を完全に検証可能にするにはどうするか」を問うプロンプトを紹介した。エージェントが変更の検証に奔走し、実際のサービスへの登録やフロントエンドのクリックまで行い、品質が大きく上がると述べた。
+- 原文引用: "Prompt of the day is a simple one: \"How do we make this change fully verifiable?\" / Makes the agent bend over backwards to verify all its changes. Signing up for real services, clicking through the frontend. Quality goes through the roof."（2026-11-05 21:05 JST の投稿。個別ページで全文を確認）
+- 情報源: x-prompt-of-the-day-fully-verifiable-2026-11-05
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-05 の前方キャッチアップ）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2118313863917564136。検証可能性を問う姿勢は CRAP の検証可能性の部分（#115）や、計画を読むのをやめた（設計概念と grilling。#50）の文脈と関連する。
+
+### 2026-11-05: スポットチェックはモジュールの境目と呼び出しシグネチャを見る
+
+- 要約: @unclebobmartin @satmca110 への返信で、スポットチェックではモジュールの実装ではなくモジュール間の境目と、それが理にかなっているかを確認すると述べた。呼び出しシグネチャ／形状のチェックに近いとした。
+- 原文引用: "@unclebobmartin @satmca110 Seems like a reasonable take / Though for me my spot checking will likely not be looking at the implementations of modules, but the seams between them and making sure they make sense. / I.e. more like call signatures/shape checking"（2026-11-05 22:28 JST の返信。個別ページで全文を確認）
+- 情報源: x-spot-check-seams-call-signatures-2026-11-05
+- 出所の確かさ: 高（本人の返信をログイン済みブラウザで直接確認、2026-11-05 の前方キャッチアップ）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2118334593904562485。モジュールの境目への着目はグレイボックス設計（#102）や、深いモジュールとインターフェースの議論（#70 ほか）と関連する。
