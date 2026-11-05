@@ -433,3 +433,257 @@
 {"id": "2027377873317728755", "date": "2026-02-27", "kind": "reply", "substantive": true, "source_id": "x-representative-sample-impossible-2026-02-27", "gist": "@codemonkeyz31 への返信。自分は起きるのを見たことがないが、起きた人を見たことはある。1人が全可能性の代表サンプルを持つことは不可能なので、備える必要があると述べた", "links": []}
 {"id": "2027637680280830104", "date": "2026-02-28", "kind": "reply", "substantive": true, "source_id": "x-tdd-skill-dont-test-type-guarantees-works-2026-02-28", "gist": "@jullerino・@theo への返信。「型システムが既に保証することをテストするな」は /tdd スキルで非常に上手くいくと述べた", "links": []}
 {"id": "2027650979248607441", "date": "2026-02-28", "kind": "reply", "substantive": false, "source_id": null, "gist": "@ryan7vv・@jullerino・@theo への返信。本文は言及とカードのみで、TDD スキルのカードを付けた", "links": null, "link_note": "リンク未確認（link unconfirmed）。カードの完全な展開 URL は未確認（2026-11-05 に個別ページで確認。最終確定分）"}
+{"id": "2027842286130704612", "date": "2026-03-01", "kind": "reply", "substantive": true, "source_id": "x-tests-bad-tests-future-cost-2026-03-01", "gist": "@FUCORY への返信。テストをめぐる応酬で、悪いテストは将来のトークンと認知的負荷のコストになると述べた", "links": []}
+{"id": "2027847487688495163", "date": "2026-03-01", "kind": "reply", "substantive": true, "source_id": "x-tests-debate-quality-2026-03-01", "gist": "@FUCORY への返信。テスト論争の続きで、テストの質が将来のコストを決めるという立場を補足した", "links": []}
+{"id": "2027850710340022683", "date": "2026-03-01", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2027852504017330257", "date": "2026-03-01", "kind": "post", "substantive": true, "source_id": "x-model-providers-default-behaviors-2026-03-01", "gist": "モデル提供者が特定の振る舞いを既定で学習させることは、当然とは期待すべきでないと述べた", "links": []}
+{"id": "2028039212528746887", "date": "2026-03-01", "kind": "post", "substantive": true, "source_id": "x-hitl-prototype-before-afk-ui-2026-03-01", "gist": "UI は AFK で回す前に、HITL で試作して確かめるべきだと述べた", "links": []}
+{"id": "2028039397275271342", "date": "2026-03-01", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2028087946537021780", "date": "2026-03-01", "kind": "post", "substantive": true, "source_id": "x-pre-commit-hooks-over-posttooluse-2026-03-01", "gist": "PostToolUse より pre-commit フックを好むと述べた（PostToolUse はノイズが多い）", "links": []}
+{"id": "2028090787838197909", "date": "2026-03-01", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2028379248981946851", "date": "2026-03-02", "kind": "post", "substantive": true, "source_id": "x-spec-destination-plan-journey-2026-03-02", "gist": "多エージェントへの入力の比喩として、SPEC.md は目的地、PLAN.md は旅程だと述べた（what と how は互いに滲み合う）", "links": []}
+{"id": "2028411911163781241", "date": "2026-03-02", "kind": "reply", "substantive": true, "source_id": "x-all-work-github-issues-feruz-2026-03-02", "gist": "@feruz_111 への返信。自分の作業はすべて GitHub issue で行い、別のチケット置き場は無いと述べた", "links": []}
+{"id": "2028416678657155490", "date": "2026-03-02", "kind": "post", "substantive": true, "source_id": "x-banned-phrases-deterministic-loop-2026-03-02", "gist": "自分の AI 文章ツールの禁止フレーズ一覧は、単なる語句の一覧ではなく、ストリームを止める決定論的なフィードバックループで強制していると述べた", "links": []}
+{"id": "2028458681889698286", "date": "2026-03-02", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2028466905871253824", "date": "2026-03-02", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2028476691337658600", "date": "2026-03-02", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2028483721582535051", "date": "2026-03-02", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2028483797340041639", "date": "2026-03-02", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2028539287055052865", "date": "2026-03-03", "kind": "post", "substantive": true, "source_id": "x-too-local-failure-mode-2026-03-03", "gist": "「ローカル過ぎる」失敗様式を述べた。ファイルを1つずつ渡すとエージェントの探索が止まる。エージェントにコードベースを積極的に探索させるべきだという立場", "links": []}
+{"id": "2028578915925852535", "date": "2026-03-03", "kind": "reply", "substantive": true, "source_id": "x-push-agent-explore-codebase-2026-03-03", "gist": "エージェントにコードベースを積極的に探索させるよう促すべきだという立場を補足した", "links": []}
+{"id": "2028742165048799335", "date": "2026-03-03", "kind": "post", "substantive": true, "source_id": "x-grill-me-twentyfour-questions-2026-03-03", "gist": "/grill-me が、PRD を書いている最中に24問連続で質問してきたと述べた", "links": []}
+{"id": "2028742615630282900", "date": "2026-03-03", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2028944332632338621", "date": "2026-03-04", "kind": "post", "substantive": true, "source_id": "x-seven-phases-ai-frameworks-video-2026-03-04", "gist": "すべての AI アプリ構築フレームワークは同じ7フェーズを共有する、という動画（8:26）を投稿した", "links": []}
+{"id": "2028965541306872197", "date": "2026-03-04", "kind": "post", "substantive": true, "source_id": "x-thousand-frameworks-2026-03-04", "gist": "開発フレームワークの氾濫に触れた投稿。後に本人が自己リポストした対象として最終パスで特定された", "links": []}
+{"id": "2028965642993361249", "date": "2026-03-04", "kind": "reply", "substantive": true, "source_id": "x-frameworks-followup-2026-03-04", "gist": "フレームワークの多さをめぐる自分の投稿への補足", "links": []}
+{"id": "2028971570371104928", "date": "2026-03-04", "kind": "post", "substantive": true, "source_id": "x-code-not-cheap-ai-age-clip-2026-03-04", "gist": "コースのクリップ「AI 時代にコードは安くない」を投稿した（動画）", "links": []}
+{"id": "2028972150451732945", "date": "2026-03-04", "kind": "reply", "substantive": true, "source_id": "x-ralph-still-used-2026-03-04", "gist": "Ralph はループ内のコーディングエージェントにすぎず、今も使っていると述べた", "links": []}
+{"id": "2028972234778292274", "date": "2026-03-04", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2029114803017462063", "date": "2026-03-04", "kind": "reply", "substantive": true, "source_id": "x-master-one-harness-2026-03-04", "gist": "ハーネスの間でミニマックスはせず、1つの道具を習熟すべきだと述べた", "links": []}
+{"id": "2029115081523351696", "date": "2026-03-04", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2029116678706000017", "date": "2026-03-04", "kind": "reply", "substantive": true, "source_id": "x-techniques-judged-by-quality-2026-03-04", "gist": "技法は人気ではなく質で判断すべきだと述べた", "links": []}
+{"id": "2029138281321857505", "date": "2026-03-04", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2029188714061074434", "date": "2026-03-04", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2029263133928309048", "date": "2026-03-05", "kind": "post", "substantive": true, "source_id": "x-dont-use-use-effect-skill-2026-03-05", "gist": "どの React アプリにもおそらく「dont-use-use-effect」スキルが要るだろうと述べた", "links": []}
+{"id": "2029272527273394285", "date": "2026-03-05", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2029289772376625433", "date": "2026-03-05", "kind": "post", "substantive": true, "source_id": "x-init-progressive-disclosure-proposal-2026-03-05", "gist": "/init は段階的開示をはるかに積極的に使い、スキルを提案すべきだと述べた。CLAUDE.md は極めて小さいものがよいという立場", "links": []}
+{"id": "2029468027884867918", "date": "2026-03-05", "kind": "post", "substantive": true, "source_id": "x-backlog-hoovering-ralph-2026-03-05", "gist": "AI がバックログを吸い上げてくれるので、自分はより積極的にバックログへ追加するようになったと述べた（開発フィードバックフォーム→GitHub issue→pnpm ralph の流れ）", "links": []}
+{"id": "2029476597460320263", "date": "2026-03-05", "kind": "post", "substantive": true, "source_id": "x-eighty-percent-afk-grey-boxes-2026-03-05", "gist": "自分の仕事は今や約80%が AFK、20%が HITL だと述べた。単純なインターフェースと境界を持つグレーボックスを設計して AI が誤魔化しにくくし、出力はアーキテクチャの変更を除いてレビューするという運用", "links": []}
+{"id": "2029478118080016703", "date": "2026-03-05", "kind": "reply", "substantive": true, "source_id": "x-hitl-afk-task-designation-2026-03-05", "gist": "タスクには HITL か AFK かを指定する（GitHub ラベルとしての運用の可能性にも触れた）と述べた", "links": []}
+{"id": "2029478351153270966", "date": "2026-03-05", "kind": "reply", "substantive": true, "source_id": "x-afk-docker-sandbox-2026-03-05", "gist": "AFK の実行は docker サンドボックスの中で回すと述べた", "links": []}
+{"id": "2029479311384731773", "date": "2026-03-05", "kind": "reply", "substantive": true, "source_id": "x-grey-box-boundaries-detail-2026-03-05", "gist": "グレーボックス設計の補足。境界の設計で、AI が誤魔化すことを難しくするという考えを述べた", "links": []}
+{"id": "2029484601698107629", "date": "2026-03-05", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2029493531400700353", "date": "2026-03-05", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2029526180169200119", "date": "2026-03-05", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2029527287666725288", "date": "2026-03-05", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2029557931587387483", "date": "2026-03-05", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2029655880401068102", "date": "2026-03-06", "kind": "post", "substantive": true, "source_id": "x-ralph-speed-phase-tsgo-2026-03-06", "gist": "Ralph の旅は段階が移ったと述べた。品質には満足したので、今は速度を最適化している（tsc から tsgo へ、turborepo のタスクキャッシュ）", "links": []}
+{"id": "2029665786449551663", "date": "2026-03-06", "kind": "reply", "substantive": true, "source_id": "x-ralph-speed-tsgo-turborepo-2026-03-06", "gist": "速度の最適化の内訳として、tsc から tsgo への移行と turborepo のタスクキャッシュを挙げた", "links": []}
+{"id": "2029674585440780314", "date": "2026-03-06", "kind": "post", "substantive": true, "source_id": "x-docker-sandbox-per-project-2026-03-06", "gist": "プロジェクトごとに新しい docker サンドボックスを用意していると述べた（認証の催促は嫌いだという留保つき）", "links": []}
+{"id": "2029682147020181914", "date": "2026-03-06", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2029812620232966503", "date": "2026-03-06", "kind": "reply", "substantive": true, "source_id": "x-no-product-comparisons-2026-03-06", "gist": "製品の比較はしないという立場を示し、Claude Code を推奨した", "links": []}
+{"id": "2029920374712873202", "date": "2026-03-06", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2030040776923553956", "date": "2026-03-07", "kind": "post", "substantive": true, "source_id": "x-builtin-sandbox-unreliable-afk-2026-03-07", "gist": "組み込みの /sandbox は AFK には頼れないと述べた（依然として許可の要求が出るし、Claude Code はそれを無視することも選べる）", "links": []}
+{"id": "2030208340236656899", "date": "2026-03-07", "kind": "post", "substantive": true, "source_id": "x-du-for-tokens-split-files-2026-03-07", "gist": "トークン版の「du」のようなものが欲しいと述べた。5K トークンを超えるファイルは分割するという基準にも触れた", "links": []}
+{"id": "2030208470042001745", "date": "2026-03-07", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2030253057427034485", "date": "2026-03-07", "kind": "reply", "substantive": true, "source_id": "x-ai-comments-real-issue-2026-03-07", "gist": "本当の問題はコメントの量ではなく、AI の書くコメントそのものだと述べた", "links": []}
+{"id": "2030262254071906349", "date": "2026-03-07", "kind": "post", "substantive": true, "source_id": "x-loop-implicit-state-machine-2026-03-07", "gist": "ループは暗黙の状態機械であると述べた", "links": []}
+{"id": "2030273135853941035", "date": "2026-03-07", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2030278487550877961", "date": "2026-03-07", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2030282307874001142", "date": "2026-03-07", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2030282492083683494", "date": "2026-03-07", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2030298289552097705", "date": "2026-03-08", "kind": "post", "substantive": true, "source_id": "x-instruction-budget-five-hundred-2026-03-08", "gist": "LLM あたりの指示予算は約500であり、各スキルがおよそ1つの指示を消費すると述べた", "links": []}
+{"id": "2030306522299834413", "date": "2026-03-08", "kind": "reply", "substantive": true, "source_id": "x-two-hundred-k-maxed-out-2026-03-08", "gist": "200K トークンで、1M コンテキストのモデルでも「MAXED OUT」の状態になると述べた", "links": []}
+{"id": "2030306793457352723", "date": "2026-03-08", "kind": "reply", "substantive": true, "source_id": "x-worry-starts-eighty-to-hundred-k-2026-03-08", "gist": "コンテキストへの懸念が始まるのは 80〜100K トークンからだと述べた", "links": []}
+{"id": "2030351698502221950", "date": "2026-03-08", "kind": "reply", "substantive": true, "source_id": "x-token-counting-bytes-over-four-2026-03-08", "gist": "おおよそのトークン数の数え方（バイト数を4で割る）で十分だと述べた", "links": []}
+{"id": "2030703744053022995", "date": "2026-03-09", "kind": "post", "substantive": true, "source_id": "x-course-creation-app-out-of-control-2026-03-09", "gist": "自分のコース制作アプリ（動画編集、プランナー、AI 文章支援、公開の仕組み）が手に負えなくなってきたと述べた", "links": []}
+{"id": "2030710737614635342", "date": "2026-03-09", "kind": "reply", "substantive": true, "source_id": "x-course-app-components-2026-03-09", "gist": "コース制作アプリの構成（動画エディタ、プランナー、AI 文章アシスタント、公開機能）に触れた", "links": []}
+{"id": "2030753438837997592", "date": "2026-03-09", "kind": "reply", "substantive": true, "source_id": "x-course-app-commits-issues-2026-03-09", "gist": "コース制作アプリは1K コミット目前で、約500件の issue をクローズした（うち498件は Claude がクローズ）と述べた", "links": []}
+{"id": "2030753617142038999", "date": "2026-03-09", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2030753811174744289", "date": "2026-03-09", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2030934823179583730", "date": "2026-03-09", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2030970248753520721", "date": "2026-03-09", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2031012854418030976", "date": "2026-03-09", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2031027087734116779", "date": "2026-03-10", "kind": "post", "substantive": true, "source_id": "x-course-sections-2026-03-10", "gist": "コースのセクション構成は Fundamentals／Steering／Planning／Feedback loops／Ralph／Taste だと述べた", "links": []}
+{"id": "2031031025581609217", "date": "2026-03-10", "kind": "reply", "substantive": true, "source_id": "x-cohort-drip-fed-two-weeks-2026-03-10", "gist": "コホートは自己ペースで2週間にわたりドリップ供給され、教材は永久に保持できる形式だと述べた", "links": []}
+{"id": "2031035022598160427", "date": "2026-03-10", "kind": "reply", "substantive": true, "source_id": "x-improve-codebase-architecture-wip-2026-03-10", "gist": "/improve-codebase-architecture スキルを作成中だと述べた", "links": []}
+{"id": "2031035392921673834", "date": "2026-03-10", "kind": "reply", "substantive": true, "source_id": "x-wont-move-to-gsd-2026-03-10", "gist": "GSD へは移らないと述べた。自分のプロセスを所有し最適化することが重要で、それを外注したくないという立場", "links": []}
+{"id": "2031035468737917153", "date": "2026-03-10", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2031077297000697970", "date": "2026-03-10", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2031361822050193477", "date": "2026-03-10", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2031368893579600209", "date": "2026-03-10", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2031752783062249643", "date": "2026-03-12", "kind": "post", "substantive": true, "source_id": "x-temporal-tc39-stage-four-2026-03-12", "gist": "Temporal が TC39 の Stage 4 に到達したと述べた（Chrome／Firefox／Deno と TypeScript の型に入った。Safari と Node はまだ）", "links": []}
+{"id": "2031754241425953052", "date": "2026-03-12", "kind": "reply", "substantive": true, "source_id": "x-temporal-availability-detail-2026-03-12", "gist": "Temporal の実装状況の内訳（ブラウザとランタイム、型の提供状況）に触れた", "links": []}
+{"id": "2031767525525008643", "date": "2026-03-12", "kind": "post", "substantive": true, "source_id": "x-new-claude-code-course-coming-2026-03-12", "gist": "新しい Claude Code コースが数日中に来ると述べた", "links": []}
+{"id": "2031779235279339895", "date": "2026-03-12", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2032101971964858667", "date": "2026-03-12", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2032140830123721097", "date": "2026-03-13", "kind": "post", "substantive": true, "source_id": "x-garbage-in-garbage-out-2026-03-13", "gist": "ゴミを入れればゴミが出ると述べた。変更可能なコードベースは変更可能なままであり、悪いコードベースはさらに悪くなるという立場", "links": []}
+{"id": "2032146397680578816", "date": "2026-03-13", "kind": "reply", "substantive": true, "source_id": "x-changeable-codebases-2026-03-13", "gist": "変更可能なコードベースが変更可能であり続けるかどうかは、その質次第だという立場を補足した", "links": []}
+{"id": "2032189705396113428", "date": "2026-03-13", "kind": "post", "substantive": true, "source_id": "x-refactoring-not-cheaper-taste-2026-03-13", "gist": "上手いリファクタリングは「かつてないほど安くなった」わけではないと述べた。エージェントにはテスト境界と疎結合についての趣味が無いため、今も人間がループの中に要るという立場", "links": []}
+{"id": "2032345636247371838", "date": "2026-03-13", "kind": "reply", "substantive": true, "source_id": "x-refactoring-human-in-loop-2026-03-13", "gist": "リファクタリングに人間が要る理由は、エージェントに趣味が無いことだという立場を補足した（「yet」付きの留保あり）", "links": []}
+{"id": "2032345924924580032", "date": "2026-03-13", "kind": "reply", "substantive": true, "source_id": "x-bake-module-test-awareness-skills-2026-03-13", "gist": "モジュールとテストへの意識を、PRD や機能のスキルに焼き込むべきだと述べた", "links": []}
+{"id": "2032386221150757024", "date": "2026-03-13", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2032400325080916138", "date": "2026-03-13", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2032404623269531663", "date": "2026-03-13", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2032801131374485766", "date": "2026-03-14", "kind": "post", "substantive": false, "source_id": null, "gist": "短文の投稿（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2033080785347948574", "date": "2026-03-15", "kind": "post", "substantive": true, "source_id": "x-anthropic-oauth-agent-sdk-question-2026-03-15", "gist": "Anthropic への公開の質問（1）: サブスクリプションの OAuth トークンで Agent SDK を駆動し、厳密にローカルな Claude Code の開発ループにだけ使うことは許されるかを尋ねた", "links": []}
+{"id": "2033097741191028760", "date": "2026-03-15", "kind": "post", "substantive": true, "source_id": "x-anthropic-oss-distribution-question-2026-03-15", "gist": "Anthropic への公開の質問（2）: そのパターンの上に作ったオープンソースのツールを配布してよいかを尋ねた", "links": []}
+{"id": "2033098312211923413", "date": "2026-03-15", "kind": "reply", "substantive": true, "source_id": "x-anthropic-docs-statements-contradiction-2026-03-15", "gist": "コンプライアンス文書と @trq212 の公開発言が互いに矛盾していることを指摘した", "links": []}
+{"id": "2033106845452169486", "date": "2026-03-15", "kind": "reply", "substantive": true, "source_id": "x-wont-teach-without-anthropic-statement-2026-03-15", "gist": "Anthropic からの声明が無い限り、このパターンは教えないと述べた", "links": []}
+{"id": "2033141495956443253", "date": "2026-03-15", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2033141830028492977", "date": "2026-03-15", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2033143876395958594", "date": "2026-03-15", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2033144142809772346", "date": "2026-03-15", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2033144471617991044", "date": "2026-03-15", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2033154424802029855", "date": "2026-03-15", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2033226839905194370", "date": "2026-03-16", "kind": "post", "substantive": true, "source_id": "x-trq212-clearer-guidance-2026-03-16", "gist": "Anthropic の @trq212 が、より明確なガイダンスの整備に取り組んでいると返信したことに触れ、続報を求めた", "links": []}
+{"id": "2033227218046878127", "date": "2026-03-16", "kind": "reply", "substantive": true, "source_id": "x-named-dri-anthropic-2026-03-16", "gist": "Anthropic 側に、名指しの直接責任者を立てるよう求めた", "links": []}
+{"id": "2033227447575998597", "date": "2026-03-16", "kind": "reply", "substantive": true, "source_id": "x-reviewing-code-delegation-rebuttal-2026-03-16", "gist": "「コードをレビューしないのは怠惰だ」という見方に反論した。規模のある開発では、厳密に e2e テストされたグレーボックスモジュール経由の委任が要り、気にするのは公開インターフェースだけだという立場", "links": []}
+{"id": "2033228018538143750", "date": "2026-03-16", "kind": "reply", "substantive": true, "source_id": "x-review-public-interfaces-only-2026-03-16", "gist": "レビューでは公開インターフェースだけを気にする形で足りるという立場を補足した", "links": []}
+{"id": "2033228700355850614", "date": "2026-03-16", "kind": "reply", "substantive": true, "source_id": "x-regulated-industries-heavy-review-2026-03-16", "gist": "規制産業では、従来どおり重いレビューが今も必要だと述べた", "links": []}
+{"id": "2033244423559987675", "date": "2026-03-16", "kind": "reply", "substantive": true, "source_id": "x-docker-sandbox-wsl-unreliable-2026-03-16", "gist": "docker サンドボックスは WSL では頼りにならず、/sandbox では不十分だと述べ、代替を求めた", "links": []}
+{"id": "2033247395543240776", "date": "2026-03-16", "kind": "reply", "substantive": true, "source_id": "x-sandbox-alternatives-request-2026-03-16", "gist": "サンドボックスの代替案を募った", "links": []}
+{"id": "2033247935861809398", "date": "2026-03-16", "kind": "reply", "substantive": true, "source_id": "x-ubiquitous-language-ddd-coming-2026-03-16", "gist": "自分の /ubiquitous-language スキルを引き合いに出した（「DDD が私に迫ってくる」）", "links": []}
+{"id": "2033248067089039613", "date": "2026-03-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2033259582575759461", "date": "2026-03-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2033267158755561898", "date": "2026-03-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2033267515317465408", "date": "2026-03-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2033283973774995687", "date": "2026-03-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2033443890989068605", "date": "2026-03-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2033475487142494447", "date": "2026-03-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2033536848895558119", "date": "2026-03-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2033574421563130048", "date": "2026-03-17", "kind": "post", "substantive": true, "source_id": "x-claude-code-for-real-engineers-announced-2026-03-17", "gist": "「Claude Code for Real Engineers」を正式に発表した。第一原理から AI コーディングを教える2週間のコホートで、要件収集から AFK 委任までを扱う", "links": []}
+{"id": "2033574424499151244", "date": "2026-03-17", "kind": "reply", "substantive": true, "source_id": "x-cohort-starts-two-weeks-forty-off-2026-03-17", "gist": "コホートは2週間後に始まり、今週だけ40%オフだと述べた", "links": []}
+{"id": "2033574426420138077", "date": "2026-03-17", "kind": "reply", "substantive": true, "source_id": "x-real-engineer-mindset-2026-03-17", "gist": "「本物のエンジニア」であることはスキルセットではなくマインドセットだと述べた", "links": []}
+{"id": "2033575387712622900", "date": "2026-03-17", "kind": "post", "substantive": true, "source_id": "x-five-daily-skills-video-2026-03-17", "gist": "毎日使う5つのスキルを紹介する動画（16:42）を投稿した。/grill-me、/write-a-prd、/prd-to-issues、/tdd、/improve-my-codebase の5つ", "links": []}
+{"id": "2033575504540733930", "date": "2026-03-17", "kind": "reply", "substantive": true, "source_id": "x-five-daily-skills-detail-2026-03-17", "gist": "毎日使う5スキルの内訳を補足した", "links": []}
+{"id": "2033586102888440235", "date": "2026-03-17", "kind": "reply", "substantive": true, "source_id": "x-course-harness-agnostic-2026-03-17", "gist": "コースの内容は大部分がハーネス非依存だ（スキル、編成、ステアリング、フィードバックループを扱う）と述べた", "links": []}
+{"id": "2033590247511015470", "date": "2026-03-17", "kind": "reply", "substantive": true, "source_id": "x-ubiquitous-language-value-per-token-2026-03-17", "gist": "ユビキタス言語のドキュメントは、トークンあたりの価値が信じられないほど高いと述べた", "links": []}
+{"id": "2033613868765794783", "date": "2026-03-17", "kind": "reply", "substantive": true, "source_id": "x-sandbox-plain-docker-container-2026-03-17", "gist": "サンドボックスは素の Docker コンテナに落ち着いたと述べた（コードを中へ入れ、パッチを取り出す運用）", "links": []}
+{"id": "2033614925470261451", "date": "2026-03-17", "kind": "reply", "substantive": true, "source_id": "x-sandbox-no-egress-control-2026-03-17", "gist": "サンドボックスの外向き通信は制御していないと述べた（やるなら Docker と iptables が必要で、そのトレードオフを受け入れている）", "links": []}
+{"id": "2033618058141466899", "date": "2026-03-17", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2033618113501999611", "date": "2026-03-17", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2033647563627212953", "date": "2026-03-17", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2033647894184575444", "date": "2026-03-17", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2033650179962777967", "date": "2026-03-17", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2033651305474908438", "date": "2026-03-17", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2033651372332126633", "date": "2026-03-17", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2033652157426123087", "date": "2026-03-17", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2033652352394186917", "date": "2026-03-17", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2033652835871535217", "date": "2026-03-17", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2033653467600798094", "date": "2026-03-17", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2033656016777449888", "date": "2026-03-17", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2033800816323129456", "date": "2026-03-17", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2033841806035562676", "date": "2026-03-17", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2033881736195498199", "date": "2026-03-17", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2033888479457808847", "date": "2026-03-17", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2033957365704196335", "date": "2026-03-18", "kind": "post", "substantive": true, "source_id": "x-end-to-end-feature-video-2026-03-18", "gist": "実際のコードベースで機能を最初から最後まで作る44分16秒の動画を投稿した（アイデアから AFK エージェント、QA まで）", "links": []}
+{"id": "2034007979448529076", "date": "2026-03-18", "kind": "reply", "substantive": true, "source_id": "x-end-to-end-video-followup-2026-03-18", "gist": "動画の内容（AFK 実行と QA の流れ）を補足した", "links": []}
+{"id": "2034011411324498334", "date": "2026-03-18", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2034257232649396457", "date": "2026-03-18", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2034274298915889604", "date": "2026-03-18", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2034274779910615284", "date": "2026-03-18", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2034307197895651394", "date": "2026-03-19", "kind": "post", "substantive": true, "source_id": "x-one-million-context-dumb-zone-2026-03-19", "gist": "1M コンテキストの実験について述べた。100K トークンを超えた先は「dumb zone」で、判断・コード・指示への追従が悪化するという観察", "links": []}
+{"id": "2034358979250319652", "date": "2026-03-19", "kind": "reply", "substantive": true, "source_id": "x-one-million-window-smart-dumb-2026-03-19", "gist": "1M のウィンドウは、100K の smart な領域と 900K の dumb な領域から成るとみるべきだと述べた", "links": []}
+{"id": "2034566040588308811", "date": "2026-03-19", "kind": "reply", "substantive": true, "source_id": "x-clearing-context-solved-2026-03-19", "gist": "150〜200K の文脈で1時間詰まった問題が、コンテキストを消して 80K で取り組むと解けたという経験を述べた", "links": []}
+{"id": "2034569293338190137", "date": "2026-03-19", "kind": "post", "substantive": true, "source_id": "x-specs-alongside-code-negative-2026-03-19", "gist": "コードの隣に仕様を置くことは純然たるマイナスだと述べた。正はコードであるという立場", "links": []}
+{"id": "2034572011175907474", "date": "2026-03-19", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2034576816518594788", "date": "2026-03-19", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2034577303208861713", "date": "2026-03-19", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2034578984554369302", "date": "2026-03-19", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2034579087453229467", "date": "2026-03-19", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2034606723894300979", "date": "2026-03-19", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2034607101289353313", "date": "2026-03-19", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2034706785391476864", "date": "2026-03-20", "kind": "reply", "substantive": true, "source_id": "x-workflow-designed-smart-zone-2026-03-20", "gist": "自分のワークフローは、タスクが smart zone の中で完了するよう設計しており、AFK には保守的な目標の数値を置いていると述べた", "links": []}
+{"id": "2034770432084070563", "date": "2026-03-20", "kind": "reply", "substantive": true, "source_id": "x-needle-benchmarks-distrusted-2026-03-20", "gist": "needle-in-a-haystack 型のベンチマークは信用しないと述べた", "links": []}
+{"id": "2034776654082363449", "date": "2026-03-20", "kind": "post", "substantive": true, "source_id": "x-poll-why-follow-me-2026-03-20", "gist": "投票「なぜ私をフォローし始めたのか」を実施した。確定結果は TypeScript 71.8%／AI 22.1%／🍿 6%、1,736票", "links": []}
+{"id": "2034909561266553202", "date": "2026-03-20", "kind": "post", "substantive": true, "source_id": "x-poll-test-boundary-confidence-2026-03-20", "gist": "「テスト境界」への自信を問う投票を実施した。「分からない」が57.8%（510票）", "links": []}
+{"id": "2034970946579095954", "date": "2026-03-20", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2034971492258132135", "date": "2026-03-20", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2034971642984604016", "date": "2026-03-20", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2034974175689916571", "date": "2026-03-20", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2034979119046565989", "date": "2026-03-20", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2034980283758334189", "date": "2026-03-20", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2035037204343378374", "date": "2026-03-21", "kind": "post", "substantive": true, "source_id": "x-ai-engineer-europe-planning-2026-03-21", "gist": "AI Engineer Europe（ロンドン）での講演とワークショップを計画中だと述べた", "links": []}
+{"id": "2035054833753821667", "date": "2026-03-21", "kind": "reply", "substantive": true, "source_id": "x-coding-agents-no-moat-2026-03-21", "gist": "コーディングエージェントに堀（moat）は無いと述べ、自分は「polyamorous」でいる（複数を使い分ける）と述べた", "links": []}
+{"id": "2035054970605608977", "date": "2026-03-21", "kind": "reply", "substantive": true, "source_id": "x-agent-polyamorous-followup-2026-03-21", "gist": "エージェント間の乗り換え・併用への姿勢を補足した", "links": []}
+{"id": "2035058359855194424", "date": "2026-03-21", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2035100118546833472", "date": "2026-03-21", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2035102094726692946", "date": "2026-03-21", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2035120155148087757", "date": "2026-03-21", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2035257127619444858", "date": "2026-03-21", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2035746949027009003", "date": "2026-03-23", "kind": "post", "substantive": true, "source_id": "x-cohort-most-successful-launch-2026-03-23", "gist": "今回のコホートは、これまでで最も成功したローンチだと述べた", "links": []}
+{"id": "2035747058326327398", "date": "2026-03-23", "kind": "reply", "substantive": true, "source_id": "x-launch-success-followup-2026-03-23", "gist": "ローンチの受け止めを補足した", "links": []}
+{"id": "2036004457247387818", "date": "2026-03-23", "kind": "post", "substantive": true, "source_id": "x-asked-non-buyers-2026-03-23", "gist": "購入しなかった人へ、何が止めたのかを尋ねた（フィードバックの募集）", "links": []}
+{"id": "2036010331370111340", "date": "2026-03-23", "kind": "reply", "substantive": true, "source_id": "x-grill-me-went-viral-2026-03-23", "gist": "/grill-me が拡散した（viral になった）と述べた", "links": []}
+{"id": "2036020928337887369", "date": "2026-03-23", "kind": "reply", "substantive": true, "source_id": "x-skills-repo-nine-k-stars-2026-03-23", "gist": "mattpocock/skills はその時点で 9K スターに達していたと述べた", "links": []}
+{"id": "2036050604917756049", "date": "2026-03-23", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2036050929070350512", "date": "2026-03-23", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2036076132924100760", "date": "2026-03-23", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2036076134790496444", "date": "2026-03-23", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2036076406241722555", "date": "2026-03-23", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2036086578674635178", "date": "2026-03-23", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2036096263683256409", "date": "2026-03-24", "kind": "post", "substantive": true, "source_id": "x-sandcastle-announced-2026-03-24", "gist": "Sandcastle を告知した。ローカルでサンドボックス化したコーディングエージェントを TypeScript で編成する道具で、Docker サンドボックス化され、100% オフラインで動き（サンドボックス内のコミットはホストへパッチで戻す）、複雑なワークフローを TypeScript で書ける。Claude／Codex／OpenCode に対応", "links": []}
+{"id": "2036110877246575031", "date": "2026-03-24", "kind": "reply", "substantive": true, "source_id": "x-sandcastle-callable-function-2026-03-24", "gist": "Sandcastle の設計上の望みとして、呼び出し可能な関数であることを挙げた", "links": []}
+{"id": "2036123170738966799", "date": "2026-03-24", "kind": "reply", "substantive": true, "source_id": "x-sandcastle-design-wants-2026-03-24", "gist": "Sandcastle の設計上の望みとして、依存は Docker Desktop のみ、GitHub ではなく git のみを使うこと、エージェント非依存であることを挙げた", "links": []}
+{"id": "2036189159363109366", "date": "2026-03-24", "kind": "reply", "substantive": true, "source_id": "x-sandcastle-no-git-credentials-2026-03-24", "gist": "サンドボックスの中へ git の資格情報を配線しない設計だと述べた", "links": []}
+{"id": "2036368101705416779", "date": "2026-03-24", "kind": "post", "substantive": true, "source_id": "x-init-improvement-video-2026-03-24", "gist": "/init の改善についての動画（11:17）を投稿した", "links": []}
+{"id": "2036382112857616476", "date": "2026-03-24", "kind": "reply", "substantive": true, "source_id": "x-ui-prototype-throwaway-route-2026-03-24", "gist": "UI デザインの進め方として、使い捨てのルートの上で試作するやり方を述べた", "links": []}
+{"id": "2036399142008688976", "date": "2026-03-24", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2036400000830165210", "date": "2026-03-24", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2036402897382973655", "date": "2026-03-24", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2036416290714255617", "date": "2026-03-24", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2036423631991918680", "date": "2026-03-24", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2036424569355985375", "date": "2026-03-24", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2036433833789211059", "date": "2026-03-24", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2036444452462477732", "date": "2026-03-24", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2036446411915485636", "date": "2026-03-24", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2036523137785872888", "date": "2026-03-25", "kind": "post", "substantive": true, "source_id": "x-codebase-most-important-prompt-2026-03-25", "gist": "既存のコードベースは、プロンプトの一部であるだけでなく、その最も重要な部分だと述べた", "links": []}
+{"id": "2036695923783295476", "date": "2026-03-25", "kind": "post", "substantive": true, "source_id": "x-design-interface-delegate-implementation-2026-03-25", "gist": "認知的負債への tip として「インターフェースを設計し、実装を委ねよ」と述べた。薄く、理解できてテスト可能なインターフェースを設計し、その内側では AI が自由に動くという考え", "links": []}
+{"id": "2036731444714680482", "date": "2026-03-25", "kind": "reply", "substantive": true, "source_id": "x-reducer-deep-module-frontend-2026-03-25", "gist": "フロントエンドのコードでは、reducer が深いモジュールにあたると述べた", "links": []}
+{"id": "2036768796065640554", "date": "2026-03-25", "kind": "reply", "substantive": true, "source_id": "x-design-it-twice-ousterhout-2026-03-25", "gist": "複数の案を作る技法の出典は Ousterhout の「Design It Twice」だと述べた", "links": []}
+{"id": "2036769152078131563", "date": "2026-03-25", "kind": "reply", "substantive": true, "source_id": "x-sandcastle-parallel-rate-limit-2026-03-25", "gist": "Sandcastle で Opus のインスタンス5つを並列実行したらレート制限に当たったと述べた", "links": []}
+{"id": "2036778553505649053", "date": "2026-03-25", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2036785849438699830", "date": "2026-03-25", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2036796168236126366", "date": "2026-03-25", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2036842294939201862", "date": "2026-03-26", "kind": "post", "substantive": true, "source_id": "x-call-to-afk-code-pipeline-2026-03-26", "gist": "自分のパイプラインを述べた。同僚や専門家との通話→文字起こし→メモ→コーディングエージェントがチケットを作る→AFK エージェントがコードを作る→繰り返し。「通話は無くせないが、コーディングは無くせる」", "links": []}
+{"id": "2036842753598902420", "date": "2026-03-26", "kind": "reply", "substantive": true, "source_id": "x-pipeline-detail-2026-03-26", "gist": "パイプラインの内訳（通話の文字起こしからチケット化までの流れ）を補足した", "links": []}
+{"id": "2036847070951113043", "date": "2026-03-26", "kind": "post", "substantive": true, "source_id": "x-sandcastle-update-backlog-2026-03-26", "gist": "Sandcastle の更新を述べた。バックログを読み、別々の worktree の上のサンドボックスで N 個の Claude を起動し、作業を対象ブランチへ戻す。すべてローカルで動く（リポジトリのカード付き）", "links": ["https://github.com/mattpocock/sandcastle"]}
+{"id": "2036847490473840680", "date": "2026-03-26", "kind": "reply", "substantive": true, "source_id": "x-sandcastle-merge-back-detail-2026-03-26", "gist": "Sandcastle が作業を対象ブランチへ統合する仕組みを補足した", "links": []}
+{"id": "2036850027591565584", "date": "2026-03-26", "kind": "post", "substantive": true, "source_id": "x-llm-statements-assume-bs-2026-03-26", "gist": "「LLM が私に何を言っても、裏付けとなる情報源を読んで確認していない限り、私は自動的に BS だと思う」と述べた。非開発者にはこの本能が無いことも指摘した", "links": []}
+{"id": "2036883710633455628", "date": "2026-03-26", "kind": "reply", "substantive": true, "source_id": "x-sycophancy-rl-loop-2026-03-26", "gist": "おべっかは RL のループに組み込まれており、「分からない」と言うことへの RL は難しいと述べた", "links": []}
+{"id": "2036909667784200542", "date": "2026-03-26", "kind": "reply", "substantive": true, "source_id": "x-conversation-commit-note-rejected-2026-03-26", "gist": "会話をコミットメモにする案を、トークンの効率が悪く向きが逆だとして退けた", "links": []}
+{"id": "2036923431543775676", "date": "2026-03-26", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2037047208307011586", "date": "2026-03-26", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2037047339957801112", "date": "2026-03-26", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2037061647592718523", "date": "2026-03-26", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2037110265796264189", "date": "2026-03-26", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2037117613990437083", "date": "2026-03-26", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2037118541212623064", "date": "2026-03-26", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2037119246879043939", "date": "2026-03-26", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2037120848788676956", "date": "2026-03-26", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2037122923371139348", "date": "2026-03-26", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2037151195312144759", "date": "2026-03-26", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2037151507091484820", "date": "2026-03-26", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2037167223874240863", "date": "2026-03-26", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2037224585926430889", "date": "2026-03-27", "kind": "post", "substantive": true, "source_id": "x-optimal-team-size-three-2026-03-27", "gist": "AI 時代の最適な開発チームの規模は約3人だと述べた（おそらく AI 以前の時代でもそうだった）", "links": []}
+{"id": "2037252253959008282", "date": "2026-03-27", "kind": "reply", "substantive": true, "source_id": "x-backlog-queue-afk-agents-2026-03-27", "gist": "issue の追跡は以前より重要になっていると述べた。バックログは、自分の AFK エージェントが読み取り、還元していくキューであるという位置づけ", "links": []}
+{"id": "2037430520636665924", "date": "2026-03-27", "kind": "reply", "substantive": true, "source_id": "x-platform-engineering-merge-2026-03-27", "gist": "プラットフォームの作業とエンジニアリングの作業は融合していくと述べた", "links": []}
+{"id": "2037463517029114319", "date": "2026-03-27", "kind": "reply", "substantive": true, "source_id": "x-anthropic-no-answer-yet-2026-03-27", "gist": "@nicolekcha への返信。Anthropic からはまだ明確な回答が無いと述べた（DM は何通か送った）", "links": []}
+{"id": "2037465922995179619", "date": "2026-03-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2037466064863310251", "date": "2026-03-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2037468112115650596", "date": "2026-03-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2037476063161241817", "date": "2026-03-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2037495027262206059", "date": "2026-03-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2037495182812123322", "date": "2026-03-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2037515255228531008", "date": "2026-03-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2037591340838539740", "date": "2026-03-28", "kind": "post", "substantive": true, "source_id": "x-hallucination-video-2026-03-28", "gist": "幻覚についての14分の動画を投稿した（AI を信頼しすぎる人には誰にでも共有してよいもの）", "links": []}
+{"id": "2037626603581124796", "date": "2026-03-28", "kind": "reply", "substantive": true, "source_id": "x-hallucination-video-followup-2026-03-28", "gist": "幻覚の動画の補足として、LLM は常に幻覚の危険にあるという見方を添えた", "links": []}
+{"id": "2037944403566727403", "date": "2026-03-29", "kind": "post", "substantive": true, "source_id": "x-llms-in-danger-of-hallucinating-2026-03-29", "gist": "LLM は常に幻覚の「危険にある」ものだと再定義した。エラー率を下げることが最も影響の大きい改善であり、懐疑的な姿勢は LLM が存在する限り有用だという立場", "links": []}
+{"id": "2038297344718868508", "date": "2026-03-30", "kind": "reply", "substantive": true, "source_id": "x-grill-you-variant-rejected-2026-03-30", "gist": "提案された答えをそのまま受け入れるだけの「grill-you」の変種を退けた。共有理解に到達するという本来の要点が崩れるためだという理由", "links": []}
+{"id": "2038679703737798881", "date": "2026-03-31", "kind": "post", "substantive": true, "source_id": "x-course-officially-most-successful-2026-03-31", "gist": "コースは公式に、これまでで最も成功したローンチになったと述べた", "links": []}
+{"id": "2038694674811048197", "date": "2026-03-31", "kind": "reply", "substantive": true, "source_id": "x-tools-less-than-approach-2026-03-31", "gist": "コースが語るのは主にソフトウェアエンジニアリングの基礎であり、Claude Code 自体については少しだけだと述べた。OpenCode や Codex への貼り替えは簡単だという見方（Tools < Approach）", "links": []}
+{"id": "2038695611944304753", "date": "2026-03-31", "kind": "post", "substantive": true, "source_id": "x-claude-code-source-exposure-2026-03-31", "gist": "npm の a.map ファイルを通じて Claude Code のソースが露出した件を報告した（約512K行、約1,900ファイルとされる）", "links": [], "link_note": "添付された GitHub カードは、漏洩の話題とは無関係と見られたため、展開 URL は記録しなかった（ブラウザ最終報告による）"}
+{"id": "2038933558740308017", "date": "2026-03-31", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2038934228826464378", "date": "2026-03-31", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
+{"id": "2038976107978904007", "date": "2026-03-31", "kind": "reply", "substantive": false, "source_id": null, "gist": "短文の返信（個別ページで ID・時刻・本文を確認。最終確定分）", "links": []}
