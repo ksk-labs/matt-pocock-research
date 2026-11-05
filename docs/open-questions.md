@@ -19,13 +19,13 @@
 ### oq-009: /posts の全掲載件数とサイトマップ外ページの総数
 
 - 問い: AI Hero の記事一覧ページ（/posts）の全掲載件数は何件か（2026-11-05 の精読では取得できた範囲で40件。追加読み込みでさらに表示されるかは未確認）。サイトマップに無い公開ページの総数は何件か（確認できたのは12件まで）。コースページ配下のレッスン URL は何件あるか（公開到達できるのは実例1件のみで、総数は未確認）。
-- 手がかり: docs/deep-aihero-skills.md 第5部（oq-002 の照合結果）。/boss/ 配下への内部リンクは未発見であり、外部流入の有無も未確認。
+- 手がかり: docs/deep-aihero-skills.md の照合結果（oq-002）。/boss/ 配下への内部リンクは未発見であり、外部流入の有無も未確認。
 - 状態: 未着手（解決にはブラウザでの追加読み込みの確認が要る。月次確認の際に併せて確認する）
 
 ### oq-010: ニュースレターの配信実態と Discord の内部
 
 - 問い: AI Hero ニュースレター本編の配信頻度はどの程度か。過去号（バックナンバー）の公開アーカイブは存在するか。Discord コミュニティの実態（名称、メンバー数）と、無料のメール登録だけで参加できるか。mattpocock.com/discord の招待リンクは現行有効か（2026-11-05 の確認では「Invite Invalid」表示）。
-- 手がかり: docs/deep-aihero-skills.md 第5部（oq-007 の照合結果）。ニュースレターの頻度はサイト内のどこにも明記されていない。
+- 手がかり: docs/deep-aihero-skills.md の照合結果（oq-007）。ニュースレターの頻度はサイト内のどこにも明記されていない。
 - 状態: 未着手（頻度の確定には購読して実測する手段が要り、Muse 専用アカウントでの購読可否の判断が前提になる）
 
 ## 解決済み
@@ -33,21 +33,21 @@
 ### oq-002: AI Hero の記事一覧とサイトマップの一致
 
 - 解決日: 2026-11-05
-- 根拠: 深掘り第1チャンクの照合（docs/deep-aihero-skills.md 第5部。情報源 aihero-posts、aihero-site）
+- 根拠: 深掘り第1チャンクの照合（docs/deep-aihero-skills.md の照合結果。情報源 aihero-posts、aihero-site）
 - 確認した内容: /posts の掲載はサイトマップの81件と一致しない。取得できた /posts の掲載は40件（2026-03-20〜2026-08-05、種別は Skill 27・Skill-changelog 4・Article 3・Post 3・Workshop 1・Cohort 1・List 1）であり、記事だけの一覧ではない。棚卸しの「81件」の内訳は、ルート記事スラッグ77エントリ（重複1件を含む。ユニーク76）＋チュートリアル索引4件＝81件と確定した。40件のうち39件はサイトマップに含まれ、1件（コホート販売ページ）はサイトマップに無い。サイトマップに無い公開ページは12件の到達を確認した（/boss/ 配下3、/cohorts/ 2、/topics/ 4、/learn、/faq、CTA ページ1）。レッスン URL は公開到達できる実例1件のみを確認した
 - 残した留保: /posts の全掲載件数（追加読み込みの有無）、サイトマップ外ページの総数、レッスン URL の総数は未確認であり、oq-009 として分離した
 
 ### oq-006: スキルの件数の数え方（27件と39件の差）
 
 - 解決日: 2026-11-05
-- 根拠: 深掘り第1チャンクの精読（docs/deep-aihero-skills.md 第3部・第4部・第5部。情報源 github-mattpocock-skills、aihero-skills-index）
+- 根拠: 深掘り第1チャンクの精読（docs/deep-skills-detail.md と docs/deep-aihero-skills.md の照合結果。情報源 github-mattpocock-skills、aihero-skills-index）
 - 確認した内容: 「27 skills」は、安定版として配布・掲載される engineering 20件＋productivity 7件の数である。一次情報の3点が一致した: (1) リポジトリのルート README の Reference 節の掲載は27件で、in-progress と misc は載らない。(2) .claude-plugin/plugin.json の skills 配列も27件で同集合と完全一致する。(3) AI Hero の /skills 索引は「27 skills」と表示し、掲載実数も27件。in-progress のカテゴリ README には「卒業するまで plugin と top-level README から除外」、misc の README には「not promoted in the plugin」と明記されている。リポジトリ内の SKILL.md 総数39件との差はこの区別で説明が付く。なお AI Hero の個別ページは28件あり、差の1件 resolving-merge-conflicts は v1.3.0 で削除・保守終了し、ページだけアーカイブとして残っている
 - 残した留保: なし（件数が変われば月次確認で再照合する）
 
 ### oq-007: ニュースレターと Discord 等の周辺チャンネルの実態
 
 - 解決日: 2026-11-05（公開情報から分かる範囲について）
-- 根拠: 深掘り第1チャンクの調査（docs/deep-aihero-skills.md 第5部。情報源 aihero-newsletter、aihero-skills-subscribe、aihero-cohort-software-factories）
+- 根拠: 深掘り第1チャンクの調査（docs/deep-aihero-skills.md の照合結果。情報源 aihero-newsletter、aihero-skills-subscribe、aihero-cohort-software-factories）
 - 確認した内容: ニュースレター（/newsletter）は無料の独立チャンネルであり、登録は氏名とメールアドレスのみで、有料コースとの抱き合わせの記述はない。購読者数はページ表示で135,400超（本人申告のみ、主張監査 #15）。/skills/subscribe は7通構成の無料メールコースであり、修了後は本編ニュースレターのリストへ移る。Discord は有料コース／コホートの付帯特典である（複数の販売ページが「private AI Hero Discord」や専用チャンネルを特典として掲げる）。発信チャンネルとしての扱いは、ニュースレターは月次確認の対象に含める価値がある（ただし頻度未確認）。Discord は有料付帯のため公開の発信としては追わない
 - 残した留保: ニュースレター本編の配信頻度（サイト内に明記なし）と過去号アーカイブの有無、Discord の内部実態と無料参加可否、mattpocock.com/discord の招待の有効性は未確認であり、oq-010 として分離した
 
