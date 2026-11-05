@@ -921,6 +921,275 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 - 主張の状態: 新規
 - メモ: 最終確定分（統合バッチ11）で追加した項目。参照先: https://x.com/mattpocockuk/status/2038679703737798881
 
+### 2026-04-01: Sandcastle の統合スレッドと、レビュー工程への投資を述べた
+
+- 要約: GitHub 統合の紹介スレッドで、Sandcastle の3種のトリガーと onSetup のベストプラクティス、/sandcastle による導入手順を説明した。レビュー工程については、熱心な首席エンジニア型の自動レビュー担当の価値、レビュー用フィードバックループを AI Hero のフィードバックループ講座で扱うこと、自動レビューの型を /code-review スキルとして使えるようになったことを述べた。同日、ラベルベースの状態機械で動く GitHub issue トリアージ用スキルの作成にも着手していた
+- 原文引用: 引用なし（ブラウザでの確認は要旨の取得であり、原文は参照先の各投稿で確認できる）
+- 情報源: x-course-controversy-sells-2026-04-01、x-github-triage-skill-building-2026-04-01、x-triage-skill-os-for-judgment-2026-04-01、x-sandcastle-announcement-2026-04-01、x-sandcastle-dockerfile-fully-open-2026-04-01、x-sandcastle-afk-framework-video-2026-04-01、x-sandcastle-run-maxiterations-ralph-2026-04-01
+- 出所の確かさ: 高（本人の投稿・返信を個別ページで確認、2026-11-06。X 遡行 2026 年 4 月分の最終確定分）
+- 内容の裏付け: なし（本人の発言のみ。なし（自動レビューの型は主張監査 #122 の前段にあたる））
+- 主張の状態: 新規
+- メモ: 最終確定分（統合バッチ12）で追加した項目。参照先: https://x.com/mattpocockuk/status/2039093004367958224
+
+### 2026-04-02: Sandcastle のコンテナ向け API への再設計と「誰もコードを読まない」時代の見方を示した
+
+- 要約: Sandcastle をコンテナ内で動く API へ作り替える再設計の方針を示した（編集済み投稿）。約27万回表示されたバイラル投稿については「投稿の寿命は1か月ではなく数日だ」と振り返った。Dario の「誰もコードを読まない未来」への反応では、プロンプトインジェクションの商用ニーズは薄れるかもしれないが、セキュリティは形を変えて残るという見方を示した
+- 原文引用: 引用なし（ブラウザでの確認は要旨の取得であり、原文は参照先の各投稿で確認できる）
+- 情報源: x-sandcastle-containerization-optional-2026-04-02、x-sandcastle-iptables-dockerfile-2026-04-02、x-sandcastle-local-dockerfile-seamless-2026-04-02、x-sandcastle-run-merges-branches-2026-04-02、x-sandcastle-run-call-workflow-2026-04-02、x-sandcastle-ai-sdk-style-api-2026-04-02、x-sandcastle-not-general-sandbox-2026-04-02、x-sandcastle-afk-not-agent-teams-2026-04-02、x-afk-sandboxing-subagents-containers-2026-04-02、x-sandcastle-promptfile-worktree-copy-2026-04-02、x-sandcastle-programmatic-usage-2026-04-02、x-afk-sandboxing-zero-permissions-2026-04-02
+- 出所の確かさ: 高（本人の投稿・返信を個別ページで確認、2026-11-06。X 遡行 2026 年 4 月分の最終確定分）
+- 内容の裏付け: なし（本人の発言のみ。なし（コンテナ向け API への再設計は主張監査 #120 の前段にあたる））
+- 主張の状態: 新規
+- メモ: 最終確定分（統合バッチ12）で追加した項目。参照先: https://x.com/mattpocockuk/status/2039388218336878645
+
+### 2026-04-03: AI Hero 記事への回答群と、Sandcastle の検証の限界を述べた
+
+- 要約: AI Hero の「/grill-me がバイラルになった」記事と「毎日使う5つのスキル」記事への補足回答を多数返した（/grill-me が効く理由、ドキュメントを持たない自己完結型であること、質問リストを事前に渡すこと、など）。Sandcastle については、出力が期待どおりかを検証する手段はなく、失敗モードを全面的に禁止するくらいしか打つ手がないと述べた
+- 原文引用: 引用なし（ブラウザでの確認は要旨の取得であり、原文は参照先の各投稿で確認できる）
+- 情報源: x-plan-mode-abandoned-grill-me-2026-04-03、x-claude-md-ball-of-mud-removal-2026-04-03、x-communication-fatigue-2026-04-03、x-plan-mode-usage-facts-2026-04-03、x-success-in-planning-plan-mode-poor-2026-04-03、x-ralph-is-looping-claude-p-2026-04-03、x-sonnet-implementation-opus-review-2026-04-03、x-quit-plan-mode-not-planning-2026-04-03、x-grilling-four-steps-assets-2026-04-03、x-plan-mode-clarification-skills-2026-04-03、x-grilling-until-shared-understanding-2026-04-03、x-grill-me-aggressive-interviewing-2026-04-03
+- 出所の確かさ: 高（本人の投稿・返信を個別ページで確認、2026-11-06。X 遡行 2026 年 4 月分の最終確定分）
+- 内容の裏付け: なし（本人の発言のみ）
+- 主張の状態: 新規
+- メモ: 最終確定分（統合バッチ12）で追加した項目。参照先: https://x.com/mattpocockuk/status/2039806494435074555
+
+### 2026-04-04: 自動レビューの現状と費用負担の見方を述べた
+
+- 要約: AI 生成の PR は自動レビューを通したうえで人間の目視に回す運用であり、PR の量に対して人間のレビュアーが不足していること、モデルの誤りから学ぶ仕組みはまだ無いことを述べた。費用については、重要なのは金額そのものではなく利率（rate）だという見方も示した
+- 原文引用: 引用なし（ブラウザでの確認は要旨の取得であり、原文は参照先の各投稿で確認できる）
+- 情報源: x-grill-me-step-before-process-2026-04-04、x-ai-familiarity-read-every-line-2026-04-04
+- 出所の確かさ: 高（本人の投稿・返信を個別ページで確認、2026-11-06。X 遡行 2026 年 4 月分の最終確定分）
+- 内容の裏付け: なし（本人の発言のみ。なし（主張監査 #122 の前段にあたる））
+- 主張の状態: 新規
+- メモ: 最終確定分（統合バッチ12）で追加した項目。参照先: https://x.com/mattpocockuk/status/2040101892156531134
+
+### 2026-04-05: Anthropic のサブスクリプション規約への疑問を具体例で展開した
+
+- 要約: 3月から続く未回答の問題について、毎日1回の cron で Gmail を仕分ける使い方や、妻と共有するアドレスでの利用など、具体例を列挙して許容範囲を問うスレッドを展開し、Anthropic 側の担当者との直接対話を求めた
+- 原文引用: 引用なし（ブラウザでの確認は要旨の取得であり、原文は参照先の各投稿で確認できる）
+- 情報源: x-anthropic-tos-unclarity-thread-2026-04-05、x-anthropic-tos-boundary-questions-2026-04-05、x-teaching-in-information-vacuum-2026-04-05、x-claude-code-wrapper-license-tos-2026-04-05、x-anthropic-question-still-unanswered-april-2026-04-05、x-subscription-token-tos-unclear-2026-04-05、x-clear-rules-for-recommendations-2026-04-05
+- 出所の確かさ: 高（本人の投稿・返信を個別ページで確認、2026-11-06。X 遡行 2026 年 4 月分の最終確定分）
+- 内容の裏付け: なし（本人の発言のみ。主張監査 #104 を更新）
+- 主張の状態: 新規
+- メモ: 最終確定分（統合バッチ12）で追加した項目。参照先: https://x.com/mattpocockuk/status/2040536403289764275
+
+### 2026-04-06: Sandcastle の実行機能の使い方を示した
+
+- 要約: ゲストコードのテストや静的解析のジョブを、Sandcastle の run() で回せることを示した
+- 原文引用: 引用なし（ブラウザでの確認は要旨の取得であり、原文は参照先の各投稿で確認できる）
+- 情報源: x-incentives-free-materials-rebuttal-2026-04-06
+- 出所の確かさ: 高（本人の投稿・返信を個別ページで確認、2026-11-06。X 遡行 2026 年 4 月分の最終確定分）
+- 内容の裏付け: なし（本人の発言のみ。なし（主張監査 #120 の文脈））
+- 主張の状態: 新規
+- メモ: 最終確定分（統合バッチ12）で追加した項目。参照先: https://x.com/mattpocockuk/status/2040910943287234765
+
+### 2026-04-09: 一晩エージェントの進化形は tmux 的なものだと述べた
+
+- 要約: 一晩中走らせるエージェントについて、進化した形は tmux のようなものになるという見方を示した
+- 原文引用: 引用なし（ブラウザでの確認は要旨の取得であり、原文は参照先の各投稿で確認できる）
+- 情報源: x-prototype-ui-workflow-2026-04-09
+- 出所の確かさ: 高（本人の投稿・返信を個別ページで確認、2026-11-06。X 遡行 2026 年 4 月分の最終確定分）
+- 内容の裏付け: なし（本人の発言のみ）
+- 主張の状態: 新規
+- メモ: 最終確定分（統合バッチ12）で追加した項目。参照先: https://x.com/mattpocockuk/status/2042152257664278904
+
+### 2026-04-10: Sandcastle のプラガブルサンドボックス化を提案した
+
+- 要約: Sandcastle を Docker から切り離し、ローカルでもリモートでも任意のサンドボックスで任意のコーディングエージェントと動くオーケストレーターにする提案を投稿し（GitHub Issue #250 のカード付き）、フィードバックを求めた。あわせて Anthropic のスタッフエンジニア募集にも言及した
+- 原文引用: 引用なし（ブラウザでの確認は要旨の取得であり、原文は参照先の各投稿で確認できる）
+- 情報源: x-delegation-deep-module-interiors-2026-04-10、x-grill-me-139-questions-record-2026-04-10、x-plan-mode-underperforms-2026-04-10、x-align-design-concepts-before-prd-2026-04-10、x-grilling-modeled-on-pm-stamina-2026-04-10、x-sandcastle-pluggable-sandbox-proposal-2026-04-10、x-just-bash-overconstrains-agents-2026-04-10、x-sandcastle-bind-mount-remote-patch-2026-04-10、x-draft-prs-not-read-policy-2026-04-10、x-prd-is-destination-document-2026-04-10
+- 出所の確かさ: 高（本人の投稿・返信を個別ページで確認、2026-11-06。X 遡行 2026 年 4 月分の最終確定分）
+- 内容の裏付け: なし（本人の発言のみ。主張監査 #120）
+- 主張の状態: 新規
+- メモ: 最終確定分（統合バッチ12）で追加した項目。参照先: https://x.com/mattpocockuk/status/2042301280849179015
+
+### 2026-04-12: CODE_STANDARDS.md の整備と、規約読み込みのトレードオフを述べた
+
+- 要約: 以前の CODE_STANDARDS.md をエージェントに読ませてレビューさせる型と、コーディング規約をスキルとして公開する構想を述べた（編集済み投稿）。規約を毎回読み込ませること自体がモデルの能力を下げるトレードオフになるとの指摘にも答えた
+- 原文引用: 引用なし（ブラウザでの確認は要旨の取得であり、原文は参照先の各投稿で確認できる）
+- 情報源: x-code-standards-md-reviewer-agent-2026-04-12、x-architecture-in-plan-style-to-reviewer-2026-04-12、x-rgr-split-two-sessions-2026-04-12
+- 出所の確かさ: 高（本人の投稿・返信を個別ページで確認、2026-11-06。X 遡行 2026 年 4 月分の最終確定分）
+- 内容の裏付け: なし（本人の発言のみ。主張監査 #122）
+- 主張の状態: 新規
+- メモ: 最終確定分（統合バッチ12）で追加した項目。参照先: https://x.com/mattpocockuk/status/2043320548776681627
+
+### 2026-04-13: 全 PR にレビュアーエージェントを付ける運用と、作業ツリー分離の注意を述べた
+
+- 要約: PR を作るたびにレビュアーエージェントを走らせる運用を明かし、GitHub の公式エージェントではなく claude -p を使う自作スクリプトで回していると述べた。メインの作業ツリーで作業するエージェントの分離漏れによる実害（勝手なコミット、作業の上書き）にも触れた
+- 原文引用: 引用なし（ブラウザでの確認は要旨の取得であり、原文は参照先の各投稿で確認できる）
+- 情報源: x-explicit-skill-content-to-reviewer-2026-04-13、x-reviewer-agent-always-needed-2026-04-13
+- 出所の確かさ: 高（本人の投稿・返信を個別ページで確認、2026-11-06。X 遡行 2026 年 4 月分の最終確定分）
+- 内容の裏付け: なし（本人の発言のみ。主張監査 #122）
+- 主張の状態: 新規
+- メモ: 最終確定分（統合バッチ12）で追加した項目。参照先: https://x.com/mattpocockuk/status/2043347068740108758
+
+### 2026-04-14: Sandcastle v0.4.1 と、AI Hero の到達指標を報告した
+
+- 要約: Sandcastle v0.4.1 のリリースノートを転載した（Codex の使用量リミット対応、interactive の土台となるセッション API など）。AI Hero については受講者5万人・メール登録210万人に到達したと報告し、サインアップファネルの改善にも触れた。今読むなら『ドメイン駆動設計』の原著（青本）がよいという推薦や、深いモジュールへの関心も示した
+- 原文引用: 引用なし（ブラウザでの確認は要旨の取得であり、原文は参照先の各投稿で確認できる）
+- 情報源: x-sandcastle-0-4-1-release-2026-04-14、x-sandcastle-bind-mount-codex-auth-2026-04-14、x-sandcastle-any-sandbox-abstraction-2026-04-14、x-sandcastle-afk-interactive-api-2026-04-14、x-sandcastle-just-a-runner-2026-04-14、x-opencode-supported-with-cc-codex-pi-2026-04-14、x-afk-sandbox-distinction-meaningless-2026-04-14、x-sandcastle-branch-strategy-options-2026-04-14、x-sandcastle-no-prompt-streaming-resume-2026-04-14、x-i-dont-know-this-area-prompt-2026-04-14、x-workshop-two-thousand-frameworks-feedback-2026-04-14、x-process-is-context-decisions-2026-04-14、x-most-successful-workshop-ever-2026-04-14、x-own-most-code-delegate-deep-modules-2026-04-14、x-own-your-process-2026-04-14、x-build-own-controllable-skills-2026-04-14、x-good-frameworks-control-observability-2026-04-14
+- 出所の確かさ: 高（本人の投稿・返信を個別ページで確認、2026-11-06。X 遡行 2026 年 4 月分の最終確定分）
+- 内容の裏付け: なし（本人の発言のみ。主張監査 #120）
+- 主張の状態: 新規
+- メモ: 最終確定分（統合バッチ12）で追加した項目。参照先: https://x.com/mattpocockuk/status/2043773444416770285
+
+### 2026-04-15: Sandcastle に interactive() を追加し、Anthropic への不満を改めて述べた
+
+- 要約: 人間がサンドボックス内のエージェントと対話できる interactive() を発表した（翌日には「自分でもまだ使っていない未検証のコードだ」と補足した）。Claude のサブスクリプション規約の問題については、問い合わせへの反応がなく「見捨てられた気がする」と改めて述べた
+- 原文引用: 引用なし（ブラウザでの確認は要旨の取得であり、原文は参照先の各投稿で確認できる）
+- 情報源: x-open-models-not-good-enough-2026-04-15、x-sandcastle-interactive-announcement-2026-04-15、x-interactive-works-in-sandbox-2026-04-15、x-sandcastle-1-0-api-shape-first-2026-04-15、x-anthropic-ghosted-quote-2026-04-15
+- 出所の確かさ: 高（本人の投稿・返信を個別ページで確認、2026-11-06。X 遡行 2026 年 4 月分の最終確定分）
+- 内容の裏付け: なし（本人の発言のみ。主張監査 #120、#104 を更新）
+- 主張の状態: 新規
+- メモ: 最終確定分（統合バッチ12）で追加した項目。参照先: https://x.com/mattpocockuk/status/2044279986253631584
+
+### 2026-04-16: 「怠惰な DDD」と /grill-me-ddd を打ち出し、skills の15.5Kスターを報告した
+
+- 要約: /grill-me に DDD を統合する方針を示し、DDD は全部ではなく「interesting な部分だけ」を採る怠惰な採用だと説明した。ADR については、自動レビューの利用と、フォーマットは最小限にしつつ git 内のファイルで決定を保持する方針を述べた（2月の「使ったことがない、必要ない」という発言からの変化）。skills リポジトリは15.5Kスターに到達し、スターの伸びに伴い後方互換への配慮が必要になったことも明かした
+- 原文引用: 引用なし（ブラウザでの確認は要旨の取得であり、原文は参照先の各投稿で確認できる）
+- 情報源: x-catch-up-skill-idea-2026-04-16、x-prompting-advice-red-flag-2026-04-16、x-two-grilling-sessions-parallel-2026-04-16、x-ddd-might-be-the-answer-2026-04-16、x-ddd-language-into-software-2026-04-16、x-adr-in-repo-auto-reviewer-2026-04-16、x-context-map-at-repo-root-2026-04-16、x-adr-materialization-idea-2026-04-16、x-grill-me-ddd-announcement-2026-04-16、x-skills-repo-15-5k-stars-backcompat-2026-04-16
+- 出所の確かさ: 高（本人の投稿・返信を個別ページで確認、2026-11-06。X 遡行 2026 年 4 月分の最終確定分）
+- 内容の裏付け: なし（本人の発言のみ。主張監査 #121、#132、#88 を更新）
+- 主張の状態: 新規
+- メモ: 最終確定分（統合バッチ12）で追加した項目。参照先: https://x.com/mattpocockuk/status/2044649210994102681
+
+### 2026-04-17: /domain-model によるラインナップ改編と、DDD の選択的採用を明示した
+
+- 要約: /grill-me を置き換える /domain-model を中心とする新スキルラインナップを発表した。DDD の選択的採用として、良いものにユビキタス言語・境界づけられたコンテキスト・ADR、悪いものにエンティティ・値オブジェクト・集約・ドメインイベントを挙げた。プロプライエタリモデルの品質は桁違いだという評価と、Opus 4.7 で effort の既定が引き上げられたことへの注意喚起（PSA）も同日。/domain-model スレッドへの所属が推定の返信が11件ある（台帳の注記参照）
+- 原文引用: 引用なし（ブラウザでの確認は要旨の取得であり、原文は参照先の各投稿で確認できる）
+- 情報源: x-opus-4-7-effort-default-psa-2026-04-17、x-ddd-selective-adoption-good-bad-2026-04-17、x-ddd-light-touch-best-parts-2026-04-17、x-just-right-docs-framework-2026-04-17、x-ddd-draw-the-line-2026-04-17、x-adr-tracking-files-in-git-2026-04-17、x-domain-model-lineup-announcement-2026-04-17、x-ddd-minimal-terminology-bounded-context-2026-04-17、x-lazy-ddd-thin-layer-2026-04-17、x-no-lifetime-updates-guarantee-2026-04-17、x-prototype-before-prd-commit-2026-04-17、x-ready-for-agent-tag-triage-2026-04-17、x-watch-me-work-single-project-call-2026-04-17、x-own-process-or-ball-of-mud-2026-04-17、x-observability-platform-idea-2026-04-17、x-live-stream-announcement-april-17-2026-04-17
+- 出所の確かさ: 高（本人の投稿・返信を個別ページで確認、2026-11-06。X 遡行 2026 年 4 月分の最終確定分）
+- 内容の裏付け: なし（本人の発言のみ。主張監査 #121、#130）
+- 主張の状態: 新規
+- メモ: 最終確定分（統合バッチ12）で追加した項目。参照先: https://x.com/mattpocockuk/status/2044802839709372798
+
+### 2026-04-18: Slopwatch を発表し、開発者体験の摩擦を語った
+
+- 要約: コードベースの健全性を測るダッシュボード構想「Slopwatch」のプロジェクト開始を発表した（編集済み投稿）。完了したと思ってもレビューで問題が見つかる摩擦や、開発者の投稿をリポストする側を雇う視点なども述べた
+- 原文引用: 引用なし（ブラウザでの確認は要旨の取得であり、原文は参照先の各投稿で確認できる）
+- 情報源: x-slopwatch-announcement-2026-04-18、x-docs-for-humans-and-llms-2026-04-18、x-brownfield-greenfield-reverse-question-2026-04-18、x-why-followed-fundamentals-approach-2026-04-18、x-task-list-checkbox-token-waste-2026-04-18、x-still-agile-short-iterations-2026-04-18、x-domain-model-workflow-context-windows-2026-04-18
+- 出所の確かさ: 高（本人の投稿・返信を個別ページで確認、2026-11-06。X 遡行 2026 年 4 月分の最終確定分）
+- 内容の裏付け: なし（本人の発言のみ。主張監査 #127）
+- 主張の状態: 新規
+- メモ: 最終確定分（統合バッチ12）で追加した項目。参照先: https://x.com/mattpocockuk/status/2045172490121416710
+
+### 2026-04-19: Zen of Python の適用と AGENTS.md の運用知見を述べた
+
+- 要約: Zen of Python を AI コーディングの心得として重ねる見方を示した。AGENTS.md については、既に強い Claude Code では周辺的な領域で効くという見方を示した。プロンプト転送ツール（モデル側が別モデルへ橋渡しする仕組み）の開発状況にも触れた
+- 原文引用: 引用なし（ブラウザでの確認は要旨の取得であり、原文は参照先の各投稿で確認できる）
+- 情報源: x-domain-model-grill-me-plus-scaffolding-2026-04-19、x-best-model-for-grilling-2026-04-19、x-domain-model-feedback-request-2026-04-19、x-just-start-progressive-docs-2026-04-19、x-people-rush-to-answer-2026-04-19、x-context-map-md-linking-2026-04-19、x-domain-model-context-to-prd-2026-04-19
+- 出所の確かさ: 高（本人の投稿・返信を個別ページで確認、2026-11-06。X 遡行 2026 年 4 月分の最終確定分）
+- 内容の裏付け: なし（本人の発言のみ）
+- 主張の状態: 新規
+- メモ: 最終確定分（統合バッチ12）で追加した項目。参照先: https://x.com/mattpocockuk/status/2045518852012826992
+
+### 2026-04-20: プランモードを否定する2段階論と、スマートゾーン100Kの再述を示した
+
+- 要約: プランモードではなく、まず grilling（問い詰め）で線形に理解を固め、その後に作成へ入る2段階の進め方を展開した（オリジナル＋返信群）。スマートゾーンは約100Kであり、モデルはコンテキスト長ではなく設定された努力水準で頭打ちになるという見方も再述した。Slopwatch の初動画も同日に公開された
+- 原文引用: 引用なし（ブラウザでの確認は要旨の取得であり、原文は参照先の各投稿で確認できる）
+- 情報源: x-domain-model-replacement-lazy-docs-2026-04-20、x-two-phase-grilling-then-create-doc-2026-04-20、x-grilling-doc-same-context-window-2026-04-20、x-plan-mode-too-eager-2026-04-20、x-grilling-rarely-100k-tokens-2026-04-20、x-grilling-usually-under-80k-2026-04-20、x-create-doc-as-to-prd-substitute-2026-04-20、x-domain-model-in-repo-grill-me-outside-2026-04-20、x-grilling-session-rich-context-2026-04-20、x-slopwatch-first-video-2026-04-20、x-smart-zone-100k-restatement-2026-04-20、x-too-much-info-for-agents-md-2026-04-20
+- 出所の確かさ: 高（本人の投稿・返信を個別ページで確認、2026-11-06。X 遡行 2026 年 4 月分の最終確定分）
+- 内容の裏付け: なし（本人の発言のみ。主張監査 #126、#108 を更新、#127）
+- 主張の状態: 新規
+- メモ: 最終確定分（統合バッチ12）で追加した項目。参照先: https://x.com/mattpocockuk/status/2045934618990285289
+
+### 2026-04-21: AI の迎合への対抗技法と、冗長な計画文書への不満を述べた
+
+- 要約: AI の迎合への対策として、AI に自分の立場をスチールマンさせてから反証を出させる技法を紹介した。vibe coding 系ツールは長大な計画文書を生成しすぎるという不満（編集済み投稿）、100K 未満のコンテキストでも幻覚は出るという指摘、テストの薄い箇所への tdd スキルの適用なども同日
+- 原文引用: 引用なし（ブラウザでの確認は要旨の取得であり、原文は参照先の各投稿で確認できる）
+- 情報源: x-under-100k-no-hallucination-increase-2026-04-21、x-grill-me-conversation-not-exam-2026-04-21、x-when-to-skip-making-plan-2026-04-21、x-create-doc-not-my-skill-2026-04-21、x-grilling-context-awareness-2026-04-21、x-vibe-coding-tools-prototyping-2026-04-21、x-vibe-tools-for-validation-research-2026-04-21、x-grilling-needs-strong-model-2026-04-21、x-evals-skepticism-nuance-2026-04-21、x-sandcastle-monorepo-wrapper-recipe-2026-04-21、x-sandcastle-assumes-cwd-2026-04-21、x-sandcastle-monorepo-branch-problem-2026-04-21、x-ai-sycophancy-steelman-2026-04-21、x-being-wrong-unknowingly-dangerous-2026-04-21、x-complexity-moved-to-orchestration-2026-04-21
+- 出所の確かさ: 高（本人の投稿・返信を個別ページで確認、2026-11-06。X 遡行 2026 年 4 月分の最終確定分）
+- 内容の裏付け: なし（本人の発言のみ。なし（100K 未満の幻覚は主張監査 #108 の文脈））
+- 主張の状態: 新規
+- メモ: 最終確定分（統合バッチ12）で追加した項目。参照先: https://x.com/mattpocockuk/status/2046285057476706514
+
+### 2026-04-22: 不安定なテストのコストと、co-change 分析の見方を述べた
+
+- 要約: 不安定なテスト（フレーキーなテスト）のコストへの問題意識、人間による調整はフィードバックループのコストを上げるという見方、co-change（同時変更）は経路依存であり避けられないという分析を述べた
+- 原文引用: 引用なし（ブラウザでの確認は要旨の取得であり、原文は参照先の各投稿で確認できる）
+- 情報源: x-flaky-test-cost-fix-now-2026-04-22、x-pre-commit-cadence-architecture-2026-04-22、x-sandcastle-connected-to-slack-2026-04-22
+- 出所の確かさ: 高（本人の投稿・返信を個別ページで確認、2026-11-06。X 遡行 2026 年 4 月分の最終確定分）
+- 内容の裏付け: なし（本人の発言のみ）
+- 主張の状態: 新規
+- メモ: 最終確定分（統合バッチ12）で追加した項目。参照先: https://x.com/mattpocockuk/status/2046675467470540858
+
+### 2026-04-23: /grill-me の /discuss への改名を検討し、依存方向の設計観を示した
+
+- 要約: /grill-me を、歴史ある議論の型に倣って /discuss と改名する検討を明かした。モジュール間の依存方向は設計の最重要点だという見方、/to-issues を推す告知なども同日
+- 原文引用: 引用なし（ブラウザでの確認は要旨の取得であり、原文は参照先の各投稿で確認できる）
+- 情報源: x-to-prd-input-is-conversation-2026-04-23、x-afk-queue-forgot-to-launch-2026-04-23、x-tasks-short-dag-auto-review-2026-04-23、x-github-triage-demo-2026-04-23、x-software-is-language-problem-2026-04-23、x-light-ddd-on-normal-agile-2026-04-23、x-english-always-most-important-language-2026-04-23、x-split-bounded-contexts-reasoning-limits-2026-04-23、x-grill-me-to-discuss-rename-2026-04-23
+- 出所の確かさ: 高（本人の投稿・返信を個別ページで確認、2026-11-06。X 遡行 2026 年 4 月分の最終確定分）
+- 内容の裏付け: なし（本人の発言のみ。主張監査 #131）
+- 主張の状態: 新規
+- メモ: 最終確定分（統合バッチ12）で追加した項目。参照先: https://x.com/mattpocockuk/status/2047199744410124410
+
+### 2026-04-24: Sandstorm 構想を発表し、同日のうちに距離を置いた
+
+- 要約: デーモンと Slack 連携でエージェントを回す「Sandstorm」の構想を発表したが（編集済み投稿）、同日夕方には「IDE に留まりたい」と距離を置く姿勢を示した。次コース「AI Coding for Real Engineers」はハーネス非依存であること、Opus 4.7 のコスト感、ロンドンでの講演告知も同日
+- 原文引用: 引用なし（ブラウザでの確認は要旨の取得であり、原文は参照先の各投稿で確認できる）
+- 情報源: x-slack-flow-triage-implement-2026-04-24、x-slack-flow-benefits-2026-04-24、x-slack-triage-multiple-domain-model-2026-04-24、x-planning-agent-assigns-pr-branches-2026-04-24、x-all-issues-passed-ownership-caveat-2026-04-24、x-triage-planner-multiple-issues-2026-04-24、x-software-fundamentals-talk-video-2026-04-24、x-prd-in-that-language-2026-04-24、x-opus-4-7-rushes-to-implementation-2026-04-24、x-want-to-stay-in-ide-2026-04-24、x-next-course-ai-coding-real-engineers-2026-04-24、x-cc-codex-cover-80-90-percent-2026-04-24、x-align-ai-to-codebase-language-2026-04-24
+- 出所の確かさ: 高（本人の投稿・返信を個別ページで確認、2026-11-06。X 遡行 2026 年 4 月分の最終確定分）
+- 内容の裏付け: なし（本人の発言のみ。主張監査 #128、#133）
+- 主張の状態: 新規
+- メモ: 最終確定分（統合バッチ12）で追加した項目。参照先: https://x.com/mattpocockuk/status/2047349861855482072
+
+### 2026-04-25: ハーネスへの .d.ts 先行提示の要望と、用語集付きの設計改善の出荷を述べた
+
+- 要約: コーディングハーネスは、モデルの初回プロンプトにコードベースの .d.ts を含めるべきだという要望を述べた。/improve-codebase-architecture に用語集を組み合わせた改善版の出荷も報告した。数学とソフトウェアは同じ思考の異なる形式だという見方なども同日
+- 原文引用: 引用なし（ブラウザでの確認は要旨の取得であり、原文は参照先の各投稿で確認できる）
+- 情報源: x-sandstorm-maybe-name-factory-status-2026-04-25、x-prototype-then-improve-architecture-flow-2026-04-25、x-improve-codebase-architecture-glossary-2026-04-25、x-sandcastle-stacked-pr-cli-soon-2026-04-25、x-sandstorm-daemon-concept-2026-04-25、x-harness-dts-first-request-2026-04-25、x-extra-tool-calls-are-cheap-2026-04-25、x-benchmarks-teach-nothing-reputation-2026-04-25
+- 出所の確かさ: 高（本人の投稿・返信を個別ページで確認、2026-11-06。X 遡行 2026 年 4 月分の最終確定分）
+- 内容の裏付け: なし（本人の発言のみ。主張監査 #129、#12 を更新）
+- 主張の状態: 新規
+- メモ: 最終確定分（統合バッチ12）で追加した項目。参照先: https://x.com/mattpocockuk/status/2047700237918044175
+
+### 2026-04-26: ニュースレター登録への誘導を投稿した
+
+- 要約: AI Hero ニュースレターの登録を促す投稿をした（短縮リンクと棒グラフの画像付き）。当日は要旨の記録が無い返信が複数ある（台帳に明記）
+- 原文引用: 引用なし（ブラウザでの確認は要旨の取得であり、原文は参照先の各投稿で確認できる）
+- 情報源: x-domain-model-is-ul-plus-grill-me-2026-04-26
+- 出所の確かさ: 高（本人の投稿・返信を個別ページで確認、2026-11-06。X 遡行 2026 年 4 月分の最終確定分）
+- 内容の裏付け: なし（本人の発言のみ）
+- 主張の状態: 新規
+- メモ: 最終確定分（統合バッチ12）で追加した項目。参照先: https://x.com/mattpocockuk/status/2048143815404380533
+
+### 2026-04-27: /compact の見方と、スキル説明の簡潔さの基準を述べた
+
+- 要約: /compact は「変な感じ」がするという引用投稿をした（編集済み）。スキルの説明文は人間に読ませるに足る簡潔さでなければならないという基準、TypeScript 限定コースの開講予告なども同日
+- 原文引用: 引用なし（ブラウザでの確認は要旨の取得であり、原文は参照先の各投稿で確認できる）
+- 情報源: x-deliberate-compact-is-good-2026-04-27、x-skills-repo-near-23k-stars-2026-04-27、x-compact-thread-skill-improvements-2026-04-27、x-claude-code-auto-mode-evidence-2026-04-27、x-diagnose-skill-in-progress-2026-04-27
+- 出所の確かさ: 高（本人の投稿・返信を個別ページで確認、2026-11-06。X 遡行 2026 年 4 月分の最終確定分）
+- 内容の裏付け: なし（本人の発言のみ）
+- 主張の状態: 新規
+- メモ: 最終確定分（統合バッチ12）で追加した項目。参照先: https://x.com/mattpocockuk/status/2048487745144709539
+
+### 2026-04-28: /skills サイトの公開と、スキル構想の列挙を示した
+
+- 要約: 公開スキルを閲覧できる /skills サイトの公開を告知し（編集済み投稿）、使い方への回答を重ねた。AGENTS.md の完全ガイド記事の告知、未着手のスキル構想（/domain-model、/ubiquitous-language、/improve-architecture、/codebase-design）の列挙、モデルを clanker と呼ぶジョークへの反応なども同日
+- 原文引用: 引用なし（ブラウザでの確認は要旨の取得であり、原文は参照先の各投稿で確認できる）
+- 情報源: x-grill-me-eulogy-most-impactful-2026-04-28、x-skills-repo-github-trending-one-2026-04-28、x-dont-use-skills-blindly-2026-04-28、x-newsletter-signups-surge-2026-04-28、x-newsletter-essential-for-education-2026-04-28、x-afk-specified-hitl-taste-2026-04-28、x-domain-model-rename-before-videos-2026-04-28、x-skills-readme-rewrite-2026-04-28、x-skills-same-slot-no-combining-2026-04-28、x-grill-with-docs-not-code-harness-agnostic-2026-04-28、x-skills-site-launched-2026-04-28
+- 出所の確かさ: 高（本人の投稿・返信を個別ページで確認、2026-11-06。X 遡行 2026 年 4 月分の最終確定分）
+- 内容の裏付け: なし（本人の発言のみ。なし（スキル変更履歴は主張監査 #124 の前段））
+- 主張の状態: 新規
+- メモ: 最終確定分（統合バッチ12）で追加した項目。参照先: https://x.com/mattpocockuk/status/2048795562946830517
+
+### 2026-04-29: スキルリポジトリのトレンド1位をライブ配信で扱った
+
+- 要約: 自分のスキルリポジトリが GitHub トレンド1位になった理由を考えるライブ配信を行い（YouTube リンク付き。完全な URL は未確認）、当該リポジトリがトレンド1位になった理由の考察や、変更履歴の告知はライブ配信と重なったとする投稿もした
+- 原文引用: 引用なし（ブラウザでの確認は要旨の取得であり、原文は参照先の各投稿で確認できる）
+- 情報源: x-skills-any-issue-tracker-update-2026-04-29、x-skills-trending-livestream-2026-04-29、x-caveman-plugin-basis-attribution-2026-04-29
+- 出所の確かさ: 高（本人の投稿・返信を個別ページで確認、2026-11-06。X 遡行 2026 年 4 月分の最終確定分）
+- 内容の裏付け: なし（本人の発言のみ）
+- 主張の状態: 新規
+- メモ: 最終確定分（統合バッチ12）で追加した項目。参照先: https://x.com/mattpocockuk/status/2049155323047407869
+
+### 2026-04-30: スキル変更履歴の告知と、「Feedback Loops」の用語確定を示した
+
+- 要約: /ubiquitous-language の非推奨化と /grill-with-docs への移行、任意の Issue トラッカーへの対応、実験的スキル（/diagnose、/triage）の追加などを動画付きで告知した（同内容は AI Hero の変更履歴ページでも裏付けられ、既存の時系列項目にも記録がある。用語投票では Feedback Loops が80.2%（867票）を得た一方、同日夜には自動チェック（automated checks）の方が自分の定義に合うと述べた。AI Coding Dictionary の制作進行、ソフトウェアファクトリーのオープンソース化、自身の作業フロー（/grill-with-docs→/to-prd→/to-issues）の提示も同日
+- 原文引用: 引用なし（ブラウザでの確認は要旨の取得であり、原文は参照先の各投稿で確認できる）
+- 情報源: x-software-factory-open-sourced-sandcastle-2026-04-30、x-sandcastle-vs-sandbox-mechanism-2026-04-30、x-sandcastle-is-a-primitive-2026-04-30、x-skill-flow-grill-with-docs-to-issues-2026-04-30、x-setup-matt-pocock-skills-behavior-2026-04-30、x-context-md-and-adrs-lightweight-2026-04-30、x-ubiquitous-language-merged-into-grill-with-docs-2026-04-30、x-skills-changelog-april-30-2026-04-30、x-diagnose-own-tdd-loop-reads-adr-2026-04-30、x-feedback-loops-terminology-poll-2026-04-30、x-feedback-loops-definition-2026-04-30、x-automated-check-most-intuitive-term-2026-04-30、x-ai-coding-dictionary-in-progress-2026-04-30、x-automated-check-fits-definition-question-2026-04-30、x-automated-checks-are-continuous-2026-04-30、x-feedback-loops-too-big-2026-04-30、x-london-event-speaking-slot-2026-04-30、x-tickets-multiple-sessions-grilling-start-2026-04-30、x-to-prd-to-issues-rename-candidates-2026-04-30、x-to-spec-to-tickets-agreement-2026-04-30、x-subagents-context-saving-not-steering-2026-04-30、x-automated-checks-preferred-narrower-term-2026-04-30
+- 出所の確かさ: 高（本人の投稿・返信を個別ページで確認、2026-11-06。X 遡行 2026 年 4 月分の最終確定分）
+- 内容の裏付け: なし（本人の発言のみ。主張監査 #124、#123、#125、#120、#107 を更新）
+- 主張の状態: 新規
+- メモ: 最終確定分（統合バッチ12）で追加した項目。参照先: https://x.com/mattpocockuk/status/2049506712801935611
 ### 2026-02-03: mattpocock/skills を公開した
 
 - 要約: エージェントスキル集のリポジトリを GitHub に作成した（2026-11-04 時点でスター 312,103）。説明文は『Skills for Real Engineers. Straight from my .agents directory.』。

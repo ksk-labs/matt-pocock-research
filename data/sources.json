@@ -5139,6 +5139,1995 @@
       "type": "本人のX（返信）",
       "url": "https://x.com/mattpocockuk/status/2118334593904562485",
       "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-course-controversy-sells-2026-04-01",
+      "note": "2026-04-01 06:30 の返信。@Aurorayono への返信。論争こそがコースを売る最良の方法。品質・陽気さ・ごまかしのなさの評判は飾りにすぎない。対立がコースを売る（3文）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：論争こそがコースを売る最良の方法",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2039093004367958224",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-github-triage-skill-building-2026-04-01",
+      "note": "2026-04-01 19:27 の投稿。ラベルベースの状態機械で動く GitHub issue トリアージ用スキルを作成中。/github-triage を呼ぶだけで Issue を捌いて AFK エージェント向けに準備できる個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 投稿：ラベルベースの状態機械で動く GitHub issue トリアージ用スキルを…",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2039288485668913590",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-triage-skill-os-for-judgment-2026-04-01",
+      "note": "2026-04-01 19:58 の返信。自分宛ての返信。これは何も自動化しない。Issue 対応と賢い判断のための OS を AI で与えるものだ個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：これは何も自動化しない",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2039296384851939655",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-sandcastle-announcement-2026-04-01",
+      "note": "2026-04-01 23:05 の投稿。サンドボックス化されたコーディングエージェントを並列化するシンプルなフレームワークが見つからなかったので作った。名前は sandcastle（小文字表記）。run() 関数は worktree を作り、Docker 上でサンドボックス化されたエージェントを走らせる。超強力・超シンプル・100%ローカル。画像（コードスニペット）＋t.coリンク。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンク／メディアの完全な URL は未確認（台帳の link_note に記録）",
+      "title": "X 投稿：サンドボックス化されたコーディングエージェントを並列化するシンプルなフレーム…",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2039343457282531549",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-sandcastle-dockerfile-fully-open-2026-04-01",
+      "note": "2026-04-01 23:17 の返信。@seflless への返信。Dockerfile は完全に公開されているので、必要な機能は簡単に足せる。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：Dockerfile は完全に公開されているので、必要な機能は簡単に足せる",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2039346325058097623",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-sandcastle-afk-framework-video-2026-04-01",
+      "note": "2026-04-01 23:34 の投稿。AFKコーディングエージェントを統括するフレームワークを作った。名前は Sandcastle。タスクを選び、N個のエージェントを並列化し、コードをマージするまで全てAFKで使う様子を見てほしい＋動画5:06（窓の再生ボタン表示を採用。個別ページ表示は5:05）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンク／メディアの完全な URL は未確認（台帳の link_note に記録）",
+      "title": "X 投稿：AFKコーディングエージェントを統括するフレームワークを作った",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2039350619681554434",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-sandcastle-run-maxiterations-ralph-2026-04-01",
+      "note": "2026-04-01 23:48 の返信。@thesobercoder への返信。run は maxIterations パラメータを受け取る。Ralph のために作った。テンプレートに Ralph の例を足すべきだ。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：run は maxIterations パラメータを受け取る",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2039354223825932767",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-sandcastle-containerization-optional-2026-04-02",
+      "note": "2026-04-02 02:03 の返信。@bnjorogedev への返信。コンテナ化を任意にできるかもしれない。統合テスト用には既にその選択肢がある。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：コンテナ化を任意にできるかもしれない",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2039388218336878645",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-sandcastle-iptables-dockerfile-2026-04-02",
+      "note": "2026-04-02 02:05 の返信。@briancheong への返信。iptables を使えばよい。Dockerfile は公開されているので通常の Docker の手法が全部使える。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：iptables を使えばよい",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2039388602593915215",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-sandcastle-local-dockerfile-seamless-2026-04-02",
+      "note": "2026-04-02 02:13 の返信。@niko_p2 への返信。ローカルの開発環境に合わせた Dockerfile を使うとかなりシームレスになる。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：ローカルの開発環境に合わせた Dockerfile を使うとかなりシームレス…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2039390643596796070",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-sandcastle-run-merges-branches-2026-04-02",
+      "note": "2026-04-02 03:05 の返信。@saadnvd1 への返信。Sandcastle 自体は何もしない。sandcastle.run() に作られた全ブランチを渡し、エージェントにターゲットブランチへマージさせる＋リンク（sandcastle.run）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンク／メディアの完全な URL は未確認（台帳の link_note に記録）",
+      "title": "X 返信：Sandcastle 自体は何もしない",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2039403742924099695",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-sandcastle-run-call-workflow-2026-04-02",
+      "note": "2026-04-02 15:05 の返信。@OneManSaas への返信。sandcastle.run の呼び出しで全ブランチを取り込み、マージし、競合を解消し、テストする＋リンク（sandcastle.run）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンク／メディアの完全な URL は未確認（台帳の link_note に記録）",
+      "title": "X 返信：sandcastle.run の呼び出しで全ブランチを取り込み、マージし…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2039584867403374616",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-sandcastle-ai-sdk-style-api-2026-04-02",
+      "note": "2026-04-02 最終更新18:28（編集済み。元の時刻は表示されず）の投稿。今日の楽しい仕事：異なるエージェントをコンテナで走らせる AI SDK 風 API の構築。まもなく Codex が CC の仕事をプログラム的にレビューできるようになる。Sandcastle は良い感じ＋画像（コードスニペット）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンク／メディアの完全な URL は未確認（台帳の link_note に記録）",
+      "title": "X 投稿：今日の楽しい仕事：異なるエージェントをコンテナで走らせる AI SDK 風 …",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2039636169915301965",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-sandcastle-not-general-sandbox-2026-04-02",
+      "note": "2026-04-02 18:32 の返信。@GuyFronten13778 への返信。違う、これは汎用サンドボックスではなく、コーディングエージェントを動かすためのものだ。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：違う、これは汎用サンドボックスではなく…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2039637016300724322",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-sandcastle-afk-not-agent-teams-2026-04-02",
+      "note": "2026-04-02 18:34 の返信。@the_og_karan・@saadnvd1 への返信。これは100% AFK で動かせるが、エージェントチームにはできない。サブエージェントは自分自身のサブエージェントを生めないので、力不足に感じられる。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：これは100% AFK で動かせるが、エージェントチームにはできない",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2039637519831060603",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-afk-sandboxing-subagents-containers-2026-04-02",
+      "note": "2026-04-02 19:00 の返信。@devkev_ への返信。1. 適切に AFK で動かすにはエージェントをサンドボックス化する必要がある 2. サブエージェントはエージェントより力不足 3. 複数コンテナを好む。リソースをあまり食わず、積極的に片付けられる。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：1. 適切に AFK で動かすにはエージェントをサンドボックス化する必要があ…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2039644073783418975",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-sandcastle-promptfile-worktree-copy-2026-04-02",
+      "note": "2026-04-02 19:04 の返信。@Everlier への返信。1. promptFile と prompt がある 2. Sandcastle は worktree を使い、gitignore されたファイルは既定でコピーされない。copyToSandbox が worktree へコピーし、それが Docker へ bind mount される。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：1. promptFile と prompt がある 2. Sandcast…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2039645011864658397",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-sandcastle-programmatic-usage-2026-04-02",
+      "note": "2026-04-02 19:16 の返信。@carlosagsmendes への返信。Sandcastle に処理させる必要はない。プログラム的に行う：1. sandcastle.run で取り組む Issue の JSON 一覧と推奨難易度を返す 2. タスクに適したエージェントを X 個起動して行わせる＋リンク（sandcastle.run）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンク／メディアの完全な URL は未確認（台帳の link_note に記録）",
+      "title": "X 返信：Sandcastle に処理させる必要はない",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2039648158192402824",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-afk-sandboxing-zero-permissions-2026-04-02",
+      "note": "2026-04-02 21:48 の返信。@andreafspeziale への返信。AFK エージェントには間違いなく関係する。許可要求ゼロを求め、閉じ込めたい。サンドボックス化はそのために優れている。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：AFK エージェントには間違いなく関係する",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2039686530537554136",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-plan-mode-abandoned-grill-me-2026-04-03",
+      "note": "2026-04-03 05:45 の引用。@steipete の投稿（プランモードを使わない）を引用。自分もプランモードを使うのをやめた。プランはあまりに前のめりに作られ、途中で質問をほぼしてこない。計画の要点は読まれない資産を作ることではなく、LLM と同じ波長に乗ること。/grill-me 一択（大スレッド）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 引用：@steipete の投稿（プランモードを使わない）を引用",
+      "type": "本人のX（引用）",
+      "url": "https://x.com/mattpocockuk/status/2039806494435074555",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-claude-md-ball-of-mud-removal-2026-04-03",
+      "note": "2026-04-03 15:57 の返信。@CastanedaEdward への返信。チェックされない CLAUDE.md ファイルは巨大な泥団子になり、エージェントの性能を悪化させる。既定の本能は足すことではなく取り除くことにすべき。「もっと質問して」のような曖昧な指示は悪い考え＋aihero.devカード（A Complete Guide To AGENTS.md）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンク先は台帳の links に記録した",
+      "title": "X 返信：チェックされない CLAUDE.md ファイルは巨大な泥団子になり…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2039960347537191214",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-communication-fatigue-2026-04-03",
+      "note": "2026-04-03 16:02 の投稿。AI で感じている主な疲労はコミュニケーション疲労。実装は今や猛烈に速いが、要件を説明するのは遅く、無理に速めると疲れ果てる。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 投稿：AI で感じている主な疲労はコミュニケーション疲労",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2039961652762681601",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-plan-mode-usage-facts-2026-04-03",
+      "note": "2026-04-03 20:30 の返信。@orcdev・@steipete への返信。1. 自分も Pete もプランモードは使わないが計画はする 2. Pete は本格的なトークン消費家だが成果に見合う。自分は Claude の 20X Max（ここ数週間。それまでは数か月 5X）3. 最大並列は約8エージェント同時 4. 並列度を上げるほど良い計画が必要。この見立てはかなり的外れ。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：1. 自分も Pete もプランモードは使わないが計画はする 2. Pete…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2040029281720435038",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-success-in-planning-plan-mode-poor-2026-04-03",
+      "note": "2026-04-03 20:38 の返信。@onpardev・@orcdev・@steipete への返信。正直、成功はすべて計画にある。だがプランモードはその貧弱な実装だ。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：正直、成功はすべて計画にある",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2040031278599201199",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-ralph-is-looping-claude-p-2026-04-03",
+      "note": "2026-04-03 20:58 の返信。@kenwheeler・@orcdev・@steipete への返信。Ralph でも同じことができる。Ralph というラベルは外そう。要は -p で Claude をループ実行することだ。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：Ralph でも同じことができる",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2040036257363890665",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-sonnet-implementation-opus-review-2026-04-03",
+      "note": "2026-04-03 20:59 の返信。@modkin_mp・@orcdev・@steipete への返信。2番目に同意。実装に Sonnet、レビューに Opus を使い始めた。Ralph ループは同じ Explore 段階を繰り返すので少し高いが、AFK になる価値がある。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：2番目に同意",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2040036590961975614",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-quit-plan-mode-not-planning-2026-04-03",
+      "note": "2026-04-03 21:02 の返信。@robinebers・@orcdev・@steipete への返信。プランモードを使うのはやめたが、計画をやめたわけではない。理解が難しいとは思わない。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：プランモードを使うのはやめたが、計画をやめたわけではない",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2040037211014308050",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-grilling-four-steps-assets-2026-04-03",
+      "note": "2026-04-03 21:20 の返信。@elliotsharpe・@najklord への返信。違う：1. コードを書いてはいけない 2. 自分（エージェント）がコードを探索する 3. 一緒に資産を作る 4. その資産でコードを書く。1-2 は有用、3-4 は常時ではない。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：違う：1. コードを書いてはいけない 2. 自分（エージェント）がコードを探…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2040041665717547359",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-plan-mode-clarification-skills-2026-04-03",
+      "note": "2026-04-03 22:11 の引用。混乱があったので明確化：プランモードは使わない。スキル /grill-me、/write-a-prd、/prd-to-issues で猛烈に計画する。悪い計画＝悪い出力＋自身の投稿を引用。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 引用：混乱があったので明確化：プランモードは使わない",
+      "type": "本人のX（引用）",
+      "url": "https://x.com/mattpocockuk/status/2040054706928578851",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-grilling-until-shared-understanding-2026-04-03",
+      "note": "2026-04-03 22:42 の返信。@ephraimduncan への返信。資産を前のめりに作りすぎるだけだ。共有理解に到達するまで容赦なく質問されたい。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：資産を前のめりに作りすぎるだけだ",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2040062356168884664",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-grill-me-aggressive-interviewing-2026-04-03",
+      "note": "2026-04-03 23:46 の返信。@tejashaveridev への返信。出力ではなく行為の問題だ。極めて攻撃的にインタビューしてくる。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：出力ではなく行為の問題だ",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2040078443321180625",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-grill-me-step-before-process-2026-04-04",
+      "note": "2026-04-04 01:19 の返信。@AtilaFassina への返信。素晴らしい。/grill-me は手順1の直前の小さな一歩で、自分たちのプロセスは基本的に同期している（2文。4月3日の引用投稿のスレッド）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：素晴らしい",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2040101892156531134",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-ai-familiarity-read-every-line-2026-04-04",
+      "note": "2026-04-04 16:18 の返信。@FameToClaim への返信。試し始めること。作る全コード行を読み、AI に詳しく質問すること。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：試し始めること",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2040328142313644532",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-anthropic-tos-unclarity-thread-2026-04-05",
+      "note": "2026-04-05 06:06 の引用。@bcherny の4月4日投稿（明確化に取り組んでいる）を引用し、Anthropic のサブスクリプション利用規約の不明確さを列挙する長文。Claude Code は可、Agent SDK の個人利用は可…らしい、商用は不可、CI 利用は不明など多数の境界例を挙げ、3週間前に直接質問したが遅延しか返ってこなかったと批判（大スレッド）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 引用：@bcherny の4月4日投稿（明確化に取り組んでいる）を引用し…",
+      "type": "本人のX（引用）",
+      "url": "https://x.com/mattpocockuk/status/2040536403289764275",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-anthropic-tos-boundary-questions-2026-04-05",
+      "note": "2026-04-05 06:37 の返信。@mretsal・@0xNomad_ への返信。具体例での質問群：毎日1回 claude -p の cron で Gmail を仕分けるのは許されるか。妻と共有するアドレスでも同じか。妻がプロンプトを置く GitHub リポジトリへアクセスできて編集できたらどうか。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：具体例での質問群：毎日1回 claude -p の cron で Gmail…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2040544332189770182",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-teaching-in-information-vacuum-2026-04-05",
+      "note": "2026-04-05 06:50 の返信。自分宛ての返信。問題はこれだ：ルールが何かは気にしない。用途によって少し高く請求するのも構わないし、理にかなう。気にするのは、教師として情報の空白の中で活動しなければならないことだ。彼らが教えてくれないので、何を勧めればいいか分からない。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：問題はこれだ：ルールが何かは気にしない",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2040547504211587293",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-claude-code-wrapper-license-tos-2026-04-05",
+      "note": "2026-04-05 06:54 の返信。@sErIoUsss___ への返信。それは Claude Code バイナリを包むコードだ。コードのライセンスはサブスクリプションの使い方とは関係しない（2文。個別ページタイトルは「@hatetwoone」）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：それは Claude Code バイナリを包むコードだ",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2040548514954907781",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-anthropic-question-still-unanswered-april-2026-04-05",
+      "note": "2026-04-05 17:18 の返信。@kidandcat への返信。Anthropic への自分の質問はまだ未回答だ、と述べ、自身の3月15日投稿（公開質問）を引用。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：Anthropic への自分の質問はまだ未回答だ、と述べ…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2040705589530038384",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-subscription-token-tos-unclear-2026-04-05",
+      "note": "2026-04-05 20:42 の返信。@AndaristRake への返信。そのトークンはサブスクリプションからしか得られず、ToS と（矛盾する）公の発言からは、それを使ってよいのか不明確だ（2文）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：そのトークンはサブスクリプションからしか得られず…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2040757033318699086",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-clear-rules-for-recommendations-2026-04-05",
+      "note": "2026-04-05 20:46 の返信。@zeeg への返信。この分野の人々に物事を勧めようとしているが、合法かどうかについて意図的に不明確なルールへの対応は極めて苛立たしい。少し多く払うのは構わない。判断と推奨の指針になる明確なルールが欲しいだけだ。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：この分野の人々に物事を勧めようとしているが…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2040758060658884739",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-incentives-free-materials-rebuttal-2026-04-06",
+      "note": "2026-04-06 06:54 の返信。@jeremylongshore・@CurrySalsicha への返信。長文6段落の反論：自分には応援団はいないし、パラソーシャルな関係を収益化したくない。インセンティブは明白で、買いたい人にコースを売ること。そのために有料と同じ様式の無料教材を提供している。悪い商品を売れば不満が出るし、理由のない論争を煽ればそちらと結び付けられる。聴衆は自分のインセンティブを理解するほど賢い。迷惑をかけたなら謝る（@jeremylongshore の Anthropic 擁護批判への反論）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：長文6段落の反論：自分には応援団はいないし…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2040910943287234765",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-prototype-ui-workflow-2026-04-09",
+      "note": "2026-04-09 17:06 の引用。@adamwathan の ui.sh デモ（動画）を引用。自分がしばらく使ってきた自家製ワークフローと本質的に同じ：/prototype-ui スキルを作り、根本的に異なる複数のデザインを作らせ、切り替え用のピッカーコンポーネントを与える、という手順。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンク／メディアの完全な URL は未確認（台帳の link_note に記録）",
+      "title": "X 引用：@adamwathan の ui.sh デモ（動画）を引用",
+      "type": "本人のX（引用）",
+      "url": "https://x.com/mattpocockuk/status/2042152257664278904",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-delegation-deep-module-interiors-2026-04-10",
+      "note": "2026-04-10 02:59 の返信。@_ZaniarAhmadi・@aiDotEngineer への返信。動きの速いアプリでは、一部を AI に委譲して速く動くことが重要。深いモジュール内部の実装を見失うことはあるが、よく構築されよくテストされていれば問題ない。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：動きの速いアプリでは、一部を AI に委譲して速く動くことが重要",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2042301280849179015",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-grill-me-139-questions-record-2026-04-10",
+      "note": "2026-04-10 05:05 の引用。@thesobercoder の投稿（/grill-me に質問され続けている様子＋ターミナル画面の画像）を引用。/grill-me がこの人物に139の質問をした。新記録だ（2文）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンク／メディアの完全な URL は未確認（台帳の link_note に記録）",
+      "title": "X 引用：@thesobercoder の投稿（/grill-me に質問され続けてい…",
+      "type": "本人のX（引用）",
+      "url": "https://x.com/mattpocockuk/status/2042333207610212357",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-plan-mode-underperforms-2026-04-10",
+      "note": "2026-04-10 05:15 の返信。@MattLeonard1616 への返信。プランモードでは性能がかなり悪い。プランモードは資産を作るために設計されており、それほど執拗ではないから。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：プランモードでは性能がかなり悪い",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2042335595138072884",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-align-design-concepts-before-prd-2026-04-10",
+      "note": "2026-04-10 05:26 の返信。@regExpParser への返信。その通り。目的地ドキュメント（＝PRD）を作る前に、デザイン概念で揃える必要がある。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：その通り",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2042338334836420896",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-grilling-modeled-on-pm-stamina-2026-04-10",
+      "note": "2026-04-10 15:49 の返信。@jamonholmgren・@mindofmaldo への返信。開発者時代に、驚異的なスタミナの PM と文字通り数時間の通話をした経験がモデルになっている。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：開発者時代に…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2042495271863484896",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-sandcastle-pluggable-sandbox-proposal-2026-04-10",
+      "note": "2026-04-10 19:21 の投稿。Sandcastle を Docker から移し、サンドボックスを完全にプラガブルにすることを考えている。つまり Sandcastle は、ローカルでもリモートでも、任意のサンドボックスで任意のコーディングエージェントと動くオーケストレーターになる。フィードバックが欲しい＋github.comカード（sandcastle Issue #250「Pluggable sandbox providers」。完全URL未確認）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンク／メディアの完全な URL は未確認（台帳の link_note に記録）",
+      "title": "X 投稿：Sandcastle を Docker から移し…",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2042548410264264973",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-just-bash-overconstrains-agents-2026-04-10",
+      "note": "2026-04-10 19:52 の返信。@thesobercoder・@cramforce への返信。あれか。おそらくエージェントを過度に縛る。テスト・型チェック・git コマンド等を実行する必要があるので。通過を足すことはできるが面倒になる。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：あれか",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2042556241176621476",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-sandcastle-bind-mount-remote-patch-2026-04-10",
+      "note": "2026-04-10 19:58 の返信。@veloi_ への返信。その通り。ローカルディレクトリにマウントする bind mount 型プロバイダを使うか、リポジトリをまとめて隔離されたリモートサンドボックスへ送り、パッチをブランチへ引き出す。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：その通り",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2042557858022105473",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-draft-prs-not-read-policy-2026-04-10",
+      "note": "2026-04-10 20:29 の返信。@veloi_ への返信。ドラフト PR は読まない方針なので、今後は非ドラフトにしてくれれば見る。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：ドラフト PR は読まない方針なので、今後は非ドラフトにしてくれれば見る",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2042565652355928398",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-prd-is-destination-document-2026-04-10",
+      "note": "2026-04-10 23:12 の返信。@slicknet・@burkeholland への返信。正直、「PRD」という語はとても不正確に使っている。本質的には目的地（どこへ向かうか）を記述するドキュメント。形は自由。大事なのは、Burke も言うように、敵対的インタビューだ。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：正直、「PRD」という語はとても不正確に使っている",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2042606706778050980",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-code-standards-md-reviewer-agent-2026-04-12",
+      "note": "2026-04-12 最終更新22:29（編集済み。元の時刻は表示されず）の投稿。CLAUDE.md に何か入れたい？代わりに CODE_STANDARDS.md に入れよ。それを全 PR で走るレビュアーエージェントに渡す。実装時にトークンを節約し、レビュー時に使う。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 投稿：CLAUDE.md に何か入れたい？代わりに CODE_STANDARDS.…",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2043320548776681627",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-architecture-in-plan-style-to-reviewer-2026-04-12",
+      "note": "2026-04-12 23:45 の返信。@MindTheGapMTG への返信。アーキテクチャへの意識は計画の重要な一部であるべきで、それが実装に流れ込むべき。コードスタイルやフレームワーク利用の最適化はレビュアーに任せるべき。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：アーキテクチャへの意識は計画の重要な一部であるべきで…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2043339817086255441",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-rgr-split-two-sessions-2026-04-12",
+      "note": "2026-04-12 23:46 の返信。自分宛ての返信。気づかなかったかもしれないが、これは red-green-refactor を2つのコーディングエージェントセッションに分割したものだ。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：気づかなかったかもしれないが…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2043339958035845553",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-explicit-skill-content-to-reviewer-2026-04-13",
+      "note": "2026-04-13 00:14 の返信。@luongnv89 への返信。明示的にし、スキルの内容をレビュアーに渡してばらつきを下げるのが最良。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：明示的にし、スキルの内容をレビュアーに渡してばらつきを下げるのが最良",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2043347068740108758",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-reviewer-agent-always-needed-2026-04-13",
+      "note": "2026-04-13 01:42 の返信。@kevin_moechel への返信。現在の考えでは、レビューエージェントは常に必要。適切に最適化していなくても品質の跳ね上がりは驚異的だった。だから今、最適化を始める。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：現在の考えでは、レビューエージェントは常に必要",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2043369059123621916",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-sandcastle-0-4-1-release-2026-04-14",
+      "note": "2026-04-14 04:28 の投稿。Sandcastle 0.4.1発表。OpenCode・Pi・Codex対応、Podman・Daytona・Vercel対応。画像（コード画面）＋t.coリンク。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンク／メディアの完全な URL は未確認（台帳の link_note に記録）",
+      "title": "X 投稿：Sandcastle 0.4.1発表",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2043773444416770285",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-sandcastle-bind-mount-codex-auth-2026-04-14",
+      "note": "2026-04-14 04:49 の返信。@rafasemueve への返信。カスタムbind mountで.codex認証情報をマウント可能。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：カスタムbind mountで.codex認証情報をマウント可能",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2043778658582585525",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-sandcastle-any-sandbox-abstraction-2026-04-14",
+      "note": "2026-04-14 05:06 の返信。@Sirofjelly への返信。任意のサンドボックスに接続できる抽象化を提供。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：任意のサンドボックスに接続できる抽象化を提供",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2043782835882819810",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-sandcastle-afk-interactive-api-2026-04-14",
+      "note": "2026-04-14 05:09 の返信。@Sirofjelly への返信。SandcastleはAFKタスク用。interactive APIはあるが手が回っていない。自分はコーディングエージェントでアイデア出しとトリアージをし、Sandcastleが結果を並行で拾う。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：SandcastleはAFKタスク用",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2043783555273171033",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-sandcastle-just-a-runner-2026-04-14",
+      "note": "2026-04-14 05:12 の返信。@Sirofjelly への返信。Sandcastleは単なるランナー。ループの組み方は利用者の自由。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：Sandcastleは単なるランナー",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2043784424412618907",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-opencode-supported-with-cc-codex-pi-2026-04-14",
+      "note": "2026-04-14 05:40 の返信。@AaronHughson への返信。OpenCodeはCC・Codex・Piと並んで対応済み（親投稿は削除済み）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：OpenCodeはCC・Codex・Piと並んで対応済み（親投稿は削除済み）",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2043791339339329625",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-afk-sandbox-distinction-meaningless-2026-04-14",
+      "note": "2026-04-14 05:44 の返信。@ThomAub への返信。AFKエージェントでは「ツールをサンドボックスで動かす」と「サンドボックス内で動く」の区別は意味がない。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：AFKエージェントでは「ツールをサンドボックスで動かす」と「サンドボックス内…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2043792505238364497",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-sandcastle-branch-strategy-options-2026-04-14",
+      "note": "2026-04-14 14:30 の返信。@andrew_r への返信。branchStrategyでcwdへのbind mount、worktree作成、リポジトリをまとめて分離サンドボックスへ送る、のいずれかを指定できる。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：branchStrategyでcwdへのbind mount…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2043924772409450659",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-sandcastle-no-prompt-streaming-resume-2026-04-14",
+      "note": "2026-04-14 14:31 の返信。@entrecurious への返信。入力プロンプトのストリーミングはしない方針。レジュームは未解決。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：入力プロンプトのストリーミングはしない方針",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2043925079453577595",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-i-dont-know-this-area-prompt-2026-04-14",
+      "note": "2026-04-14 16:06 の投稿。「この領域のコードをよく知らない。抽象度を1段上げて、関連モジュールと呼び出し元の地図をくれ」と書いていることに気づいた。新しいスキルが必要。名前は何がいいか（96返信の大スレッド）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 投稿：「この領域のコードをよく知らない",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2043948993105867082",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-workshop-two-thousand-frameworks-feedback-2026-04-14",
+      "note": "2026-04-14 21:24 の投稿。約2,000人向けAIコーディング講座を実施。BMAD・GSD・Spec-Kit等のフレームワークへの不満が大きなフィードバック。フレームワークにコンテキストの制御を渡すとデバッグが難しくなる。助言：プロセスは自分で持つ。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 投稿：約2,000人向けAIコーディング講座を実施",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2044029094942159126",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-process-is-context-decisions-2026-04-14",
+      "note": "2026-04-14 21:40 の返信。@felix_dolderer への返信。プロセスを「コンテキストに何を入れるか決めること」と定義するなら、その明確さが必要。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：プロセスを「コンテキストに何を入れるか決めること」と定義するなら…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2044033149949170010",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-most-successful-workshop-ever-2026-04-14",
+      "note": "2026-04-14 21:41 の返信。@callam53 への返信。これまでで最も成功した講座だった。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：これまでで最も成功した講座だった",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2044033243721170994",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-own-most-code-delegate-deep-modules-2026-04-14",
+      "note": "2026-04-14 22:13 の返信。@vadym_80 への返信。過度の単純化。コードのできるだけ多くを自分で持ち、一部（深いモジュール内）を委譲するのがよい。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：過度の単純化",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2044041446613819611",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-own-your-process-2026-04-14",
+      "note": "2026-04-14 22:19 の返信。@ICTStudent2023 への返信。自分のプロセスにそれだけ労力をかけるなら、プロセス自体を持つべきではないか。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：自分のプロセスにそれだけ労力をかけるなら、プロセス自体を持つべきではないか",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2044042845871325607",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-build-own-controllable-skills-2026-04-14",
+      "note": "2026-04-14 22:24 の返信。@ICTStudent2023 への返信。つまり100%自分で制御できるスキルを自分で作ること。それが推奨するアプローチ。根拠なしにBMADの優位性を主張するのは大げさに聞こえる。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：つまり100%自分で制御できるスキルを自分で作ること",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2044044143391818108",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-good-frameworks-control-observability-2026-04-14",
+      "note": "2026-04-14 22:50 の返信。@_gannon_ への返信。良いフレームワークは利用者に多くの制御を渡し、観察しやすい。コホートのフィードバックではこれらのフレームワークはそうなっていない。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：良いフレームワークは利用者に多くの制御を渡し、観察しやすい",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2044050612120129551",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-open-models-not-good-enough-2026-04-15",
+      "note": "2026-04-15 14:01 の返信。@capjmk への返信。「自分のデータを収益化する」という話は奇妙に思える。オープンモデルは現時点で十分に良くない。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：「自分のデータを収益化する」という話は奇妙に思える",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2044279986253631584",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-sandcastle-interactive-announcement-2026-04-15",
+      "note": "2026-04-15 19:20 の投稿。Sandcastle新機能 interactive() 発表。ローカルで開発し、即座にレビュアーを走らせてブランチへコミットするHITLワークフローが作れる。画像付き。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンク／メディアの完全な URL は未確認（台帳の link_note に記録）",
+      "title": "X 投稿：Sandcastle新機能 interactive() 発表",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2044360199666799014",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-interactive-works-in-sandbox-2026-04-15",
+      "note": "2026-04-15 19:37 の返信。@chribjel への返信。interactive() はサンドボックス内でも動かせるが、必須ではない。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：interactive() はサンドボックス内でも動かせるが、必須ではない",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2044364456784769514",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-sandcastle-1-0-api-shape-first-2026-04-15",
+      "note": "2026-04-15 19:49 の返信。@VegetablesReidy への返信。Sandcastle 1.0準備のため、まずAPIの形を整え、その後ドキュメントを書く。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：Sandcastle 1.0準備のため、まずAPIの形を整え…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2044367421226598666",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-anthropic-ghosted-quote-2026-04-15",
+      "note": "2026-04-15 最終更新21:02（編集済み。元の時刻は表示されず）の引用。自身の3月15日投稿（Anthropicへの公開質問）を引用し、Claude Codeサブスクリプションの単純な利用可否の質問に1か月待っても回答がなく、無視されたのではないか、と述べた。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 引用：自身の3月15日投稿（Anthropicへの公開質問）を引用し…",
+      "type": "本人のX（引用）",
+      "url": "https://x.com/mattpocockuk/status/2044385867553190156",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-catch-up-skill-idea-2026-04-16",
+      "note": "2026-04-16 14:28 の返信。@priscilawebdev への返信。自分も、コードベースを最後に見てからの変更を追いつかせる似たスキルを考えていた（親は相手の /catch-me-up スキルの投稿）。所在は14日の「I don't know this area」オリジナル（2043948993105867082）のスレッド内だった（/domain-modelスレッドではない）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：自分も…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2044649210994102681",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-prompting-advice-red-flag-2026-04-16",
+      "note": "2026-04-16 16:47 の投稿。「エージェントへのプロンプトの仕方を改善せよ」という助言をレッドフラグとみなし始めた。エージェントに「命令」するのは正しいアプローチではない。代わりに協力し、話し、合意に到達する。/grill-me はこのために優れている。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 投稿：「エージェントへのプロンプトの仕方を改善せよ」という助言をレッドフラグとみな…",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2044684143414460858",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-two-grilling-sessions-parallel-2026-04-16",
+      "note": "2026-04-16 17:26 の返信。@austeane への返信。その通りだが、その点はスキルの気に入っているところでもある。2つの grilling セッションを同時に走らせる傾向があり、片方のパネルに簡単な質問がたくさんあると、もう片方に集中できて実は良い。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：その通りだが、その点はスキルの気に入っているところでもある",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2044693863554482516",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-ddd-might-be-the-answer-2026-04-16",
+      "note": "2026-04-16 19:25 の投稿。DDD が自分の問題すべての答えかもしれないと考え始めた。モデルが意図通りに動かない→共有言語。大規模コードベースを辿れない→グローバルマッピング付きの境界づけられたコンテキスト。決定の理由が分からない→ADR。とてもエレガントだ（大スレッド）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 投稿：DDD が自分の問題すべての答えかもしれないと考え始めた",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2044723788743360833",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-ddd-language-into-software-2026-04-16",
+      "note": "2026-04-16 19:28 の返信。自分宛ての返信。DDD は本質的に、言語をソフトウェアに変える実践だ。それが AI 時代の中心問題だ（親は DDD オリジナル）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：DDD は本質的に、言語をソフトウェアに変える実践だ",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2044724697900667262",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-adr-in-repo-auto-reviewer-2026-04-16",
+      "note": "2026-04-16 20:33 の返信。@itsjustlevine への返信。まさに自分の考えと同じ。ただし、ADR を自動レビュアーに与えて争点のある決定の解決に役立てられる点が気に入っている。その目的には、コミット履歴よりリポジトリ内にある方が簡単。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：まさに自分の考えと同じ",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2044740893324779648",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-context-map-at-repo-root-2026-04-16",
+      "note": "2026-04-16 21:11 の返信。@dino11 への返信。まだ試していないが、害があるとは思えない。全境界コンテキストの地図をリポジトリのルートに置き、AI にツリーを下らせて辿らせる。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：まだ試していないが、害があるとは思えない",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2044750478580289964",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-adr-materialization-idea-2026-04-16",
+      "note": "2026-04-16 21:13 の返信。@0xRaduan への返信。ADR を定期的に「実体化」して、システムの全決定の現在のビューを持つというアイデアは気に入っている。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：ADR を定期的に「実体化」して…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2044751112884887638",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-grill-me-ddd-announcement-2026-04-16",
+      "note": "2026-04-16 21:49 の投稿。/grill-me-ddd スキルを書いた、という発表。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 投稿：/grill-me-ddd スキルを書いた、という発表",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2044760051454275867",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-skills-repo-15-5k-stars-backcompat-2026-04-16",
+      "note": "2026-04-16 22:22 の返信。@alexhillman への返信。理由は自分の skills リポジトリが15.5Kスターあること。多くの人と違い、自分の個人用 skills リポジトリの後方互換を考えなければならない。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：理由は自分の skills リポジトリが15.5Kスターあること",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2044768284021551600",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-opus-4-7-effort-default-psa-2026-04-17",
+      "note": "2026-04-17 00:39 の投稿。Opus 4.7 についての速報：Anthropic は Claude Code のデフォルトの effort を medium から xhigh に引き上げた。既定ではトークンをより多く消費する可能性が高い。デフォルトを切り、自分に合った effort レベルを実験せよ＋画像（Anthropic 発表の画面）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンク／メディアの完全な URL は未確認（台帳の link_note に記録）",
+      "title": "X 投稿：Opus 4.7 についての速報：Anthropic は Claude Co…",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2044802839709372798",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-ddd-selective-adoption-good-bad-2026-04-17",
+      "note": "2026-04-17 19:41 の引用。自分の4月16日 DDD オリジナルを引用。AI＋DDD には深く入りたくない。現在の考え：良い＝Ubiquitous Language、Bounded Contexts、ADR。悪い＝Entities、Value Objects、Aggregates、Domain Events。要するに、DDD はアプリの文書化に使い、アプリの形を規定しない。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 引用：自分の4月16日 DDD オリジナルを引用",
+      "type": "本人のX（引用）",
+      "url": "https://x.com/mattpocockuk/status/2045090172451057985",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-ddd-light-touch-best-parts-2026-04-17",
+      "note": "2026-04-17 19:51 の返信。@IntuitMachine への返信。軽く触れるだけにしたい。最初のパスでは DDD の最良の部分だけを取る。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：軽く触れるだけにしたい",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2045092853152370725",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-just-right-docs-framework-2026-04-17",
+      "note": "2026-04-17 19:53 の返信。自分宛ての返信。本質的に、コンテキストを溺れさせずにリポジトリを文書化する「ちょうどよいドキュメント」の枠組みを探していた。これはとても完全で、しかも軽い。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：本質的に…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2045093410822889745",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-ddd-draw-the-line-2026-04-17",
+      "note": "2026-04-17 19:56 の返信。@IntuitMachine への返信。DDD の全体を取り入れたくはない。どこかで線を引く必要があり、ここに落ち着いた。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：DDD の全体を取り入れたくはない",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2045094099292737592",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-adr-tracking-files-in-git-2026-04-17",
+      "note": "2026-04-17 20:03 の返信。@GustavoValverde への返信。基本的には同じもの。問題は、git 内のファイルで追うか、git コミット履歴（ノートやコミットメッセージ）で追うか、外部に持つか。今のところ git 内のファイルに落ち着いている。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：基本的には同じもの",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2045095754524488085",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-domain-model-lineup-announcement-2026-04-17",
+      "note": "2026-04-17 21:01 の投稿。新スキルラインナップ発表：/domain-model（/grill-meの置き換え。DDD概念を統合し、議論中にドキュメントとADRを追加）、/to-prd、/to-issues（ブロッキング付き）、/github-triage（状態機械ベースのラベリング）、/tdd。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 投稿：新スキルラインナップ発表：/domain-model（/grill-meの置…",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2045110469426323900",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-ddd-minimal-terminology-bounded-context-2026-04-17",
+      "note": "2026-04-17 21:14 の返信。@EddyVinckk への返信。本質的に、どこかで止めなければならない。用語は最小限にしたいし、「実行時の DDD」という考えは持ち込みたくない。境界づけられたコンテキストは本質的に「アプリの中で独自の言語を話す部分」。同じリポジトリで働く複数チームに有用。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：本質的に、どこかで止めなければならない",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2045113662289912163",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-lazy-ddd-thin-layer-2026-04-17",
+      "note": "2026-04-17 21:23 の返信。@oliverbowman_ への返信。感謝。怠惰な（eager でない）DDD をさせたかった。必要なときだけ ADR と CONTEXT.md を追加する。本質的には /grill-me の上に薄い層を載せたもの。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：感謝",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2045115835547546086",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-no-lifetime-updates-guarantee-2026-04-17",
+      "note": "2026-04-17 21:36 の返信。@Yumar457174830 への返信。物事が大きく変わるので生涯の更新は保証できない。できるのは「今動くものはこれ」という提示まで。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：物事が大きく変わるので生涯の更新は保証できない",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2045119104504193477",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-prototype-before-prd-commit-2026-04-17",
+      "note": "2026-04-17 21:38 の返信。@yorgohoebeke への返信。PRD の前に使い捨てルートでプロトタイプし、そのプロトタイプをコミットして実装が参照できるようにする。UI のものはすべて、設計段階で人間がループに入る必要がある。さもないと出力がひどくなる。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：PRD の前に使い捨てルートでプロトタイプし…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2045119598341623866",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-ready-for-agent-tag-triage-2026-04-17",
+      "note": "2026-04-17 22:40 の返信。@Sirofjelly への返信。どういう意味か分からない。Sandcastle では 'ready-for-agent' タグを使い、/github-triage がそれを適用する。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：どういう意味か分からない",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2045135211210445167",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-watch-me-work-single-project-call-2026-04-17",
+      "note": "2026-04-17 22:43 の投稿。「見ていてほしい」長尺コンテンツをもっとやりたい。ただし毎回プロジェクトを紹介したくない。動画シリーズの中でだけ取り組む単一のプロジェクトのアイデアが必要：日常の仕事（開発者／コンテンツ制作者として）に有用で、フロントエンドとバックエンドの要素があり、適度な複雑さがあるものを求む。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンク／メディアの完全な URL は未確認（台帳の link_note に記録）",
+      "title": "X 投稿：「見ていてほしい」長尺コンテンツをもっとやりたい",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2045136116777374107",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-own-process-or-ball-of-mud-2026-04-17",
+      "note": "2026-04-17 22:46 の返信。@totaldepravity_ への返信。プロセスは自分で持たなければならない。GSD/BMAD/Spec-Kit に外注すると巨大な泥団子になる。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：プロセスは自分で持たなければならない",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2045136784812642427",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-observability-platform-idea-2026-04-17",
+      "note": "2026-04-17 22:48 の返信。自分宛ての返信。現在の最良のアイデアはコーディングエージェント可観測性プラットフォーム。全セッションデータをダッシュボードへ上げるプラグインを入れ、時間の経過による傾向を比較できる。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：現在の最良のアイデアはコーディングエージェント可観測性プラットフォーム",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2045137391250206745",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-live-stream-announcement-april-17-2026-04-17",
+      "note": "2026-04-17 23:08 の投稿。珍しく遅い日なので5分後にライブ配信する。AI コーディングの質問、次プロジェクト選びの手伝い、新スキルの紹介＋youtube.comカード（LIVE: Watch me build a brand-new project from scratch）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンク／メディアの完全な URL は未確認（台帳の link_note に記録）",
+      "title": "X 投稿：珍しく遅い日なので5分後にライブ配信する",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2045142272006619469",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-slopwatch-announcement-2026-04-18",
+      "note": "2026-04-18 最終更新01:08（編集済み。元の時刻は表示されず）の投稿。コーディングエージェント可観測性プラットフォームを作る。名前は slopwatch。制約はただ1つ：作業中は YouTube 動画を録画していなければならない。進化するプロセスを端から端まで見る楽しい方法になるはず。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンク／メディアの完全な URL は未確認（台帳の link_note に記録）",
+      "title": "X 投稿：コーディングエージェント可観測性プラットフォームを作る",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2045172490121416710",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-docs-for-humans-and-llms-2026-04-18",
+      "note": "2026-04-18 05:35 の返信。@zamith への返信。ドキュメントは人間とLLMの両方のため。コードから自明でないことを追う少量のドキュメントと、LLMを揃えるための共有用語を持つ。grillingの一環として行うのが最も理にかなう。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：ドキュメントは人間とLLMの両方のため",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2045239863729885509",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-brownfield-greenfield-reverse-question-2026-04-18",
+      "note": "2026-04-18 05:53 の返信。@simonw への返信。自分が受けるのはたいてい逆の質問だ：「ブラウンフィールドでは価値が見えるが、グリーンフィールドでは動くのか？」。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：自分が受けるのはたいてい逆の質問だ：「ブラウンフィールドでは価値が見えるが…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2045244377572778458",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-why-followed-fundamentals-approach-2026-04-18",
+      "note": "2026-04-18 05:54 の返信。自分宛ての返信。おそらく、自分が工学の基礎、フィードバックループ、インターフェースの慎重な事前計画に基づくアプローチを教えているから。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：おそらく、自分が工学の基礎、フィードバックループ…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2045244602014146894",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-task-list-checkbox-token-waste-2026-04-18",
+      "note": "2026-04-18 06:14 の返信。@Saeris への返信。Task リスト形式の煩わしさは、CLI でチェックボックスを更新するには Issue 全体を書き直す必要があること（見落としている選択肢がなければ）。トークンの無駄で遅い。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：Task リスト形式の煩わしさは…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2045249653969486275",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-still-agile-short-iterations-2026-04-18",
+      "note": "2026-04-18 15:57 の返信。@sxavity への返信。反対、これは依然としてアジャイルだ。アジャイルの要点は短いイテレーションループにある。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：反対、これは依然としてアジャイルだ",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2045396236274921778",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-domain-model-workflow-context-windows-2026-04-18",
+      "note": "2026-04-18 16:18 の返信。@whxintt・@sxavity への返信。複数のコンテキストウィンドウを使う。1. /domain-model で PRD と Issue を作る 2. 実装する（通常は複数のコンテキストウィンドウにまたがる）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：複数のコンテキストウィンドウを使う",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2045401483223429488",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-domain-model-grill-me-plus-scaffolding-2026-04-19",
+      "note": "2026-04-19 00:04 の返信。@codeart_manuel への返信。/domain-modelは /grill-me に少し足場を追加したようなもの。足場が不要なら /grill-me を使えばよい。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：/domain-modelは /grill-me に少し足場を追加したような…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2045518852012826992",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-best-model-for-grilling-2026-04-19",
+      "note": "2026-04-19 02:01 の返信。@cjols_ への返信。grilling には最良のモデルを優先する。それが最も価値の高い部分だ。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：grilling には最良のモデルを優先する",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2045548276498248154",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-domain-model-feedback-request-2026-04-19",
+      "note": "2026-04-19 03:22 の投稿。新しい /domain-model スキルを試した人、フィードバックはあるか。肯定的な声は聞くが、詳細がもっと欲しい。自分のスタックでは /grill-me を置き換え、アイデア出し中にドキュメントと ADR の薄い層を追加する。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 投稿：新しい /domain-model スキルを試した人、フィードバックはあるか",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2045568731678466224",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-just-start-progressive-docs-2026-04-19",
+      "note": "2026-04-19 05:07 の返信。@maddada への返信。ただ始めればよい。セットアップは不要。必要に応じてドキュメントを段階的に追加する。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：ただ始めればよい",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2045595120829866033",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-people-rush-to-answer-2026-04-19",
+      "note": "2026-04-19 05:08 の返信。@mu13037 への返信。他の人々が経験することと比べれば比較的少ない。ただし人々は AI との会話に入るのではなく「質問に答える」ことに前のめりすぎだと思う。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：他の人々が経験することと比べれば比較的少ない",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2045595374111330777",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-context-map-md-linking-2026-04-19",
+      "note": "2026-04-19 05:26 の返信。@lambdajitsu への返信。絶対に違う。ルートに CONTEXT_MAP.md があって連結すればよい。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：絶対に違う",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2045599940550778968",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-domain-model-context-to-prd-2026-04-19",
+      "note": "2026-04-19 15:38 の返信。@barb1709_ への返信。/domain-model で生成したコンテキストを使って /to-prd に飛ぶ。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：/domain-model で生成したコンテキストを使って /to-prd …",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2045753878642123155",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-domain-model-replacement-lazy-docs-2026-04-20",
+      "note": "2026-04-20 03:36 の返信。@Qodesmith への返信。/grill-me の置き換えだが、怠惰なドキュメント・ADR・ユビキタス言語の薄い層を載せる。まったく同じ場所に適合し、段階的に採用できる。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：/grill-me の置き換えだが…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2045934618990285289",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-two-phase-grilling-then-create-doc-2026-04-20",
+      "note": "2026-04-20 17:55 の投稿。LLM をうまく使うための重要な教訓：ドキュメント（PRD、記事、長いメール）を作りたいなら2段階に分けよ。1. 何を作りたいか揃える緩い grilling（/grill-me）2. ドキュメントの作成（/create-doc）。最初から /create-doc にすると LLM は作りたがりすぎて重要な質問を聞かず、望むものと全く違うものができ、その駄目な初稿がセッション残りのコンテキストを膨らませる。（だからプランモードは駄目なのだ。アイデア出しと計画作成は2つの別段階であるべき。）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 投稿：LLM をうまく使うための重要な教訓：ドキュメント（PRD、記事…",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2046150634756272527",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-grilling-doc-same-context-window-2026-04-20",
+      "note": "2026-04-20 18:00 の返信。@Everlier への返信。だいたいそう。grilling とドキュメント作成は同じコンテキストウィンドウに保つことを勧める。grilling が済めばドキュメント作成は通常それほどトークンを使わない。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：だいたいそう",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2046151911624036767",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-plan-mode-too-eager-2026-04-20",
+      "note": "2026-04-20 18:00 の返信。@aneequrrehman への返信。自分は逆で、プランモードは計画を作りたがりすぎる。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：自分は逆で、プランモードは計画を作りたがりすぎる",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2046152035741864076",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-grilling-rarely-100k-tokens-2026-04-20",
+      "note": "2026-04-20 18:15 の返信。@luongnv89 への返信。自分の grilling セッションが100Kトークンになることは稀だ。80Kに到達しても、同じセッションでドキュメントを生成する予算が残る。引き継ぎは不要。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：自分の grilling セッションが100Kトークンになることは稀だ",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2046155859156140094",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-grilling-usually-under-80k-2026-04-20",
+      "note": "2026-04-20 18:16 の返信。@luth_v_（個別ページタイトルは @madewithv） への返信。コンテキストウィンドウを全体を通して慎重に管理している。しばらく grilling すれば第2部は通常は些細だ。grilling は通常80Kトークンを超えない。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：コンテキストウィンドウを全体を通して慎重に管理している",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2046156139021148534",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-create-doc-as-to-prd-substitute-2026-04-20",
+      "note": "2026-04-20 18:46 の返信。@FVignaga への返信。普段使う /to-prd のようなものの代わりとして使っている。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：普段使う /to-prd のようなものの代わりとして使っている",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2046163556240957643",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-domain-model-in-repo-grill-me-outside-2026-04-20",
+      "note": "2026-04-20 18:47 の返信。@julienng_c への返信。リポジトリ内にいるときは /domain-model、いないときは /grill-me。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：リポジトリ内にいるときは /domain-model…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2046163735119605870",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-grilling-session-rich-context-2026-04-20",
+      "note": "2026-04-20 18:48 の返信。@CurrySalsicha への返信。要点は、grilling セッションをコンテキストに入れたいこと。それが素晴らしい出力ドキュメントを作る豊かなコンテキストだ。LLM が既にダムゾーンにいるなら、先にファイルへコンパクト化する必要があるだろう。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：要点は、grilling セッションをコンテキストに入れたいこと",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2046164082458321273",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-slopwatch-first-video-2026-04-20",
+      "note": "2026-04-20 19:43 の投稿。アプリを一から構築中で、全過程を撮影している。名前は Slopwatch。本物のエンジニアのように AI コーディングツールを使うヒントが得られる。第一歩は言語選び（Rust/Go か Node/Bun か）。知る方法は /grill-me だけ＋動画（総尺19:01）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンク／メディアの完全な URL は未確認（台帳の link_note に記録）",
+      "title": "X 投稿：アプリを一から構築中で、全過程を撮影している",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2046178010538078444",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-smart-zone-100k-restatement-2026-04-20",
+      "note": "2026-04-20 20:25 の返信。@VickyK591130394 への返信。LLM の「スマートゾーン」は100Kトークンだと考えている。通常は十分だ。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：LLM の「スマートゾーン」は100Kトークンだと考えている",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2046188497837363313",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-too-much-info-for-agents-md-2026-04-20",
+      "note": "2026-04-20 20:36 の返信。@MichalDeja への返信。強く反対。それは AGENTS.md に入れるには情報が多すぎる。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：強く反対",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2046191392729239973",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-under-100k-no-hallucination-increase-2026-04-21",
+      "note": "2026-04-21 02:49 の返信。@heygauravbhatia への返信。質問が多すぎると LLM が幻覚するか、への回答：100Kトークン未満に留まる限り、そのようなことは起きていない。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：質問が多すぎると LLM が幻覚するか…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2046285057476706514",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-grill-me-conversation-not-exam-2026-04-21",
+      "note": "2026-04-21 04:34 の投稿。/grill-me に200の質問をされて苛立つ人へ：自分が主導権を持っていることを思い出してほしい。質問を、もっと情報を提供するきっかけとして使え。これは会話であり、試験ではない＋画像（GitHub Issue の画面）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンク／メディアの完全な URL は未確認（台帳の link_note に記録）",
+      "title": "X 投稿：/grill-me に200の質問をされて苛立つ人へ：自分が主導権を持ってい…",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2046311556263371141",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-when-to-skip-making-plan-2026-04-21",
+      "note": "2026-04-21 04:39 の返信。@itsmannaswal への返信。場合による。同じセッションで実装するなら省いてよいと思う。新しいセッションへ移るなら、決定を保存するために計画を作る。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：場合による",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2046312790902604152",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-create-doc-not-my-skill-2026-04-21",
+      "note": "2026-04-21 05:47 の返信。@JooLima54663568 への返信。良さそうだ。/create-doc は自分が作ったことのないスキルだ。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：良さそうだ",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2046329894183866458",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-grilling-context-awareness-2026-04-21",
+      "note": "2026-04-21 15:08 の返信。@itsmannaswal への返信。grilling のときは、コンテキストと、タスクの完了に必要なおおよそのコンテキスト量を意識せよ。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：grilling のときは、コンテキストと…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2046471073399447930",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-vibe-coding-tools-prototyping-2026-04-21",
+      "note": "2026-04-21 最終更新16:58（編集済み。元の時刻は表示されず）の投稿。バイブコーディングツール（v0、Lovable、Replit）に本物のエンジニアへの用途はあるか。確実にある。高速反復のプロトタイプは開発サイクルに常に居場所がある。slopwatch を作りながら Claude Design を試す様子を見てほしい＋動画（総尺13:07）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンク／メディアの完全な URL は未確認（台帳の link_note に記録）",
+      "title": "X 投稿：バイブコーディングツール（v0、Lovable…",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2046498686973116443",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-vibe-tools-for-validation-research-2026-04-21",
+      "note": "2026-04-21 17:10 の返信。@heygauravbhatia への返信。向かっている先を検証するのに便利で、本番コードの生成用ではない。つまりリサーチ向きだ。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：向かっている先を検証するのに便利で、本番コードの生成用ではない",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2046501699515232313",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-grilling-needs-strong-model-2026-04-21",
+      "note": "2026-04-21 18:32 の返信。@gimmygibby への返信。反対。grilling には、良い質問をし、grilling 中にリサーチするために強いモデルが必要だ。良い素材があればドキュメント生成は些細だ。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：反対",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2046522503602802975",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-evals-skepticism-nuance-2026-04-21",
+      "note": "2026-04-21 19:16 の返信。@DataDeLaurier・@stanfordnlp への返信。つまり evals か。どんなタスクについてか。単なる利用では得られないどんなシグナルが得られるのか。（自分は evals 懐疑論者ではない。自分の evals フレームワークを作った。だがここではあまり価値が見えない）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：つまり evals か",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2046533557879701521",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-sandcastle-monorepo-wrapper-recipe-2026-04-21",
+      "note": "2026-04-21 19:19 の返信。@CurrySalsicha・@DataDeLaurier への返信。自分なら：1. 薄い「sandcastle」ラッパーリポジトリを作る 2. その中に、他の全リポジトリを既知のディレクトリへクローンするスクリプトを置く 3. それらのディレクトリの場所を文書化した AGENTS.md を書く 4. ラッパーリポジトリから sandcastle を実行する。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：自分なら：1. 薄い「sandcastle」ラッパーリポジトリを作る 2. …",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2046534209397743645",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-sandcastle-assumes-cwd-2026-04-21",
+      "note": "2026-04-21 19:19 の返信。自分宛ての返信。ただしその通りで、sandcastle はコードが常に cwd にあることを前提にしている。ここは工夫の余地がありそうだ。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：ただしその通りで…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2046534317690483058",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-sandcastle-monorepo-branch-problem-2026-04-21",
+      "note": "2026-04-21 19:20 の返信。自分宛ての返信。実際、上記はうまくいかないかもしれない。各サブリポジトリのブランチを手作業で把握し、それらと依存関係をコピーする必要がある。ここは考えてみる。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：実際、上記はうまくいかないかもしれない",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2046534625535615036",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-ai-sycophancy-steelman-2026-04-21",
+      "note": "2026-04-21 19:52 の投稿。AI は本質的におべっか使いだ。何かを主張すれば同意しがちだ。「…あまり類似点はない。そう思うだろう？」と聞けば AI は「鋭い観察だ」と言う。代わりに、自分は AI に反対させている。「…あまり類似点はない。今言ったことへの最強の反論をくれ。」はるかに有用なフィードバックが得られる。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 投稿：AI は本質的におべっか使いだ",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2046542630973010201",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-being-wrong-unknowingly-dangerous-2026-04-21",
+      "note": "2026-04-21 20:21 の返信。@Amehmeto42 への返信。自分が間違っていて、それに気づいていない場合は超危険なので、それらに対して防御したい。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：自分が間違っていて、それに気づいていない場合は超危険なので…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2046549972481462409",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-complexity-moved-to-orchestration-2026-04-21",
+      "note": "2026-04-21 21:38 の返信。@webdevcody・@levelorbit への返信。自分もそうだ。自分にとって複雑さはオーケストレーション層へ移った。実装・レビュー・マージの自動化をどうするかを考えること。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：自分もそうだ",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2046569166799360002",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-flaky-test-cost-fix-now-2026-04-22",
+      "note": "2026-04-22 04:40 の投稿。フレイキーテストのコストの高さは異常だ。「生き延びられるが煩わしい」から「何としてでも今すぐ直せ」へ変わった。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 投稿：フレイキーテストのコストの高さは異常だ",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2046675467470540858",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-pre-commit-cadence-architecture-2026-04-22",
+      "note": "2026-04-22 17:13 の返信。@runarj・@andreaskweber・@thomasdijkstra・@MirzaHerdic への返信。pre-commit の方が良いケイデンスだ。スパゲッティなアーキテクチャでは絶対に悪くなる。人間に当てはまることは AI にも当てはまる。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：pre-commit の方が良いケイデンスだ",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2046865025332138273",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-sandcastle-connected-to-slack-2026-04-22",
+      "note": "2026-04-22 17:26 の投稿。Sandcastle を Slack に接続した。これは最高だ＋画像（Slack スレッドの画面。Prototype Bot が Issue #387 を分析している様子）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンク／メディアの完全な URL は未確認（台帳の link_note に記録）",
+      "title": "X 投稿：Sandcastle を Slack に接続した",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2046868338253418695",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-to-prd-input-is-conversation-2026-04-23",
+      "note": "2026-04-23 15:23 の返信。@VChittoori1910 への返信。違う。/to-prd への入力は会話全体であり、資産ではない。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：違う",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2047199744410124410",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-afk-queue-forgot-to-launch-2026-04-23",
+      "note": "2026-04-23 15:27 の投稿。夕方に AFK エージェントのために15-20件のタスクを夜間のためにキューに入れ、起動スクリプトの実行を忘れ、ため息、という趣旨の投稿。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 投稿：夕方に AFK エージェントのために15-20件のタスクを夜間のためにキュー…",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2047200599234474017",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-tasks-short-dag-auto-review-2026-04-23",
+      "note": "2026-04-23 18:21 の返信。@DavidKPiano への返信。各タスクは短い。DAG で表現されていて、それを辿るのに時間がかかる。各コミットへの自動レビューにも時間がかかる。一晩中はかからない。並列に走るので、特に45分〜1時間で完了するだろう。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：各タスクは短い",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2047244570379813214",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-github-triage-demo-2026-04-23",
+      "note": "2026-04-23 18:32 の投稿。自分の /github-triage スキルの実演＋画像（GitHub Issue 一覧。Open 16 / Closed 334、「ready-for-agent」ラベル多数）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンク／メディアの完全な URL は未確認（台帳の link_note に記録）",
+      "title": "X 投稿：自分の /github-triage スキルの実演＋画像（GitHub Is…",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2047247239467127230",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-software-is-language-problem-2026-04-23",
+      "note": "2026-04-23 18:53 の投稿。ソフトウェア開発の多くが「まだ存在しないものをどう記述するかを見つけること」だというのは、自分には驚きだ。それは言語の問題だ。正しい名詞と動詞を見つければ、システムを構築できる。LLM はこれを手伝うのが非常に得意だ。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 投稿：ソフトウェア開発の多くが「まだ存在しないものをどう記述するかを見つけること」…",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2047252417025032318",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-light-ddd-on-normal-agile-2026-04-23",
+      "note": "2026-04-23 19:03 の返信。@robertpiosik への返信。強く反対。これは通常のアジャイルプロセスの上に軽い DDD の層を載せたものだ。少し詳しく聞かせてほしい。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：強く反対",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2047254952385323218",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-english-always-most-important-language-2026-04-23",
+      "note": "2026-04-23 19:26 の返信。自分宛ての返信。英語が新しいプログラミング言語だと言っているのではない。英語は常に、最も重要なプログラミング言語だったと言っている（親は上記「言語の問題」オリジナル）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：英語が新しいプログラミング言語だと言っているのではない",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2047260782505623731",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-split-bounded-contexts-reasoning-limits-2026-04-23",
+      "note": "2026-04-23 19:35 の返信。@robertpiosik への返信。アプリが大きくなって複数の境界コンテキストが必要になれば、複数の境界づけられたコンテキストに分割できる。つまり「推論」の必要量を SOTA モデルの限界内に保てる。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：アプリが大きくなって複数の境界コンテキストが必要になれば…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2047263184294126060",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-grill-me-to-discuss-rename-2026-04-23",
+      "note": "2026-04-23 21:27 の投稿。/grill-me を /discuss に改名するかもしれない。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 投稿：/grill-me を /discuss に改名するかもしれない",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2047291261975982357",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-slack-flow-triage-implement-2026-04-24",
+      "note": "2026-04-24 01:20 の投稿。新フロー：1. Slack（#sandcastle）で /triage コマンド 2. トリアージが必要な各 Issue についてエージェントとの議論スレッドを作成 3. Issue がエージェント準備完了とマークされるまで議論を1つずつ解決 4. Slack で /implement 5. 計画エージェントが PR に基づく全ブランチの DAG を作成（必要なら PR 間の依存付き） 6. 実装エージェントが全件を並列に処理し、各件に更新用の Slack スレッド 7. 新しい Issue でいつでも /implement を再実行でき、最大の並行性のために DAG 全体が再計算される 8. 実装が進む間、自分は PR をレビューしてマージ 9. 定期的にコードベース全体に /review を走らせ、アーキテクチャ改善とドキュメントのドリフトを探す。Sandcastle と Vercel の Chat SDK で駆動。Slack、Claude Code、サンドボックスはすべて交換可能な依存。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 投稿：新フロー：1. Slack（#sandcastle）で /triage コマ…",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2047349861855482072",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-slack-flow-benefits-2026-04-24",
+      "note": "2026-04-24 01:24 の返信。自分宛ての返信。これが得るもの：ほぼ最大の並行性と並列性（ここはまだ作業中）、従来のレビュー意味論（既存チームへ統合しやすい）、エージェントとチャットする協調 UI（Slack のおかげ）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：これが得るもの：ほぼ最大の並行性と並列性（ここはまだ作業中）…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2047351029537050916",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-slack-triage-multiple-domain-model-2026-04-24",
+      "note": "2026-04-24 01:25 の返信。@kylecole90・@Erobb221Clips（個別ページタイトルは @Erobb221Clips のみ） への返信。トリアージコマンドは Slack で複数の /domain-model セッションを同時に起動する。各受信 Issue に Slack スレッドを確実に持たせる方法だ。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：トリアージコマンドは Slack で複数の /domain-model セッ…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2047351227478913221",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-planning-agent-assigns-pr-branches-2026-04-24",
+      "note": "2026-04-24 03:22 の返信。@nicolekcha への返信。計画エージェントは Issue を必要に応じて PR ブランチへ割り当てる自由がある。1つの PR ブランチで複数の Issue を閉じられる。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：計画エージェントは Issue を必要に応じて PR ブランチへ割り当てる自…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2047380688844837217",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-all-issues-passed-ownership-caveat-2026-04-24",
+      "note": "2026-04-24 03:29 の返信。@nicolekcha への返信。リポジトリの全 Issue が渡される。（個人開発者には問題ないが、チームには何らかの「所有権」の概念が要るかもしれない）スケジューラが拾う頃にはすべて具体化されているので、チャットする必要はない。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：リポジトリの全 Issue が渡される",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2047382417770447141",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-triage-planner-multiple-issues-2026-04-24",
+      "note": "2026-04-24 03:33 の返信。@nicolekcha への返信。了解、/implement ではなく /triage の話だ。はい、1つの議論で複数の Issue をトリアージできる。「triage planner」が全 Issue を受け取り、議論ごとに1件以上の Issue を割り当てる。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：了解、/implement ではなく /triage の話だ",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2047383330706849914",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-software-fundamentals-talk-video-2026-04-24",
+      "note": "2026-04-24 最終更新04:33（編集済み。元の時刻は表示されず）の投稿。数週間前に行ったトーク。ソフトウェアの基礎はこれまで以上に重要だ。その理由はこれ＋youtube.comカード（「Software Fundamentals Matter More Than Ever」— Matt Pocock。動画へのリンクあり。YouTube 側の URL は v4F1gF... で始まることがリポスト側の引用から判明）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンク／メディアの完全な URL は未確認（台帳の link_note に記録）",
+      "title": "X 投稿：数週間前に行ったトーク",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2047398532479357056",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-prd-in-that-language-2026-04-24",
+      "note": "2026-04-24 15:12 の返信。@marcusgoll への返信。その言語を使う PRD を作れ。今後のすべての grilling セッションでその言語を使え。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：その言語を使う PRD を作れ",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2047559251988471936",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-opus-4-7-rushes-to-implementation-2026-04-24",
+      "note": "2026-04-24 最終更新17:11（編集済み。元の時刻は表示されず）の投稿。/grill-me を使っても、Claude Code 上の Opus 4.7 が実装へ直行し始めることに気づき始めた。揃うまで待ってほしい、間の抜けたハーネス、という趣旨。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 投稿：/grill-me を使っても…",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2047589158667895037",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-want-to-stay-in-ide-2026-04-24",
+      "note": "2026-04-24 17:21 の返信。自分宛ての返信。もう嫌になった。IDE に留まりたい。自分とコードの間に物理的な障壁は欲しくない。そして直さなければならないバグの多くは Slack と自分のサーバーの間の統合だ（親は New flow オリジナル。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：もう嫌になった",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2047591748243685511",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-next-course-ai-coding-real-engineers-2026-04-24",
+      "note": "2026-04-24 17:53 の返信。@sweatspots_com への返信。推しはない：次のコースは「AI Coding for Real Engineers」で、ハーネス非依存。最初のコースも名前以外はハーネス非依存だったので、これは小さな労力だ。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：推しはない：次のコースは「AI Coding for Real Engine…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2047599852230467858",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-cc-codex-cover-80-90-percent-2026-04-24",
+      "note": "2026-04-24 18:35 の返信。@sweatspots_com への返信。Claude Code と Codex で自分のユーザーの80-90%をカバーすると思う。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：Claude Code と Codex で自分のユーザーの80-90%をカバ…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2047610465405055077",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-align-ai-to-codebase-language-2026-04-24",
+      "note": "2026-04-24 20:20 の返信。@robertpiosik への返信。その枠組みには強く反対する。コードベースを抽象化したり、その性質を覆い隠すインターフェースを作ろうとしているのではない。AI を、コードベースの用語の意味に揃えようとしているだけだ。新しい参加者にするのと同じように。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：その枠組みには強く反対する",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2047636696481562874",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-sandstorm-maybe-name-factory-status-2026-04-25",
+      "note": "2026-04-25 00:32 の投稿。また何か作っている。「sandstorm」と呼ぶかもしれない＋画像（ターミナルの画面。Sandcastle の factory status：scheduler 稼働中 3/6 スロット、複数タスクが in-progress / blocked）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンク／メディアの完全な URL は未確認（台帳の link_note に記録）",
+      "title": "X 投稿：また何か作っている",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2047700237918044175",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-prototype-then-improve-architecture-flow-2026-04-25",
+      "note": "2026-04-25 01:24 の投稿。今週試す新フロー：1. 正気の限界ギリギリで超高速に反復し、コードを無視して、気に入るプロトタイプに到達するまで 2. /improve-codebase-architecture で、それを巨大でテスト可能なユニットへ引き戻す。バイブコーディングの産物を磨けるか見てみよう。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 投稿：今週試す新フロー：1. 正気の限界ギリギリで超高速に反復し…",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2047713192193704227",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-improve-codebase-architecture-glossary-2026-04-25",
+      "note": "2026-04-25 04:28 の投稿。/improve-codebase-architecture への大きな改善を出荷した。良い／悪いコードベースを記述する用語集が付くようになった。コードベースを改善したい人には必読＋github.comリンク（mattpocock/skills）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンク先は台帳の links に記録した",
+      "title": "X 投稿：/improve-codebase-architecture への大きな改善…",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2047759493581156377",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-sandcastle-stacked-pr-cli-soon-2026-04-25",
+      "note": "2026-04-25 05:59 の返信。@beall49・@hunvreus への返信。このために作ったサンドボックスツールの提示＋github.comリンク（sandcastle）。Sandcastle の上に、複数のスタック PR の計画と実行に使う CLI を近々オープンソース化する。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンク先は台帳の links に記録した",
+      "title": "X 返信：このために作ったサンドボックスツールの提示＋github.comリンク（sa…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2047782518741512569",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-sandstorm-daemon-concept-2026-04-25",
+      "note": "2026-04-25 06:05 の投稿。今週は純粋な探索。AFK エージェント設定を改善するさまざまなアイデアを試した。金曜のアプローチは、自分のマシン上に座るデーモンだ。Sandcastle（自分のライブラリ）経由でエージェントをサンドボックス化してスケジュールする。常時稼働なので、24/7 で最大の並行性で運用できる。エージェント経由で計画を作る。計画は PR ブランチの DAG。PR ブランチが別のものに依存すれば、次へ行く前にそちらを先に解決する。何か失敗すれば、CLI でデーモンに ping して再試行できる。新しいタスクがあれば再度 ping し、再計画する。「Sandstorm」と名付けることを考えている。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 投稿：今週は純粋な探索",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2047783938702082114",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-harness-dts-first-request-2026-04-25",
+      "note": "2026-04-25 16:53 の投稿。ハーネスに既定でやってほしいこと：ファイルを開くとき、まずそのファイルを事前コンパイルし、そのファイルの型シグネチャとコメントだけを抽出する（tsgo なら即座）。次に実装を見たければ、興味のある関数だけを展開する。本質的には第1段階は .d.ts、第2段階は .ts。トークンを大幅に節約でき、エージェントがより積極的に探索できるようになる。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 投稿：ハーネスに既定でやってほしいこと：ファイルを開くとき…",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2047947189163335885",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-extra-tool-calls-are-cheap-2026-04-25",
+      "note": "2026-04-25 17:57 の返信。@mdlahfir への返信。追加のツール呼び出しは、間違った（または冗長すぎる）データを取得することに比べれば安い。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：追加のツール呼び出しは…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2047963247785992486",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-benchmarks-teach-nothing-reputation-2026-04-25",
+      "note": "2026-04-25 22:06 の返信。@stevengonsalvez・@doodlestein への返信。Jeffrey を擁護するが、ベンチマークは何も教えてくれないと思う。ベンチマークはあらゆる方法でごまかされ、偏らせることができるし、「客観的」な品質保証は不可能だと思う。だからこそ、教育者にとって評判と信頼性がとても重要なのだ。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：Jeffrey を擁護するが、ベンチマークは何も教えてくれないと思う",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2048025742278115422",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-domain-model-is-ul-plus-grill-me-2026-04-26",
+      "note": "2026-04-26 05:55 の返信。@gootecks への返信。ULと/grill-meを1つのスキルに統合した。それが/domain-model。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：ULと/grill-meを1つのスキルに統合した",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2048143815404380533",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-deliberate-compact-is-good-2026-04-27",
+      "note": "2026-04-27 04:41 の投稿。意図的に /compact を実行するのは実はかなり良い。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 投稿：意図的に /compact を実行するのは実はかなり良い",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2048487745144709539",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-skills-repo-near-23k-stars-2026-04-27",
+      "note": "2026-04-27 04:54 の投稿。自分が書いたMarkdownファイル集が23Kスター近くに到達＋github.comカード（mattpocock/skills）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンク先は台帳の links に記録した",
+      "title": "X 投稿：自分が書いたMarkdownファイル集が23Kスター近くに到達＋github…",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2048490818848075846",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-compact-thread-skill-improvements-2026-04-27",
+      "note": "2026-04-27 最終更新17:06（編集済み。元の時刻は表示されず）の引用。自身の2048490818848075846を引用し、このスレッドから得たスキル改善の良いアイデアを挙げた。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンク／メディアの完全な URL は未確認（台帳の link_note に記録）",
+      "title": "X 引用：自身の2048490818848075846を引用し…",
+      "type": "本人のX（引用）",
+      "url": "https://x.com/mattpocockuk/status/2048675153815445686",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-claude-code-auto-mode-evidence-2026-04-27",
+      "note": "2026-04-27 20:55 の投稿。Claude Codeがオートモードでは異なる判断をすることの証拠。とても苛立たしい。画像（ターミナル画面）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンク／メディアの完全な URL は未確認（台帳の link_note に記録）",
+      "title": "X 投稿：Claude Codeがオートモードでは異なる判断をすることの証拠",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2048732665918923111",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-diagnose-skill-in-progress-2026-04-27",
+      "note": "2026-04-27 21:10 の投稿。バグと性能リグレッションに取り組む /diagnose スキルを作成中。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 投稿：バグと性能リグレッションに取り組む /diagnose スキルを作成中",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2048736667209458149",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-grill-me-eulogy-most-impactful-2026-04-28",
+      "note": "2026-04-28 01:05 の引用。@9er5on の4月27日投稿（/grill-meで母親の追悼文を書いた話）を引用し、これまでで最も素晴らしい使い方だ、/grill-meは自分が書いた最も影響力のある4文だ、と述べた。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 引用：@9er5on の4月27日投稿（/grill-meで母親の追悼文を書いた話…",
+      "type": "本人のX（引用）",
+      "url": "https://x.com/mattpocockuk/status/2048795562946830517",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-skills-repo-github-trending-one-2026-04-28",
+      "note": "2026-04-28 03:21 の投稿。世界で最もトレンドのリポジトリが自分のものだという驚き＋画像（GitHubトレンドで mattpocock/skills 1位）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンク／メディアの完全な URL は未確認（台帳の link_note に記録）",
+      "title": "X 投稿：世界で最もトレンドのリポジトリが自分のものだという驚き＋画像（GitHubト…",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2048829796579205550",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-dont-use-skills-blindly-2026-04-28",
+      "note": "2026-04-28 04:02 の返信。@SaaSBender への返信。スキルを盲目的に使うべきではない。コピーして気に入ったものを盗み、改善すべき。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：スキルを盲目的に使うべきではない",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2048840116605538680",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-newsletter-signups-surge-2026-04-28",
+      "note": "2026-04-28 05:15 の投稿。AI Engineer講演以降ニュースレター登録が急増＋リンク（aihero.dev/s/ai-hero-news）＋画像（棒グラフ）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンク先は台帳の links に記録した",
+      "title": "X 投稿：AI Engineer講演以降ニュースレター登録が急増＋リンク（aihero…",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2048858558955913629",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-newsletter-essential-for-education-2026-04-28",
+      "note": "2026-04-28 05:29 の返信。@doodlestein への返信。ニュースレターなしに教育製品を売ることは文字通り不可能。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：ニュースレターなしに教育製品を売ることは文字通り不可能",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2048862049946538130",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-afk-specified-hitl-taste-2026-04-28",
+      "note": "2026-04-28 17:11 の返信。@shreyasmakes への返信。雰囲気は掴めるだろう。ただし通常、AFKは仕様が明確なタスク向け、HITLはセンス（taste）を要するタスク向け。（先行記録の「@peterlithammer宛て」は誤りと訂正済み）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：雰囲気は掴めるだろう",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2049038759816003968",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-domain-model-rename-before-videos-2026-04-28",
+      "note": "2026-04-28 18:04 の投稿。動画を作る前に /domain-model の改名を考えたい。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンク／メディアの完全な URL は未確認（台帳の link_note に記録）",
+      "title": "X 投稿：動画を作る前に /domain-model の改名を考えたい",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2049052205655699846",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-skills-readme-rewrite-2026-04-28",
+      "note": "2026-04-28 18:57 の投稿。skillsのREADMEを本物のエンジニアリングの要点で書き直し中＋画像（Why These Skills Exist）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンク／メディアの完全な URL は未確認（台帳の link_note に記録）",
+      "title": "X 投稿：skillsのREADMEを本物のエンジニアリングの要点で書き直し中＋画像（…",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2049065395861004453",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-skills-same-slot-no-combining-2026-04-28",
+      "note": "2026-04-28 19:57 の返信。@MoiTrades への返信。それらはプロセスの中で同じ「スロット」に座るので併用はしない。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：それらはプロセスの中で同じ「スロット」に座るので併用はしない",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2049080684753330320",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-grill-with-docs-not-code-harness-agnostic-2026-04-28",
+      "note": "2026-04-28 22:01 の返信。@thesobercoder への返信。ハーネス非依存にできる。だから grill-with-code ではなく grill-with-docs なのだ。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：ハーネス非依存にできる",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2049111800214413422",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-skills-site-launched-2026-04-28",
+      "note": "2026-04-28 最終更新23:44（編集済み。元の時刻は表示されず）の投稿。大ニュース：skillsリポジトリについての /skills サイトをAI Heroに開設＋aihero.devカード。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンク／メディアの完全な URL は未確認（台帳の link_note に記録）",
+      "title": "X 投稿：大ニュース：skillsリポジトリについての /skills サイトをAI …",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2049137718131617967",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-skills-any-issue-tracker-update-2026-04-29",
+      "note": "2026-04-29 00:54 の投稿。スキル更新を出荷：任意のIssueトラッカー（GitHub、Jira、Linear、ローカルファイル）で使えるようになった。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 投稿：スキル更新を出荷：任意のIssueトラッカー（GitHub、Jira…",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2049155323047407869",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-skills-trending-livestream-2026-04-29",
+      "note": "2026-04-29 19:44 の投稿。ライブ配信中。自分のスキルリポジトリがGitHubトレンド1位の理由を考えながらコンテンツ制作＋youtube.comカード（LIVE: My skills are the top of GitHub Trending）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンク／メディアの完全な URL は未確認（台帳の link_note に記録）",
+      "title": "X 投稿：ライブ配信中",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2049439603380146337",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-caveman-plugin-basis-attribution-2026-04-29",
+      "note": "2026-04-29 22:45 の返信。@kksrini89・@windsurf への返信。人気のcavemanプラグインが基になっており、自分が発明したものではない。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：人気のcavemanプラグインが基になっており、自分が発明したものではない",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2049485295280595338",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-software-factory-open-sourced-sandcastle-2026-04-30",
+      "note": "2026-04-30 00:10 の投稿。自分のソフトウェアファクトリーを作り、オープンソース化した。名前はSandcastle。使い方を説明する＋動画11:25。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンク／メディアの完全な URL は未確認（台帳の link_note に記録）",
+      "title": "X 投稿：自分のソフトウェアファクトリーを作り、オープンソース化した",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2049506712801935611",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-sandcastle-vs-sandbox-mechanism-2026-04-30",
+      "note": "2026-04-30 00:36 の返信。@eLkay0027 への返信。サンドボックスの仕組み自体は別物で、Sandcastleはその中でエージェントを動かし、イベント・トークン使用量・再開可能性・worktree管理を担う。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：サンドボックスの仕組み自体は別物で…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2049513242540580962",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-sandcastle-is-a-primitive-2026-04-30",
+      "note": "2026-04-30 01:03 の返信。@junelovestmh への返信。ツールの概要を教えてくれればSandcastleとの違いを説明する。本質的にSandcastleはプリミティブで、自分のワークフローを作れるrun()関数。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：ツールの概要を教えてくれればSandcastleとの違いを説明する",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2049520059932987446",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-skill-flow-grill-with-docs-to-issues-2026-04-30",
+      "note": "2026-04-30 02:48 の返信。@davedushi への返信。スキルでは /grill-with-docs → /to-prd → /to-issues の順に使う。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：スキルでは /grill-with-docs → /to-prd → /to…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2049546453387792718",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-setup-matt-pocock-skills-behavior-2026-04-30",
+      "note": "2026-04-30 03:25 の返信。@shagrath49 への返信。スキルを最初からインストールし /setup-matt-pocock-skills を実行すると、プロジェクトでの使い方を保存しCLAUDE.mdに参照が入る。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：スキルを最初からインストールし /setup-matt-pocock-ski…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2049555721709064411",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-context-md-and-adrs-lightweight-2026-04-30",
+      "note": "2026-04-30 04:53 の返信。@KazakisThanos への返信。すべてを揃えてくれて見返りは大きい。単一ドキュメントCONTEXT.mdとADRだけの軽い仕組み。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：すべてを揃えてくれて見返りは大きい",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2049577946805911745",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-ubiquitous-language-merged-into-grill-with-docs-2026-04-30",
+      "note": "2026-04-30 15:44 の返信。@astonepokes への返信。（旧スキルを）/grill-with-docs に統合した。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：（旧スキルを）/grill-with-docs に統合した",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2049741727783649518",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-skills-changelog-april-30-2026-04-30",
+      "note": "2026-04-30 17:38 の投稿。今週のskills変更履歴：/ubiquitous-language を非推奨化し /grill-with-docs を使用、/grill-with-docs はコードベース用・/grill-me はそれ以外用、スキルが任意のIssueトラッカーで使用可能に、実験的な /diagnose と /triage スキル＋動画10:47。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンク／メディアの完全な URL は未確認（台帳の link_note に記録）",
+      "title": "X 投稿：今週のskills変更履歴：/ubiquitous-language を非推…",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2049770396858089933",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-diagnose-own-tdd-loop-reads-adr-2026-04-30",
+      "note": "2026-04-30 19:26 の返信。@antman100000 への返信。Diagnoseスキルには独自のTDDループがある。ADRは作らず読むだけ。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：Diagnoseスキルには独自のTDDループがある",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2049797610995658849",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-feedback-loops-terminology-poll-2026-04-30",
+      "note": "2026-04-30 19:57 の投稿。どちらの用語がすぐ意味が通るか。Feedback Loops 80.2% / Backpressure 11% / 🍿 8.9%、867票、最終結果（投票投稿）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンク／メディアの完全な URL は未確認（台帳の link_note に記録）",
+      "title": "X 投稿：どちらの用語がすぐ意味が通るか",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2049805439102062688",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-feedback-loops-definition-2026-04-30",
+      "note": "2026-04-30 19:58 の返信。自分宛ての返信。自分の用語「Feedback Loops」を使う。これは実装中にコーディングエージェントが実行する自動的で決定的なチェック（型、テスト、pre-commitフック、Playwrightによるブラウザ探索）を指す。@dexhorthy は「Backpressure」を好む。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：自分の用語「Feedback Loops」を使う",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2049805704504954915",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-automated-check-most-intuitive-term-2026-04-30",
+      "note": "2026-04-30 20:07 の返信。@dexhorthy への返信。実は「Automated Check」が最も意味が通ると思う。「Automated Review」（エージェントをコードレビュアーとして使うこと）と対比できるから。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：実は「Automated Check」が最も意味が通ると思う",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2049807832577417472",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-ai-coding-dictionary-in-progress-2026-04-30",
+      "note": "2026-04-30 20:31 の投稿。AI Coding辞典を作成中。同僚や上司に賢く見せるのに最適。Smart zone / Dumb zone と注意機構の項目を提示＋画像（定義カード：Attention relationship / Attention budget / Attention degradation / Smart zone / Dumb zone）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンク／メディアの完全な URL は未確認（台帳の link_note に記録）",
+      "title": "X 投稿：AI Coding辞典を作成中",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2049813965312598409",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-automated-check-fits-definition-question-2026-04-30",
+      "note": "2026-04-30 20:35 の返信。@tomhacks への返信。「automated check」の方が自分の定義にしっくりくるか、と問いかけ。（先行記録の宛先@dexhorthyは誤りと訂正済み）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：「automated check」の方が自分の定義にしっくりくるか…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2049814959438041577",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-automated-checks-are-continuous-2026-04-30",
+      "note": "2026-04-30 20:49 の返信。@alperortac への返信。反対、automated checks は継続的なものだ。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：反対、automated checks は継続的なものだ",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2049818318979166538",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-feedback-loops-too-big-2026-04-30",
+      "note": "2026-04-30 20:50 の返信。@alperortac への返信。Feedback Loops は少し大きすぎて、人間／自動のレビューまで含んでしまう。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：Feedback Loops は少し大きすぎて…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2049818659455987841",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-london-event-speaking-slot-2026-04-30",
+      "note": "2026-04-30 21:36 の投稿。ロンドン拠点のAIイベントで、講演をプロ撮影してくれる登壇先を探している。披露したい講演がある。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 投稿：ロンドン拠点のAIイベントで、講演をプロ撮影してくれる登壇先を探している",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2049830362407223669",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-tickets-multiple-sessions-grilling-start-2026-04-30",
+      "note": "2026-04-30 22:20 の返信。@Dukhi4tma への返信。各チケットは複数セッションを要するかもしれない。grillingセッションの開始点として考え、通常の /to-prd、/to-issues ループを行う。（親投稿の表示は@AntaripBytesだが個別ページタイトルは@Dukhi4tma。先行記録の宛先は誤りと訂正済み）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：各チケットは複数セッションを要するかもしれない",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2049841442726559956",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-to-prd-to-issues-rename-candidates-2026-04-30",
+      "note": "2026-04-30 22:32 の投稿。/to-prd と /to-issues の改名を検討中。候補：/to-mission-brief・/to-session-briefs、または /to-epic・/to-tickets。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 投稿：/to-prd と /to-issues の改名を検討中",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2049844441209340000",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-to-spec-to-tickets-agreement-2026-04-30",
+      "note": "2026-04-30 22:36 の返信。自分宛ての返信。@OmerGronich の「To spec / To tickets」を引用し、それが正解だと思う、/to-spec / /to-tickets、と述べた（引用つき自分宛て返信）。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンク／メディアの完全な URL は未確認（台帳の link_note に記録）",
+      "title": "X 返信：@OmerGronich の「To spec / To tickets」を引…",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2049845298340438276",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-subagents-context-saving-not-steering-2026-04-30",
+      "note": "2026-04-30 22:47 の返信。@WilderGut への返信。サブエージェントはコンテキストウィンドウの節約機構であり、操縦機構ではない。スキルを使えばよい。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：サブエージェントはコンテキストウィンドウの節約機構であり、操縦機構ではない",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2049848074730619374",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-automated-checks-preferred-narrower-term-2026-04-30",
+      "note": "2026-04-30 22:55 の返信。@dexhorthy への返信。「Automated Checks」は自分が好み始めている、より狭い版の用語。個別ページで ID・時刻・全文を確認（2026-11-06、X 遡行 2026 年 4 月分の最終確定分）。リンクなし",
+      "title": "X 返信：「Automated Checks」は自分が好み始めている、より狭い版の用語",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2049850198348779582",
+      "verified_on": "2026-11-06"
     }
   ]
 }
