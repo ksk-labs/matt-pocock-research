@@ -94,7 +94,7 @@
     {
       "grade": 1,
       "id": "youtube-mattpocockuk",
-      "note": "本人の YouTube チャンネル（チャンネル ID: UCswG6FSbgZjbWtdf_hMLaow）。動画タブの公開動画は144件（2026-11-04 にチャンネルページの初期データと youtubei の継続取得で videoId の重複なし件数を実測）。登録者数はチャンネルページ表示で 431K。公式 RSS は直近15件。Shorts は149件（2022-06-21〜2026-11-04）、ライブ配信は21件（2022-04-29〜2026-10-02）であり、2026-11-05 に全タブを実測して oq-001 は解決した。個別動画の音声確認は2026-11-06に全件完了し、動画144件・ライブ21件・Shorts 149件の全314件と第三者出演20件（重複1件を除く）を個別の情報源として登録した（統合バッチ9で38件、統合バッチ13で残り296件。進捗の正は .scratch/video-survey-state.json、記録は docs/video-audio-survey.md）。なお、2026-02-23に開設された新チャンネル「Matt Pocock AI」は本チャンネルとは別のチャンネルであり、棚卸しの追加対象として別に記録している。",
+      "note": "本人の YouTube チャンネル（チャンネル ID: UCswG6FSbgZjbWtdf_hMLaow）。動画タブの公開動画は144件（2026-11-04 にチャンネルページの初期データと youtubei の継続取得で videoId の重複なし件数を実測）。登録者数はチャンネルページ表示で 431K。公式 RSS は直近15件。Shorts は149件（2022-06-21〜2026-11-04）、ライブ配信は21件（2022-04-29〜2026-10-02）であり、2026-11-05 に全タブを実測して oq-001 は解決した。個別動画の音声確認は2026-11-06に全件完了し、動画144件・ライブ21件・Shorts 149件の全314件と第三者出演20件（重複1件を除く）を個別の情報源として登録した（統合バッチ9で38件、統合バッチ13で残り296件。進捗の正は .scratch/video-survey-state.json、記録は docs/video-audio-survey.md）。なお、2026-02-23に開設された新チャンネル「Matt Pocock AI」は本チャンネルとは別のチャンネルであり、2026-11-06 に棚卸しを完了し、動画2件を情報源として登録した（情報源 youtube-ai-WHt67PZjHtk、youtube-ai-UwdEMAs42MM。詳細は docs/video-audio-survey.md 第10節）。",
       "title": "Matt Pocock（@mattpocockuk）YouTube チャンネル",
       "type": "本人のYouTube",
       "url": "https://www.youtube.com/@mattpocockuk",
@@ -15030,6 +15030,24 @@
       "type": "本人のYouTube Shorts",
       "url": "https://www.youtube.com/watch?v=Z1saoyb_98M",
       "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "youtube-ai-WHt67PZjHtk",
+      "note": "本人の新 YouTube チャンネル「Matt Pocock AI」（チャンネル ID: UCnF0jICI79sRaWVzDYn0dfA、ハンドル @MattPocockAI）の単独収録動画（2026-02-23 公開）。2026-11-06 に音声を取得し faster-whisper で書き起こして、本人の発言であることを確認した（格付け1）。要旨: Ralph 実験の進捗報告。アイデアを /write-a-prd スキルで PRD 化して GitHub イシューにし、/prd-to-issues スキルで PRD をブロッキング関係を持つ小さな GitHub イシュー群（カンバン）へ分解し、Ralph（bash ループ）が未ブロックのタスクを順に拾って実装する流れに落ち着いた。単一の実装計画書を PRD と Ralph の間に挟む案は開発者の負担を増やすとして当初避けていたが、計画段階としてのイシュー分解を挟む形に戻った。各イシューは対象のユーザーストーリーを明記し、水平スライスではなく垂直スライス（トレーサビリティ式に全レイヤーを貫く切り方）で切るようスキルに指示している。水平に切ると第3フェーズまで良いフィードバックが得られないためで、垂直なら早期に統合の成否が分かる。スキルは mattpocock/skills で公開し npx skills add で導入できるが、自分のローカル skills ディレクトリを指すだけのリポジトリで「責任ある保守はしていない」と明言した。締めに AI Hero ニュースレターを紹介 留保: 画面収録の単独動画。編集の有無は未確認。公開日 2026-02-23 はチャンネル開設の告知日当日。書き起こし全文はローカル（.scratch/video-transcripts/）にのみ保持し、リポジトリには含めない。詳細は docs/video-audio-survey.md 第10節。",
+      "title": "My Claude Code Process: Idea, PRD, Kanban, Ralph, QA",
+      "type": "本人のYouTube動画",
+      "url": "https://www.youtube.com/watch?v=WHt67PZjHtk",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "youtube-ai-UwdEMAs42MM",
+      "note": "本人の新 YouTube チャンネル「Matt Pocock AI」（チャンネル ID: UCnF0jICI79sRaWVzDYn0dfA、ハンドル @MattPocockAI）の単独収録動画（2026-02-23 公開）。2026-11-06 に音声を取得し faster-whisper で書き起こして、本人の発言であることを確認した（格付け1）。要旨: catch-up 形式の動画を定期化すると宣言し、前段のプロセス（アイデア→PRD→イシュー群→自律エージェント→QA）に git worktrees を組み込んで並列化する構想を述べた。カンバンは blocked-by 関係を持つ有向非循環グラフとみなすことができ、依存関係が正確なら未ブロックのイシューを複数エージェントが別々の worktree／ブランチで並行実装し、それぞれ PR を作る。マージは人間ではなく専用の LLM マージエージェントが担い、PR 群を feature ブランチへ統合してコンフリクトを解決し、QA 計画まで作らせる。スプリント完了後に人間が最終マージと手動 QA を行う。イシュー間の関係の抽出には Claude Code の構造化出力（JSON スキーマ）を使う想定。単一ブランチへ逐次コミットする単純な代替も提示し、QA がボトルネックになるプロジェクトでは並列化は過剰でクレジット消費も大きいと留保した。このハーネスは bash では足りず、型安全性のある TypeScript 製 CLI（場合により UI つき）で作る考えを示した。締めに制作中の Claude Code コースを紹介 留保: 画面収録の単独動画。編集の有無は未確認。本編の冒頭で「前回は work trees と並列化について話した」「以前の動画で共有したこのプロセス」と先行する動画へ言及するが、2026-11-06 実測の Videos タブ一覧は本件を含む2件のみで、worktrees を主題とする先行動画は一覧に無い。言及先の動画との対応（公開順の入れ替え、削除・非公開化の有無）は音声だけでは確定できない。書き起こし全文はローカル（.scratch/video-transcripts/）にのみ保持し、リポジトリには含めない。詳細は docs/video-audio-survey.md 第10節。",
+      "title": "Using Claude Worktrees for INFINITE parallelization",
+      "type": "本人のYouTube動画",
+      "url": "https://www.youtube.com/watch?v=UwdEMAs42MM",
+      "verified_on": "2026-11-06"
     }
   ]
 }
