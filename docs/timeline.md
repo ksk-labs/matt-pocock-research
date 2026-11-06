@@ -2175,3 +2175,23 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 - 内容の裏付け: 対象外（発言の存在自体が主題）
 - 主張の状態: 新規
 - メモ: 参照先: https://x.com/mattpocockuk/status/2118456610133594509。抽象化の価値の議論（#117）の続きであり、深いモジュールとインターフェースの議論（#70 ほか）と関連する。
+
+### 2026-11-06: React の理解は今まで以上に重要
+
+- 要約: @ReactAdvanced の投稿を引用し、AI がコードを書く時代でも React の理解は今まで以上に重要だと述べた。引用元の投稿は GitNation の録画「Why Software Fundamentals Still Matter」へのリンクつき。
+- 原文引用: \"And specifically, does understanding React still matter? / I'd say yes, more than ever\"（2026-11-06 20:14 JST の引用投稿。個別ページで全文を確認）
+- 情報源: x-react-understanding-matters-more-2026-11-06
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-06 の前方キャッチアップ）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2118663407616606637。引用元の @ReactAdvanced 投稿（2026-11-06 19:54 JST、https://x.com/ReactAdvanced/status/2118658173112287645）は GitNation の録画ページ（情報源 third-party-react-advanced-london-2026-fundamentals、格付け1）へリンクしている。ソフトウェア基礎の重要性は React Advanced London 2026 の講演（2026-10-23 の時系列項目）と関連する。20:22 の返信で理由が補われた。
+
+### 2026-11-06: 知識は予算の許す限りのエージェント数に拡張できる
+
+- 要約: @alperortac への返信で、知識が1人の開発者の出力にしか拡張しなかったものが、今では予算の許す限りのエージェント数に拡張できると述べた。20:14 の「React の理解は今まで以上に重要」という主張への「なぜ以前より重要なのか」という問いへの回答。
+- 原文引用: \"Because instead of that knowledge scaling to one developer's output (yours), it can now scale to as many agents as your budget allows\"（2026-11-06 20:22 JST の返信。個別ページで全文を確認）
+- 情報源: x-knowledge-scales-to-agents-budget-2026-11-06
+- 出所の確かさ: 高（本人の返信をログイン済みブラウザで直接確認、2026-11-06 の前方キャッチアップ）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2118665400653316519。React の理解の重要性（#151）と関連する。

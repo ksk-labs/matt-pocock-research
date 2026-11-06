@@ -15048,6 +15048,24 @@
       "type": "本人のYouTube動画",
       "url": "https://www.youtube.com/watch?v=UwdEMAs42MM",
       "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-react-understanding-matters-more-2026-11-06",
+      "note": "2026-11-06 20:14 の引用投稿。@ReactAdvanced の投稿（同日 19:54 JST、GitNation の録画ページへのリンクつき）を引用し、React の理解は今まで以上に重要だと述べた。個別ページで ID・時刻・全文を確認（2026-11-06、前方キャッチアップ）。本人の本文にリンクなし",
+      "title": "X 引用投稿：React の理解は今まで以上に重要",
+      "type": "本人のX（引用投稿）",
+      "url": "https://x.com/mattpocockuk/status/2118663407616606637",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-knowledge-scales-to-agents-budget-2026-11-06",
+      "note": "2026-11-06 20:22 の返信。@alperortac への返信。知識が1人の開発者の出力にしか拡張しなかったものが、今では予算の許す限りのエージェント数に拡張できる（1人の開発者の出力にしか拡張しなかったものが、予算の許す限りのエージェント数に拡張できる）と述べ、React の理解が以前より重要な理由とした。個別ページで ID・時刻・全文を確認（2026-11-06、前方キャッチアップ）。リンクなし",
+      "title": "X 返信：知識は予算の許す限りのエージェント数に拡張できる",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2118665400653316519",
+      "verified_on": "2026-11-06"
     }
   ]
 }
