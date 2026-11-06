@@ -22,6 +22,12 @@
 - 手がかり: docs/deep-aihero-skills.md の照合結果（oq-007）。ニュースレターの頻度はサイト内のどこにも明記されていない。
 - 状態: 未着手（頻度の確定には購読して実測する手段が要り、Muse 専用アカウントでの購読可否の判断が前提になる）
 
+### oq-011: AIE SF 講演の X 側タイトルと確認済み録画の対応関係
+
+- 問い: X 側で告知・報告された AI Engineer World's Fair 2026（サンフランシスコ）の講演――2026-06-23 の告知では「Building Great Skills: The Missing Manual」、2026-06-29 の遠隔収録の報告では「The Missing Manual: How To Write Great Skills」――は、既に所在と音声を確認した同会議の講演録画（情報源 third-party-aie-worlds-fair-2026-agent-skills、タイトル「Building Great Agent Skills: The Missing Manual」、docs/timeline.md の 2026-06-30 の項目）と同一の講演・録画か。タイトルが3通りある理由（改題、告知時点の仮題、別セッションの可能性）は未確認である。
+- 手がかり: 本人は家族の事情で渡航をキャンセルし（2026-06-27）、講演は遠隔収録された（2026-06-29）。確認済みの録画は収録が使われたものと記録されている。情報源 x-aie-talk-building-great-skills-missing-manual-2026-06-23、x-aie-talk-recorded-remotely-ama-2026-06-29、x-cancelled-ai-engineer-sf-trip-for-family-2026-06-27。
+- 状態: 未着手（開始点: 次回月次確認。AI Engineer 側の公式プログラム・録画ページでタイトルと登壇者の対応を確認する）
+
 ## 解決済み
 
 ### oq-001: YouTube の Shorts／ライブ配信タブの有無と件数
