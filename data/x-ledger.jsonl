@@ -1170,3 +1170,5 @@
 {"id": "2049851143006691552", "date": "2026-04-30", "kind": "reply", "substantive": false, "source_id": null, "gist": "@godwincodes への返信。順序が少し違う。1. 仕様、2. 各セッションで行うことのチケット。", "links": []}
 {"id": "2049851739809947992", "date": "2026-04-30", "kind": "reply", "substantive": false, "source_id": null, "gist": "@RasmusHjulskov・@OmerGronich への返信。詳しく説明してほしい、少し支離滅裂だ。", "links": []}
 {"id": "2049855736859996568", "date": "2026-04-30", "kind": "reply", "substantive": false, "source_id": null, "gist": "@0xAcenn への返信。セットアップが2つあり、1つはまだ公開されていない。", "links": []}
+{"id": "2118455347342123095", "date": "2026-11-06", "kind": "reply", "substantive": false, "source_id": null, "gist": "@bogdanvarlamov への短文の返信。Claude Code Ultra の月額が £180 であると述べた。", "links": []}
+{"id": "2118456610133594509", "date": "2026-11-06", "kind": "reply", "substantive": true, "source_id": "x-abstractions-agent-code-efficiency-2026-11-06", "gist": "@pureppl・@MoiTrades への返信。抽象化はエージェントがコードを書く効率を上げるため必要だと述べた。", "links": []}
