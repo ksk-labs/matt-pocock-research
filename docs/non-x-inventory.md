@@ -7,7 +7,7 @@
 | チャンネル | 実測件数 | 方法（2026-11-04） | 留保 |
 | --- | --- | --- | --- |
 | AI Hero（aihero.dev） | サイトマップ全212 URL | 公式 sitemap.xml を取得し `<loc>` を数えた。内訳: 単独記事・チュートリアル 81、AI Coding Dictionary 項目 71（＋索引1）、スキル個別ページ 31、スキル変更履歴 7、Sandcastle 文書 15（＋索引1）、ワークショップ関連 3、トップ・スキル索引等 3 | 記事一覧ページ（/posts）側の件数との一致は未照合（oq-002）。コホート販売ページ（/boss/ 配下等）はサイトマップに含まれず、件数は未確認 |
-| Total TypeScript（totaltypescript.com） | サイトマップ全1,570 URL | 公式 sitemap-0.xml の `<loc>` を数えた。内訳: workshops 1,188、tutorials 179、tips 35、concepts 23、books 17、bonuses 13、newsletter 4、ts-reset 3、その他固定ページ等。server-sitemap.xml は0件 | workshops の1,188件はワークショップのページとレッスンの合算であり、内訳（ワークショップ本体の件数）は未確認（oq-003）。有料コース本文は到達範囲外 |
+| Total TypeScript（totaltypescript.com） | サイトマップ全1,570 URL | 公式 sitemap-0.xml の `<loc>` を数えた。内訳: workshops 1,188、tutorials 179、tips 35、concepts 23、books 17、bonuses 13、newsletter 4、ts-reset 3、その他固定ページ等。server-sitemap.xml は0件 | workshops 1,188件の内訳は 2026-11-06 に実測で確定した（oq-003 解決）: 索引1＋コース本体5＋レッスン基幹427＋exercise 427＋solution 328。有料範囲の本文は、サンプル実測の範囲では未ログインで書き起こし全文が読めたが、全レッスンの本文確認はしていない（詳細は docs/open-questions.md の oq-003） |
 | mattpocock.com | 記事0件（リンクハブ） | トップページを取得し、リンク（/twitter、/youtube、/discord、/faqs と両公式サイトへの導線）を確認。sitemap.xml は 404 | 記事置き場ではなく本人の所在確認のための情報源として扱う |
 | GitHub（mattpocock） | 公開リポジトリ 225件 | GitHub API（/users/mattpocock と repos のページング全件取得）で実測。内訳: 本人のリポジトリ 170、fork 55、archived 4。フォロワー 53,661、アカウント作成 2017-05-02 | スター順の上位は右記。主要リポジトリは情報源に個別登録済み（skills、sandcastle、ts-reset、dictionary-of-ai-coding、evalite） |
 | GitHub: mattpocock/skills | SKILL.md 39件 | Git Trees API（再帰）で実測。内訳: engineering 20、productivity 7、in-progress 8、misc 4。リポジトリ自体は 2026-02-03 作成、スター 312,103、MIT | AI Hero トップの「27 skills」表示との差（数え方の違いか）は未確認（oq-006） |

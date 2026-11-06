@@ -61,6 +61,16 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 - 主張の状態: 新規
 - メモ: 個別エピソードの URL は未取得のため、番組公式のタグ別アーカイブを参照先とする。参照先: https://podrocket.logrocket.com/tags/typescript?page=2
 
+### 2022-10-24: React Advanced 2022 で TypeScript と React の講演をした
+
+- 要約: カンファレンス React Advanced 2022 に登壇し、「TypeScript and React: Secrets of a Happy Marriage」と題して講演した（21分。同日は同会議のリモート開催日）。
+- 原文引用: 引用なし（登壇の存在と日付の記録であり、発言内容は音声で確認していない）
+- 情報源: third-party-react-advanced-2022-typescript-react
+- 出所の確かさ: 高（日付は主催 GitNation の公式講演ページの表示で確定、2026-11-06 の未確認棚卸し。情報源の格付けは2）
+- 内容の裏付け: 対象外（出演の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 第三者出演の棚卸し（oq-005）では「2022年（個別の日は未確認）」の日付留保付きだったため時系列へ入れていなかったが、2026-11-06 に日付が確定したため追加した。録画は Vimeo 761390679。音声での発言確認は未実施。参照先: https://gitnation.com/contents/typescript-and-react-secrets-of-a-happy-marriage
+
 ### 2022-12-20: Vercel を辞めてコンテンツ制作に専念した経緯を動画で語った
 
 - 要約: 本人の YouTube 動画「I quit Vercel to make content」で、2022年の活動を振り返り、短い TypeScript tips 動画の反響をきっかけにフォロワーとメーリングリストが急増したこと、週3日勤務の条件で Vercel に入社してドキュメント等に携わったこと、自営で作る働き方を選んで10月に退職し Total TypeScript を発売したことを本人が語った。
@@ -160,6 +170,16 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 - 内容の裏付け: 対象外（出演の存在自体が主題）
 - 主張の状態: 新規
 - メモ: GitNation の講演ページで確認（Vimeo 888245373 の録画の音声を確認済み。ただし書き起こしの中間部にスペイン語の区間があり、その区間は同時通訳音声の可能性があるため、英語原音声では確認できていない）。参照先: https://gitnation.com/contents/typescript-tricks-for-building-better-react-apps
+
+### 2024-10-23: House of Code に出演し TypeScript コース作りを語った
+
+- 要約: Cory House のポッドキャスト House of Code に出演し、「Creating a TypeScript Course with $2.5 Million in Sales with Matt Pocock」と題して、TypeScript コースの制作について語った。
+- 原文引用: 引用なし（出演の存在と日付の記録であり、発言内容は音声で確認していない）
+- 情報源: third-party-house-of-code
+- 出所の確かさ: 中（日付は配信プラットフォーム Podtail が表示する配信フィード（RSS）の公開日時で確定、2026-11-06 の未確認棚卸し。番組自身の書き起こしページには日付表示が無い。情報源の格付けは2）
+- 内容の裏付け: 対象外（出演の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 第三者出演の棚卸し（oq-005）では「2024年末〜2025年とみられる」の日付留保付きだったため時系列へ入れていなかったが、2026-11-06 に配信フィードの日付表示（Published: 2024-10-23）で確定したため追加した。Listen Notes の番組ページの「全6回、2024-10-23 開始」とも整合する。タイトル中の売上額は番組側のタイトル表記であり、その裏付けの扱いは主張監査 #5 に従う（本人の発言として確認できたのは2023年5月時点で100万ドル超まで）。参照先: https://podtail.com/fi/podcast/house-of-code/creating-a-typescript-course-with-2-5-million-in-s/
 
 ### 2024-11-18: 記事「Your App Is Only As Good As Its Evals」を公開した
 

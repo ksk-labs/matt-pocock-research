@@ -1201,38 +1201,38 @@
     {
       "grade": 2,
       "id": "third-party-house-of-code",
-      "note": "日付未確定（2024年末〜2025年とみられる）。書き起こし（transcripts.captivate.fm）と配信サービスの一覧で実在を確認。（第三者出演の棚卸し oq-005 で確認し、2026-11-05 に情報源へ統合。詳細は docs/deep-github-thirdparty.md 第2節）",
+      "note": "日付確定（2026-11-06）: 2024-10-23。配信プラットフォーム Podtail のエピソードページの Additional Details に「Published: 2024-10-23」と表示されている（番組の配信フィード（RSS）の公開日時を転記したものである。番組自身の書き起こしページ（Captivate）には日付表示が無く、確定根拠は配信フィードの日付表示である）。Listen Notes の番組ページの「全6回、2024-10-23 開始」とも整合し、内容（本人が独立後「約2年」と発言）とも矛盾しない。従来の「2024年末〜2025年とみられる」の推定は置き換えた。書き起こし（transcripts.captivate.fm）と配信サービスの一覧で実在を確認。（第三者出演の棚卸し oq-005 で確認し、2026-11-05 に情報源へ統合。詳細は docs/deep-github-thirdparty.md 第2節）",
       "title": "House of Code: Creating a TypeScript Course with $2.5 Million in Sales with Matt Pocock",
       "type": "第三者ポッドキャスト（出演）",
       "url": "https://podtail.com/fi/podcast/house-of-code/creating-a-typescript-course-with-2-5-million-in-s/",
-      "verified_on": "2026-11-05"
+      "verified_on": "2026-11-06"
     },
     {
       "grade": 2,
       "id": "third-party-badass-dev-total-typescript",
-      "note": "日付未確定。Joel Hooks との対談の書き起こし全文を本人サイトで確認。（第三者出演の棚卸し oq-005 で確認し、2026-11-05 に情報源へ統合。詳細は docs/deep-github-thirdparty.md 第2節）",
+      "note": "日付未確定（留保継続）。2026-11-06 に再確認した: 本人サイトの記事ページと記事一覧のいずれにも日付の表示は無く、ポッドキャスト配信プラットフォーム側への掲載も検索で見つからなかった。同一サイトの関連記事によれば Total TypeScript の pre-release ローンチは2022年12月であり、公開はそれ以降としか絞れない。Joel Hooks との対談の書き起こし全文を本人サイトで確認。（第三者出演の棚卸し oq-005 で確認し、2026-11-05 に情報源へ統合。詳細は docs/deep-github-thirdparty.md 第2節）",
       "title": "Badass.dev: How we Shipped Total Typescript with Matt Pocock",
       "type": "第三者ポッドキャスト（出演）",
       "url": "https://badass.dev/creating-total-typescript-with-matt-pocock",
-      "verified_on": "2026-11-05"
+      "verified_on": "2026-11-06"
     },
     {
       "grade": 2,
       "id": "third-party-epic-web-magic-of-typescript",
-      "note": "Kent C. Dodds の専門家インタビュー。日付未確定（2023-10 頃とみられる）。公式ページで書き起こしを確認。音声での発言確認は未了。（第三者出演の棚卸し oq-005 で確認し、2026-11-05 に情報源へ統合。詳細は docs/deep-github-thirdparty.md 第2節）",
+      "note": "Kent C. Dodds の専門家インタビュー。日付未確定（2023-10 頃とみられる。留保継続）。2026-11-06 に公式ページの全文（書き起こし）と「Interviews with Experts」一覧を再確認したが、いずれにも日付の表示は無かった。検索インデックス上のメタ情報では最終更新が2023年10月頃と示され従来の推定と一致するが、公式の日付表示による確定ではない。公式ページで書き起こしを確認。音声での発言確認は未了。（第三者出演の棚卸し oq-005 で確認し、2026-11-05 に情報源へ統合。詳細は docs/deep-github-thirdparty.md 第2節）",
       "title": "Epic Web Dev: The Magic of TypeScript with Matt Pocock",
       "type": "第三者動画（出演）",
       "url": "https://www.epicweb.dev/bonuses/interviews-with-experts/the-magic-of-typescript-with-matt-pocock",
-      "verified_on": "2026-11-05"
+      "verified_on": "2026-11-06"
     },
     {
       "grade": 2,
       "id": "third-party-egghead-stateful-ui",
-      "note": "コース「Expert React State Management Expert Interviews」内のレッスン（聞き手 Joel Hooks）。日付未確定。URL は収録レッスン一覧を持つ Class Central のコースページであり、egghead.io 側の直接 URL は未取得。（第三者出演の棚卸し oq-005 で確認し、2026-11-05 に情報源へ統合。詳細は docs/deep-github-thirdparty.md 第2節）",
+      "note": "コース「Expert React State Management Expert Interviews」内のレッスン（聞き手 Joel Hooks）。日付未確定（留保継続）。2026-11-06 に Class Central のコースページを再確認したが、レッスン一覧に本回が含まれることの確認にとどまり、日付の表示は無かった。検索でも egghead.io 側の公開日表示には到達できなかった。URL は収録レッスン一覧を持つ Class Central のコースページであり、egghead.io 側の直接 URL は未取得。（第三者出演の棚卸し oq-005 で確認し、2026-11-05 に情報源へ統合。詳細は docs/deep-github-thirdparty.md 第2節）",
       "title": "egghead.io: Building Stateful UI Applications with Matt Pocock",
       "type": "第三者動画（出演）",
       "url": "https://www.classcentral.com/course/egghead-io-expert-react-state-management-expert-interviews-118094",
-      "verified_on": "2026-11-05"
+      "verified_on": "2026-11-06"
     },
     {
       "grade": 1,
@@ -1255,11 +1255,11 @@
     {
       "grade": 2,
       "id": "third-party-react-advanced-2022-typescript-react",
-      "note": "GitNation の人物ページに講演として掲載（21分）。個別の日と講演ページは未確認。（第三者出演の棚卸し oq-005 で確認し、2026-11-05 に情報源へ統合。詳細は docs/deep-github-thirdparty.md 第2節）",
+      "note": "日付確定（2026-11-06）: 2022-10-24。主催 GitNation の公式講演ページに、登壇者 Matt Pocock、21分、日付「24 Oct, 2022」と明記され、React Advanced 2022 で発表と記されている（録画は Vimeo 761390679。2022-10-24 は同会議のリモート開催日に対応する）。従来の「個別の日は未確認」の留保は解消した。（第三者出演の棚卸し oq-005 で確認し、2026-11-05 に情報源へ統合。詳細は docs/deep-github-thirdparty.md 第2節）",
       "title": "React Advanced 2022: TypeScript and React: Secrets of a Happy Marriage",
       "type": "第三者カンファレンス（登壇）",
-      "url": "https://gitnation.com/person/matt_pocock",
-      "verified_on": "2026-11-05"
+      "url": "https://gitnation.com/contents/typescript-and-react-secrets-of-a-happy-marriage",
+      "verified_on": "2026-11-06"
     },
     {
       "grade": 1,
@@ -1282,11 +1282,11 @@
     {
       "grade": 1,
       "id": "third-party-aie-europe-2026-keynote",
-      "note": "2026-04、London、基調講演。本人は Pragmatic Engineer の対談で同講演を「Software Fundamentals Still Matter」と呼称。音声確認（2026-11-05）: 音声を取得し faster-whisper で書き起こして、本人の発言であることと話者を確認した。本人の発言については格付け1とする（README の動画特則。媒体側のタイトル・説明文は格付け3の手がかりのまま扱う）。話者: Matt Pocock 本人の単独講演（AI Engineer Europe 2026、London、基調講演）。冒頭から本人が会場に語りかけ、自身の講座や GitHub リポジトリ、AI Hero へ案内して締める構成で、全編を通じて同一話者。 内容: AI 時代でもソフトウェアの基礎はむしろ重要になる、という基調講演。要旨: 仕様だけを書きコードを見ない spec-to-code 方式は、反復するほどコード品質が劣化する。良いコードベースの条件（複雑さの低減、深いモジュール等の設計論）を LLM に言語化して伝える必要がある。AI の冗長さは共有言語（用語集・ドメイン言語）の欠如として現れる。小さな変更は issue に直接書き、AFK エージェントに拾わせる運用が既定のプランモードより良い。コードは安くない。人間は戦略レベルを担い、AI は戦術レベルの実装者と位置づける。 留保: AI Engineer 公式チャンネルの録画。編集の有無は未確認（講演録画として大きな欠落は音声上感じられない）。本人は Pragmatic Engineer 対談で同講演を別題名で呼んでおり、題名表記の揺れがある。（第三者出演の棚卸し oq-005 で確認し、2026-11-05 に情報源へ統合。詳細は docs/deep-github-thirdparty.md 第2節）",
+      "note": "2026-04、London、基調講演。本人は Pragmatic Engineer の対談で同講演を「Software Fundamentals Still Matter」と呼称。音声確認（2026-11-05）: 音声を取得し faster-whisper で書き起こして、本人の発言であることと話者を確認した。本人の発言については格付け1とする（README の動画特則。媒体側のタイトル・説明文は格付け3の手がかりのまま扱う）。話者: Matt Pocock 本人の単独講演（AI Engineer Europe 2026、London、基調講演）。冒頭から本人が会場に語りかけ、自身の講座や GitHub リポジトリ、AI Hero へ案内して締める構成で、全編を通じて同一話者。 内容: AI 時代でもソフトウェアの基礎はむしろ重要になる、という基調講演。要旨: 仕様だけを書きコードを見ない spec-to-code 方式は、反復するほどコード品質が劣化する。良いコードベースの条件（複雑さの低減、深いモジュール等の設計論）を LLM に言語化して伝える必要がある。AI の冗長さは共有言語（用語集・ドメイン言語）の欠如として現れる。小さな変更は issue に直接書き、AFK エージェントに拾わせる運用が既定のプランモードより良い。コードは安くない。人間は戦略レベルを担い、AI は戦術レベルの実装者と位置づける。 留保: AI Engineer 公式チャンネルの録画。編集の有無は未確認（講演録画として大きな欠落は音声上感じられない）。本人は Pragmatic Engineer 対談で同講演を別題名で呼んでおり、題名表記の揺れがある。（第三者出演の棚卸し oq-005 で確認し、2026-11-05 に情報源へ統合。詳細は docs/deep-github-thirdparty.md 第2節） 別タイトルの注記（2026-11-06 確定）: 主催公式 YouTube の Day 1 配信（2026-04-09）の説明欄では、本講演の区間（チャプター 08:29:42 以降）が「Why DDD and TDD matter more than ever against AI generated \"slop\"」と題されているが、これは本キーノート（公式スケジュールの 17:20 の枠「It Ain't Broke: Why Software Fundamentals Matter More Than Ever」）に対する公式配信チャプター上の別タイトルであり、独立したセッションではない。第三者のセッション分析が記録していた同名の Day 1 セッションは本講演と同一物であり、別件として登録しない（docs/deep-github-thirdparty.md 第2.5節）。",
       "title": "AI Engineer Europe 2026: It Ain't Broke: Why Software Fundamentals Matter More Than Ever",
       "type": "第三者カンファレンス（登壇）",
       "url": "https://www.youtube.com/watch?v=v4F1gFy-hqg",
-      "verified_on": "2026-11-05"
+      "verified_on": "2026-11-06"
     },
     {
       "grade": 1,
@@ -1300,11 +1300,11 @@
     {
       "grade": 1,
       "id": "third-party-aie-worlds-fair-2026-agent-skills",
-      "note": "2026-06-30。本人は家庭の事情で現地不参加、収録した講演が使われた。音声確認（2026-11-05）: 音声を取得し faster-whisper で書き起こして、本人の発言であることと話者を確認した。本人の発言については格付け1とする（README の動画特則。媒体側のタイトル・説明文は格付け3の手がかりのまま扱う）。話者: Matt Pocock 本人の単独講演。家庭の事情で現地参加できず、収録した講演が AI Engineer World's Fair 2026 で使われたもので、冒頭で本人自身がその事情と講演題を述べる。全編を通じて同一話者。 内容: 良いエージェントスキルの書き方（The Missing Manual）。要旨: スキルが氾濫し良し悪しを判断できない状態を Skill Hell と呼ぶ。スキルの内部構造は steps（手順）と reference（補助情報）の2単位で考えると整理できる。中心ファイル SKILL.md は小さく保つべきで、理由は保守・監査のしやすさと、読み込みトークンの節約。分岐ごとにしか使わない reference は本体から分離する。呼び出し方式（モデル起動かユーザー起動か）にはそれぞれコストがあり選択は容易でない。品質面では堆積物や粗雑さ、初心者への配慮不足に注意する。判定の枠組み自体は本人の writing-great-skills スキルに収められている。 留保: 現地収録ではなく事前収録の映像。編集の有無は未確認。講演ページの日付（2026-06-30）は主催側の公開日表示による。（第三者出演の棚卸し oq-005 で確認し、2026-11-05 に情報源へ統合。詳細は docs/deep-github-thirdparty.md 第2節）",
+      "note": "2026-06-30。本人は家庭の事情で現地不参加、収録した講演が使われた。音声確認（2026-11-05）: 音声を取得し faster-whisper で書き起こして、本人の発言であることと話者を確認した。本人の発言については格付け1とする（README の動画特則。媒体側のタイトル・説明文は格付け3の手がかりのまま扱う）。話者: Matt Pocock 本人の単独講演。家庭の事情で現地参加できず、収録した講演が AI Engineer World's Fair 2026 で使われたもので、冒頭で本人自身がその事情と講演題を述べる。全編を通じて同一話者。 内容: 良いエージェントスキルの書き方（The Missing Manual）。要旨: スキルが氾濫し良し悪しを判断できない状態を Skill Hell と呼ぶ。スキルの内部構造は steps（手順）と reference（補助情報）の2単位で考えると整理できる。中心ファイル SKILL.md は小さく保つべきで、理由は保守・監査のしやすさと、読み込みトークンの節約。分岐ごとにしか使わない reference は本体から分離する。呼び出し方式（モデル起動かユーザー起動か）にはそれぞれコストがあり選択は容易でない。品質面では堆積物や粗雑さ、初心者への配慮不足に注意する。判定の枠組み自体は本人の writing-great-skills スキルに収められている。 留保: 現地収録ではなく事前収録の映像。編集の有無は未確認。講演ページの日付（2026-06-30）は主催側の公開日表示による。（第三者出演の棚卸し oq-005 で確認し、2026-11-05 に情報源へ統合。詳細は docs/deep-github-thirdparty.md 第2節） 題の表記（2026-11-06、oq-011 を解決して確定）: 本講演の題は、主催の公開題「Building Great Agent Skills: The Missing Manual」を主表記とし、本人の告知題「Building Great Skills: The Missing Manual」（2026-06-23 の X 投稿）と本人の収録題「The Missing Manual: How To Write Great Skills」（2026-06-29 の X 投稿。録画冒頭で本人自身がこの題を名乗った）を併記する。3通りは同一の講演・録画の題であり、同一性は録画冒頭の本人の自己申告（家族の事情で現地不参加となった旨と題の言明が、2026-06-27 のキャンセル投稿および 06-29 の収録報告と一致する点）で確定した。主催の公式スケジュールデータ（全561セッション・全552登壇者等）には本セッションの掲載が無く、スケジュール照合は不可能だったことも記録する。残る未確認は、公開題への改題（「Agent」の挿入）の主体・経緯のみである。",
       "title": "AI Engineer World's Fair 2026: Building Great Agent Skills: The Missing Manual",
       "type": "第三者カンファレンス（登壇）",
       "url": "https://ai.engineer/talks/UNzCG3lw6O0",
-      "verified_on": "2026-11-05"
+      "verified_on": "2026-11-06"
     },
     {
       "grade": 1,

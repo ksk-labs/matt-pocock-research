@@ -280,6 +280,7 @@
 | 媒体 | タイトル | 日付 | 形態 | 確認方法 |
 |---|---|---|---|---|
 | PodRocket（LogRocket） | XState and Stately with Matt Pocock | 2022-05-04 | 音声 | 番組公式のタグ別アーカイブ（[typescript タグ 2ページ目](https://podrocket.logrocket.com/tags/typescript?page=2)）。個別エピソードの URL は未取得 |
+| React Advanced 2022（GitNation） | TypeScript and React: Secrets of a Happy Marriage | 2022-10-24 | 登壇 | 主催 GitNation の公式講演ページ（[gitnation.com](https://gitnation.com/contents/typescript-and-react-secrets-of-a-happy-marriage)）に、登壇者 Matt Pocock、21分、日付「24 Oct, 2022」と明記され、「React Advanced 2022 で発表」と記されている（録画は Vimeo 761390679）。同会議は 2022-10-21（ロンドン現地）と 10-24（リモート）の開催であり、この日付はリモート日に対応する。2026-11-06 の未確認棚卸しで日付が確定したため、第2.3節から移動した |
 | PodRocket（LogRocket） | Zod with Matt Pocock | 2023-01-17 | 音声 | 番組公式のタグ別アーカイブ（[typescript タグ 1ページ目](https://podrocket.logrocket.com/tags/typescript?page=1)）。2023-07-04 に再放送回（Repeat）として再配信されているが、同一回の再配信として扱い1件に数える |
 | This Month in React（Reactiflux） | Office Hours with Matt Pocock and MapleLeaf | 2023-01-11 | 音声 | 番組公式エピソードページ（[Transistor](https://tmir.transistor.fm/episodes/office-hours-with-matt-pocock-and-mapleleaf)、[Spotify](https://creators.spotify.com/pod/profile/reactiflux/episodes/Office-Hours-with-Matt-Pocock-and-MapleLeaf-e1tbtv8)） |
 | Unfiltered Build | Ep. 19: Grab your cloak and wand its TypeScript Wizardry time with Matt Pocock | 2023-02-06 | 音声 | 番組公式エピソードページ（[podcast.unfilteredbuild.com](https://podcast.unfilteredbuild.com/episodes/ep19-typescript-wizardry-matt-pocock/)） |
@@ -287,6 +288,7 @@
 | PodRocket（LogRocket） | Matt Pocock answers your TypeScript questions | 2023-07-31 | 音声 | 書き起こしの公開ファイル（[Fireside](https://assets.fireside.fm/file/fireside-images-2024/podcasts/transcripts/3/3911462c-bca2-48c2-9103-610ba304c673/episodes/5/5ad0d6a2-8f2a-40c6-80ca-01aa48508f1a/transcript.txt)）。2023-08-11 の roundup 回でも抜粋が再利用されている（下記） |
 | PodRocket（LogRocket） | Matt Pocock, Minko Gechev, and next-gen React | 2023-08-11 | 音声 | 番組公式のタグ別アーカイブ。複数ゲストの発言を再編集した roundup 回であり、Pocock の発言は 2023-07-31 回の抜粋の再利用 |
 | Whiskey Web and Whatnot | Ep. 102: TypeScript, React, and API Issues with Matt Pocock | 2023-08-02 | 音声 | 番組公式エピソードページ（[whiskey.fm](https://whiskey.fm/typescript-react-and-api-issues-with-matt-pocock)）と書き起こし。日付は配信サービス側の表示が 8月2〜3日で揺れるため、8月2日を採用し留保とする |
+| House of Code（Cory House） | Creating a TypeScript Course with $2.5 Million in Sales with Matt Pocock | 2024-10-23 | 音声 | 配信プラットフォーム Podtail のエピソードページ（[podtail.com](https://podtail.com/fi/podcast/house-of-code/creating-a-typescript-course-with-2-5-million-in-s/)）の Additional Details に「Published: 2024-10-23」と表示されている。これは番組の配信フィード（RSS）の公開日時を転記したものであり、Listen Notes の番組ページの「全6回、2024-10-23 開始」とも整合する。番組自身の書き起こしページ（[Captivate](https://transcripts.captivate.fm/transcript/3b0bf4d0-9731-4bdf-b7d8-e15f31caa469/index.html)）には日付表示が無く、確定根拠は配信フィードの日付表示である。2026-11-06 の未確認棚卸しで日付が確定したため、第2.3節から移動した |
 | ConTejas Code（Tejas Kumar） | Matt Pocock: How to Maximize Success with TypeScript and Career | 2024-11-18 | 音声 | 番組公式エピソードページ（[Acast](https://shows.acast.com/contejas-code/episodes/matt-pocock-total-typescript)） |
 | JavaScript Jabber | JSJ 660: TypeScript Success: Integration, Type Checking, and Generics | 2024-12-03 | 音声 | 運営元 Top End Devs の公式エピソード一覧（[topenddevs.com](https://topenddevs.com/podcasts/javascript-jabber?p=489&page=5)） |
 | React Finland 2021 | Make legacy code delightful with statecharts | 2021-09-01 | 登壇 | カンファレンス公式の登壇者ページ（[react-finland.fi](https://react-finland.fi/2021/speakers/)）と GitNation の人物ページ（[gitnation.com](https://gitnation.com/person/matt_pocock)） |
@@ -305,11 +307,9 @@
 
 | 媒体 | タイトル | 日付 | 形態 | 確認方法と留保 |
 |---|---|---|---|---|
-| React Advanced 2022（GitNation） | TypeScript and React: Secrets of a Happy Marriage | 2022年（個別の日は未確認） | 登壇 | GitNation の人物ページ（[gitnation.com](https://gitnation.com/person/matt_pocock)）に講演として掲載（21分）。個別の講演ページは未取得 |
-| House of Code（Cory House） | Creating a TypeScript Course with $2.5 Million in Sales with Matt Pocock | 未確定（2024年末〜2025年とみられる） | 音声 | 書き起こし（[Captivate](https://transcripts.captivate.fm/transcript/3b0bf4d0-9731-4bdf-b7d8-e15f31caa469/index.html)）と配信サービスの一覧（[Podtail](https://podtail.com/fi/podcast/house-of-code/creating-a-typescript-course-with-2-5-million-in-s/)）で実在を確認。番組は2024-10-23開始・全6回で、内容（独立後「約2年」等）からは 2024年末〜2025年とみられるが、公式の日付表示を確認できていない |
-| Badass.dev（Joel Hooks） | How we Shipped Total Typescript with Matt Pocock | 未確定 | 音声／記事 | 本人サイトのページ（[badass.dev](https://badass.dev/creating-total-typescript-with-matt-pocock)）で書き起こし全文を確認。ページに日付の表示がなく、内容からは Total TypeScript の出荷前後の時期としか絞れない |
-| Epic Web Dev（Kent C. Dodds） | The Magic of TypeScript with Matt Pocock | 未確定（2023-10 頃とみられる） | 動画／記事（専門家インタビュー） | 公式ページ（[epicweb.dev](https://www.epicweb.dev/bonuses/interviews-with-experts/the-magic-of-typescript-with-matt-pocock)）で書き起こしを確認。日付は取得時のメタ情報からの推定にとどまる |
-| egghead.io | Building Stateful UI Applications with Matt Pocock（コース「Expert React State Management Expert Interviews」内、聞き手 Joel Hooks） | 未確定（XState 期の収録とみられる） | 動画（レッスン） | 収録レッスンの一覧を持つ Class Central のコースページ（[classcentral.com](https://www.classcentral.com/course/egghead-io-expert-react-state-management-expert-interviews-118094)）で確認。egghead.io 側の直接 URL と公開日は未取得 |
+| Badass.dev（Joel Hooks） | How we Shipped Total Typescript with Matt Pocock | 未確定 | 音声／記事 | 本人サイトのページ（[badass.dev](https://badass.dev/creating-total-typescript-with-matt-pocock)）で書き起こし全文を確認。ページに日付の表示がなく、内容からは Total TypeScript の出荷前後の時期としか絞れない。2026-11-06 の未確認棚卸しで再確認した: 記事ページと記事一覧（badass.dev/articles）のいずれにも日付の表示は無く、ポッドキャスト配信プラットフォーム側への掲載も検索で見つからなかった（記事形式のみの公開とみられる）。絞り込みの材料として、同一サイトの関連記事によれば Total TypeScript の pre-release ローンチは2022年12月であり、公開はそれ以降としか言えない。公式表示に日付が無いため留保を継続する |
+| Epic Web Dev（Kent C. Dodds） | The Magic of TypeScript with Matt Pocock | 未確定（2023-10 頃とみられる） | 動画／記事（専門家インタビュー） | 公式ページ（[epicweb.dev](https://www.epicweb.dev/bonuses/interviews-with-experts/the-magic-of-typescript-with-matt-pocock)）で書き起こしを確認。日付は取得時のメタ情報からの推定にとどまる。2026-11-06 の未確認棚卸しで再確認した: 公式ページの全文と「Interviews with Experts」一覧ページのいずれにも日付の表示は無い。検索インデックス上のメタ情報では最終更新が2023年10月頃と示され従来の推定と一致するが、これは推定の裏付けにとどまり、公式の日付表示は得られなかった。留保を継続する |
+| egghead.io | Building Stateful UI Applications with Matt Pocock（コース「Expert React State Management Expert Interviews」内、聞き手 Joel Hooks） | 未確定（XState 期の収録とみられる） | 動画（レッスン） | 収録レッスンの一覧を持つ Class Central のコースページ（[classcentral.com](https://www.classcentral.com/course/egghead-io-expert-react-state-management-expert-interviews-118094)）で確認。egghead.io 側の直接 URL と公開日は未取得。2026-11-06 の未確認棚卸しで再確認した: Class Central のコースページではレッスン一覧に本回が含まれることの確認にとどまり、日付の表示は無い。検索でも egghead.io 側の公開日表示には到達できなかった。公式表示に日付が無いため留保を継続する |
 
 ### 2.4 既知・登録済み（出発点の3件）
 
@@ -321,11 +321,13 @@
 | Unhandled Exception Podcast | ep.88 | 2026-07-31 | 音声 |
 | The Developer's Journey | ep.4: Imposter Syndrome is Lying to You | 2025-08-04 | 音声（[Acast](https://shows.acast.com/the-developers-journey/episodes/developers-journey-episode-4-matt-pocock)） |
 
-### 2.5 未確認の候補
+### 2.5 未確認の候補（2026-11-06 の未確認棚卸しで全件決着）
 
-- **Remix Conf 2022 での登壇**: 本人が Remix Conf 2022 に参加したこと自体は本人の発言で確認できる（自身にとって初めてのカンファレンス）。参加者（Erik Ras）のブログが、そこで `@xstate/test` について Pocock から学んだ旨に触れているが、正式な登壇としての記録は確認できていない。
-- **AI Engineer Europe 2026 の Day 1 セッション「Why DDD and TDD matter more than ever against AI generated slop」**: 第三者のセッション分析では登壇が記録されているが、主催側の公式ページ（講演ページ・スケジュール）での照合が取れていないため、確認済みには数えない。公式ページが確認できれば確認済みへ移す。
-- **React Finland の登壇者ページにある「Introducing state machines and statecharts」**: 同ページに同名の講演が見えるが、別の登壇者の講演である可能性があり、Pocock への帰属は確認できていない。帰属が確認できるまで本人の出演に数えない。
+当初は未確認として分離した3件である。2026-11-06 に主催・番組・運営側の公式表示で照合し、全件が決着したため、候補としての扱いは終了した。
+
+- **Remix Conf 2022 での登壇 → 否定が確定し、候補から除外した**: 主催（Remix チーム）公式の開催後まとめ（remix.kit.com の Remix Conf 2022 まとめ）が、同会議（ユタ開催）の全登壇者を列挙している。本編17講演、バックアップ登壇者3名、B-Side Talks 5件のいずれにも Matt Pocock は含まれない（なお同会議のステートマシン講演「State Machines On The Edge」は Erik Rasmussen のものである）。欧州版 Remix Conf Europe 2022 の公式登壇者ページ（GitNation、全15名）にも名前は無い。本人の発言とも整合する: Badass.dev の対談書き起こしで本人は RemixConf を「初めて参加したカンファレンス」と述べており、PodRocket「Zod with Matt Pocock」の書き起こしでも参加者としての言及にとどまる。したがって正式な登壇は無く、参加者として参加したのみである。
+- **AI Engineer Europe 2026 の Day 1 セッション「Why DDD and TDD matter more than ever against AI generated slop」 → 実在は確定したが、既登録キーノートと同一講演の別タイトルであり、独立セッションではない**: 主催公式スケジュール（ai.engineer/europe/schedule）では、2026-04-09（Day 1）の Pocock の枠は 17:20 のキーノート「It Ain't Broke: Why Software Fundamentals Matter More Than Ever」（第2.2節、情報源 third-party-aie-europe-2026-keynote）のみであり、同タイトルの独立セッションは存在しない。主催公式 YouTube チャンネルの Day 1 配信の説明欄では、チャプター 08:29:42 の区間がこのタイトルで題されているが、同説明欄の当日のスケジュール表で 5:20pm の枠は「It Ain't Broke」であり、配信開始時刻に 8時間29分を加えると約17:23 となりキーノート枠と一致する。つまりこのタイトルは、同じキーノートに対する公式配信チャプター上の別タイトルである。第三者のセッション分析が記録した Day 1 セッションは本キーノートと同一物であり、別件として数えず、新規の情報源登録もしない（該当情報源のメモへ注記した）。
+- **React Finland の登壇者ページにある「Introducing state machines and statecharts」 → Pocock の講演ではないことが確定し、除外した**: React Finland 2021 公式登壇者ページでは、この講演（2021-09-01）は英国出身でアイルランド在住のデザイナーのプロフィールの直下に掲載され、スライドのリンク先は noti.st である。これは Laura Kalbag のプロフィールであり、Kalbag 本人のスライドページにも「React Finland（2021年9月、ヘルシンキ）での発表 by Laura Kalbag」と明記されている（講演の書き起こし内では Farzad と Matt の講演に別人として言及がある）。Full Stack Europe 2023 の公式登壇者ページでも同名講演は Kalbag の講演として掲載されている。同ページでの Pocock の講演は「Make legacy code delightful with statecharts」（第2.2節で登録済み）のみである。
 
 ### 2.6 除外したもの
 
@@ -336,4 +338,4 @@
 
 - 2.2・2.3 の各件は `.scratch/third-party-candidates.json` に情報源登録候補として書き出した。data/sources.json への統合（ID の確定、既存登録との重複排除、時系列への反映）は別工程で行う。
 - 動画の出演については音声での発言確認を行っていない。格付け1への格上げ可否は動画調査側の音声確認を待つ。
-- 日付に留保のある5件（2.3 節）は、番組・主催側の公式な日付表示が取れた時点で確定させる。
+- 日付に留保のあった5件（2.3 節）のうち2件（React Advanced 2022、House of Code）は、2026-11-06 の未確認棚卸しで主催・配信側の公式表示により日付が確定したため 2.2 節へ移動し、情報源のメモの更新と時系列への追加を行った。残る3件（Badass.dev、Epic Web Dev、egghead.io）は、同日に公式表示を再確認したが日付の表示が無く、試した方法を各行に記録したうえで留保を継続する。
