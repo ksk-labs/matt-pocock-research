@@ -17055,6 +17055,15 @@
       "type": "本人のX（投稿）",
       "url": "https://x.com/mattpocockuk/status/2083188543946457451",
       "verified_on": "2026-11-07"
+    },
+    {
+      "grade": 1,
+      "id": "x-react-landing-page-not-extent-2026-11-07",
+      "note": "2026-11-07 05:14 の返信。@sankalpgotbaned への返信。同氏の投稿（Opus 5.5 が詳細指示なしのプロンプト一発で sankalpmukim.dev を生成したという内容）への返信で、ランディングページを見て React で人々がやっていることの全体像だと考えるのかと問いかけ、ランディングページは React の活用のごく一部にすぎないという立場を示した。個別ページで ID・時刻・全文を確認（2026-11-07、前方キャッチアップ）。リンクなし",
+      "title": "X 返信：ランディングページは React で人々がやっていることの全体像ではない",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2118799307188977725",
+      "verified_on": "2026-11-07"
     }
   ]
 }
