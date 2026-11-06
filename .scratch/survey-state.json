@@ -165,8 +165,24 @@
       "oq-001"
     ],
     "date_discrepancies": "候補側の日付4件のうち3件（PodRocket の TypeScript 質問回、Unfiltered Build 第19回、ConTejas Code）は番組公式表示と音声内容による照合で採用せず従来の日付を維持し、1件（Whiskey Web and Whatnot）は表示の揺れとして併記した",
-    "remaining_unverified": "本人動画126件、ライブ21件、Shorts 149件、React Advanced London 2026 の録画未所在1件（計297件）は未確認のまま（統合バッチ9時点のスナップショット。2026-11-05 統合時の残件）。現況（2026-11-06 09:40 JST 時点の .scratch/video-survey-state.json 実測）: 対象335件中 done 334件・duplicate 1件で未完了は0件（本人動画144件・ライブ21件・Shorts 149件・第三者20件＝重複1件を除く実質334件すべて完了）。別掲の not_yet_located 1件（React Advanced London 2026）は 2026-11-06 の再確認でも録画の公開を確認できず、一覧外のまま。進捗の正は .scratch/video-survey-state.json で、再開は .scratch/video-work/run_queue.py",
+    "remaining_unverified": "音声確認の残件は0件（対象335件中 done 334件・duplicate 1件。統合バッチ13で全件を情報源へ反映し、情報源は累計1,396件）。残る事項は2件: (1) React Advanced London 2026 の録画の音声確認（2026-11-06 の再確認で GitNation の登壇ページと録画（Vimeo 1240622445、31分）の公開を直接確認した。音声確認は未実施で、全編が一般公開で再生可能かは未確認）。(2) 新チャンネル「Matt Pocock AI」（2026-02-23 開設）の棚卸し。進捗の正は .scratch/video-survey-state.json",
     "actions": "統合バッチ9の Actions 結論は統合バッチ10（2026-11-05）の記録更新でリポジトリ側へ同梱済み",
-    "integration_pending_bundle": "統合バッチ9のコミット ce700459（動画・音声確認38件の情報源反映）: checks success（run 41984717114）、release success（run 41984717099）。発行コミット 1c6ff507（chore(release): v0.6.3 を発行）が main 先端、タグ v0.6.3 は同コミットを指す（2026-11-05 に API で照合済み。統合バッチ10の記録更新でリポジトリ側へ同梱済み）"
+    "integration_pending_bundle": "統合バッチ9のコミット ce700459（動画・音声確認38件の情報源反映）: checks success（run 41984717114）、release success（run 41984717099）。発行コミット 1c6ff507（chore(release): v0.6.3 を発行）が main 先端、タグ v0.6.3 は同コミットを指す（2026-11-05 に API で照合済み。統合バッチ10の記録更新でリポジトリ側へ同梱済み）",
+    "batch13": {
+      "batch": "統合バッチ13（動画・音声確認の全件完了分の情報源統合）",
+      "integrated_on": "2026-11-06",
+      "candidates_total": 334,
+      "deduped_against_batch9": 38,
+      "sources_added": 296,
+      "sources_added_breakdown": "本人動画126件、ライブ配信21件、Shorts 149件",
+      "sources_total": 1396,
+      "grade_changes": "新規登録296件は全件格付け1（候補の格付け提案をすべて採用）。既存38件は統合バッチ9で反映済みのため変更なし",
+      "claims_updated": [
+        "#5"
+      ],
+      "claims_note": "2023-05-05 のライブ配信（youtube-Ct4vOdh8ma4）の終盤で本人が Total TypeScript の売上が100万ドルを超えたと述べたことを確認し、「2023年5月時点で100万ドル超」は本人の発言として裏付けが取れた形に更新した。250万ドルの数字は第三者情報のみのまま据え置き",
+      "react_advanced_london_2026": "2026-11-06 の再確認（統合バッチ13）で、GitNation の登壇ページ https://gitnation.com/contents/why-software-fundamentals-still-matter と録画（Vimeo 1240622445、31分、2026-10-23公開・2026-10-30更新）の公開を直接確認した。同日早い時点の再確認（登壇一覧・本人ページ・YouTube 検索）では見つからなかった。音声確認は未実施で、全編が一般公開で再生可能かは未確認。情報源 third-party-react-advanced-london-2026-fundamentals の格付けは2のまま、音声確認は次のアクションへ分離した",
+      "new_channel": "新チャンネル「Matt Pocock AI」（2026-02-23 開設）を棚卸しの追加対象として、プロジェクト記録の次のアクションに開始点つきで明示した"
+    }
   }
 }
