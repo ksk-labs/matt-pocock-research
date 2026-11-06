@@ -1336,20 +1336,20 @@
     {
       "grade": 1,
       "id": "x-article-getting-started-with-ralph-2026-01-08",
-      "note": "2026-01-08 23:48 に公開した X 上の長文記事「Getting Started With Ralph」。構成は、PRD の作成、Ralph をあらゆることに使う、プロンプトの取得、導入、ループの記述、プロンプト改善（冒頭と構成を確認済み。長文のため全文は転記しない）。外部リンクなし。AI Hero の同名記事（情報源 aihero-getting-started-with-ralph）とは別に、X 記事として記録する。個別ページで ID・時刻を確認（2026-11-05、第4パス）",
+      "note": "2026-01-08 23:48 に公開した X 上の長文記事「Getting Started With Ralph」。全文を確認済み（2026-11-07、未確認棚卸し項目2。/i/article/ は未対応表示のためステータス URL で全文確認）。要旨：Ralph は AI コーディングエージェントをループで回す技法で、同じプロンプトを繰り返し実行し、AI が PRD から自分でタスクを選び、機能ごとにコミットする。構成は6節（Install Claude Code／Install Docker Desktop（docker sandbox run claude）／Create your Plan File（plan mode で PRD.md を作り progress.txt を用意。PRD が最終状態、progress が完了分を記録）／Create Your ralph-once.sh Script（人間参加型、1タスクずつ）／Create your afk-ralph.sh Script（完全自動、完了シジル COMPLETE、docker sandbox 内で20回実行）／Make It Your Own（タスク源と出力先の差し替え、別ループへの展開））。文中のリンクは「11 tips for AI coding with Ralph」（aihero.dev）等。AI Hero の同名記事（情報源 aihero-getting-started-with-ralph）とは別に、X 記事として記録する",
       "title": "X 記事：Getting Started With Ralph（@mattpocockuk、2026-01-08）",
       "type": "本人のX（記事）",
       "url": "https://x.com/mattpocockuk/status/2009276031622918474",
-      "verified_on": "2026-11-05"
+      "verified_on": "2026-11-07"
     },
     {
       "grade": 1,
       "id": "x-article-plan-mode-2026-01-09",
-      "note": "2026-01-09 の X 上の長文記事。AI コーディングへの不満の原因と、Plan Mode による解決を論じる（冒頭を確認済み。長文のため全文は転記しない）。外部リンクなし。個別ページで ID を確認したが、時刻は未取得（表示日1月9日に基づく）。（2026-11-05、第4パス）",
+      "note": "2026-01-09 22:00 の X 上の長文記事「Why You Think AI Coding Sucks (just use plan mode)」。全文を確認済み（2026-11-07、未確認棚卸し項目2。ステータス URL で全文確認し時刻も確定）。要旨：AI コーディングエージェントに不満がある人向けに plan mode を勧める。構成は、What Is Plan Mode?（制限モードの説明）／The Plan Mode Coding Loop（口述→plan mode→反復→実行。計画と実行の間でコンテキストを消さないのが要点）／ALWAYS Use Dictation（Wispr Flow、Superwhisper）／How Plan Mode Helps The Agent／How Plan Mode Helps The Dev／How To Prompt Better In Plan Mode／Isn't This Slower Than Doing It Myself?／Conclusion（6点）。AI Hero 版へのリンクあり",
       "title": "X 記事：Why You Think AI Coding Sucks (just use plan mode)（@mattpocockuk、2026-01-09）",
       "type": "本人のX（記事）",
       "url": "https://x.com/mattpocockuk/status/2009611147389829555",
-      "verified_on": "2026-11-05"
+      "verified_on": "2026-11-07"
     },
     {
       "grade": 1,
@@ -17063,6 +17063,339 @@
       "title": "X 返信：ランディングページは React で人々がやっていることの全体像ではない",
       "type": "本人のX（返信）",
       "url": "https://x.com/mattpocockuk/status/2118799307188977725",
+      "verified_on": "2026-11-07"
+    },
+    {
+      "grade": 1,
+      "id": "x-wsl-filesystem-three-hours-lost-2026-01-15",
+      "note": "2026-01-15 01:50 の投稿。WSL のファイルシステムの変な挙動で3時間を失ったと報告した。18か月近く使って初めてのことで、この割合なら悪くないという受け止め。個別ページで ID・時刻・全文を確認（2026-11-07、未確認棚卸し X ブラウザ便）",
+      "title": "X 投稿：WSL のファイルシステムの変な挙動で3時間を失ったと報告した。18か月近く使っ",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2011481099831070828",
+      "verified_on": "2026-11-07"
+    },
+    {
+      "grade": 1,
+      "id": "x-wsl-sync-debug-three-hours-2026-01-15",
+      "note": "2026-01-15 01:56 の投稿。@RubyBrewsday への返信。サブシステムで動かしていたスクリプトと Windows 側の同期の問題を、スクリプトのせいだと思い3時間デバッグしてしまったと説明した。個別ページで ID・時刻・全文を確認（2026-11-07、未確認棚卸し X ブラウザ便）",
+      "title": "X 投稿：@RubyBrewsday への返信。サブシステムで動かしていたスクリプトと W",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2011482561046827353",
+      "verified_on": "2026-11-07"
+    },
+    {
+      "grade": 1,
+      "id": "x-ralph-issues-closed-fifty-runs-2026-01-15",
+      "note": "2026-01-15 03:35 の投稿。Ralph の実際の動きを見たいかと問いかけ、自律ループの実行中に Ralph へ報告した Issue がすべてここにあると GitHub リンクを示した。同じプロンプトで50回以上実行し Issue をすべて閉じたと述べた。個別ページで ID・時刻・全文を確認（2026-11-07、未確認棚卸し X ブラウザ便）",
+      "title": "X 投稿：Ralph の実際の動きを見たいかと問いかけ、自律ループの実行中に Ralph ",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2011507424016888136",
+      "verified_on": "2026-11-07"
+    },
+    {
+      "grade": 1,
+      "id": "x-feedback-loops-types-tests-playwright-2026-01-15",
+      "note": "2026-01-15 03:42 の投稿。@balabisxyz への返信。フィードバックループはこのリポジトリの型とテストであり、Playwright MCP は開発環境自体がないため未設定だと答えた。個別ページで ID・時刻・全文を確認（2026-11-07、未確認棚卸し X ブラウザ便）",
+      "title": "X 投稿：@balabisxyz への返信。フィードバックループはこのリポジトリの型とテス",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2011509285595881652",
+      "verified_on": "2026-11-07"
+    },
+    {
+      "grade": 1,
+      "id": "x-readme-source-available-not-open-source-2026-01-15",
+      "note": "2026-01-15 03:49 の投稿。@CurleighBraces への返信。readme はまったく気にしない。これは『ソースが見られる』のであって『オープンソース』ではないと述べた。個別ページで ID・時刻・全文を確認（2026-11-07、未確認棚卸し X ブラウザ便）",
+      "title": "X 投稿：@CurleighBraces への返信。readme はまったく気にしない。こ",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2011510957932212238",
+      "verified_on": "2026-11-07"
+    },
+    {
+      "grade": 1,
+      "id": "x-prd-numbered-user-stories-blob-2026-01-15",
+      "note": "2026-01-15 04:40 の投稿。@jsimck への返信。PRD の中身は基本的に、冒頭に問題提起があり実装メモが付いた、番号付きユーザーストーリーの巨大な塊だと説明した（course-video-manager Issue #18 のカード付き）。個別ページで ID・時刻・全文を確認（2026-11-07、未確認棚卸し X ブラウザ便）",
+      "title": "X 投稿：@jsimck への返信。PRD の中身は基本的に、冒頭に問題提起があり実装メモ",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2011523904158998891",
+      "verified_on": "2026-11-07"
+    },
+    {
+      "grade": 1,
+      "id": "x-correct-terminology-agents-find-files-2026-01-15",
+      "note": "2026-01-15 05:12 の投稿。@gabrielbuzziv への返信。いや、正しい専門用語を使えばエージェントがファイルを見つけてくれると信じていると述べた。個別ページで ID・時刻・全文を確認（2026-11-07、未確認棚卸し X ブラウザ便）",
+      "title": "X 投稿：@gabrielbuzziv への返信。いや、正しい専門用語を使えばエージェント",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2011531769359843761",
+      "verified_on": "2026-11-07"
+    },
+    {
+      "grade": 1,
+      "id": "x-personal-software-one-person-team-dream-2026-01-15",
+      "note": "2026-01-15 05:31 の投稿。@OmerGronich への返信。個人向けソフトウェアを作ることに夢中な一人チームだ。これは夢が叶ったことだと述べた。個別ページで ID・時刻・全文を確認（2026-11-07、未確認棚卸し X ブラウザ便）",
+      "title": "X 投稿：@OmerGronich への返信。個人向けソフトウェアを作ることに夢中な一人チ",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2011536786267291943",
+      "verified_on": "2026-11-07"
+    },
+    {
+      "grade": 1,
+      "id": "x-skill-design-implementation-burden-2026-01-15",
+      "note": "2026-01-15 06:10 の投稿。@altryne への返信。その通り。ただしそれは実装の負担をユーザーに負わせる。悪いことではないが、スキルを設計する際には考える価値があると述べた。個別ページで ID・時刻・全文を確認（2026-11-07、未確認棚卸し X ブラウザ便）",
+      "title": "X 投稿：@altryne への返信。その通り。ただしそれは実装の負担をユーザーに負わせる",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2011546490007933180",
+      "verified_on": "2026-11-07"
+    },
+    {
+      "grade": 1,
+      "id": "x-self-bottleneck-manual-qa-taste-2026-01-15",
+      "note": "2026-01-15 16:30 の投稿。@anvanvan への返信。その通りだ。並列化すれば速くなったかというとおそらく違う。自分がボトルネックで、手動 QA と自分の好みが律速だと述べた。個別ページで ID・時刻・全文を確認（2026-11-07、未確認棚卸し X ブラウザ便）",
+      "title": "X 投稿：@anvanvan への返信。その通りだ。並列化すれば速くなったかというとおそら",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2011702391813652633",
+      "verified_on": "2026-11-07"
+    },
+    {
+      "grade": 1,
+      "id": "x-tools-observability-needs-improvement-2026-01-15",
+      "note": "2026-01-15 17:58 の投稿。@bencera への返信。その通りだ。ツールは中を覗けるよう観測可能性がずっと良くなる必要があると述べた。個別ページで ID・時刻・全文を確認（2026-11-07、未確認棚卸し X ブラウザ便）",
+      "title": "X 投稿：@bencera への返信。その通りだ。ツールは中を覗けるよう観測可能性がずっと",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2011724702230991041",
+      "verified_on": "2026-11-07"
+    },
+    {
+      "grade": 1,
+      "id": "x-progressive-disclosure-solves-everything-2026-01-15",
+      "note": "2026-01-15 18:03 の投稿。@trq212 の Claude Code の Tool Search 発表記事を引用し、プログレッシブ・ディスクロージャーはまだあるか。真面目な話、それはすべてを解決するパターンだと述べた。個別ページで ID・時刻・全文を確認（2026-11-07、未確認棚卸し X ブラウザ便）",
+      "title": "X 投稿：@trq212 の Claude Code の Tool Search 発表記事",
+      "type": "本人のX（引用投稿）",
+      "url": "https://x.com/mattpocockuk/status/2011725839382298633",
+      "verified_on": "2026-11-07"
+    },
+    {
+      "grade": 1,
+      "id": "x-vibe-coding-vs-ralph-care-about-code-2026-01-15",
+      "note": "2026-01-15 19:22 の投稿。@MihneaDeVries への返信。バイブコーディングは Ralph とはまったく違う。バイブコーディングではコードを気にしないが、Ralph ではコードを深く気にかけると述べた。個別ページで ID・時刻・全文を確認（2026-11-07、未確認棚卸し X ブラウザ便）",
+      "title": "X 投稿：@MihneaDeVries への返信。バイブコーディングは Ralph とはま",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2011745904420929630",
+      "verified_on": "2026-11-07"
+    },
+    {
+      "grade": 1,
+      "id": "x-always-read-code-bad-code-self-replicates-2026-01-15",
+      "note": "2026-01-15 19:40 の投稿。@MihneaDeVries への返信。その枠組みには同意しない。絶対にコードを読むべきだ。悪いコードは自己増殖するからだと述べた（Ralph 記事カード付き）。個別ページで ID・時刻・全文を確認（2026-11-07、未確認棚卸し X ブラウザ便）",
+      "title": "X 投稿：@MihneaDeVries への返信。その枠組みには同意しない。絶対にコードを",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2011750386345119843",
+      "verified_on": "2026-11-07"
+    },
+    {
+      "grade": 1,
+      "id": "x-copying-seen-code-is-convention-2026-01-15",
+      "note": "2026-01-15 20:13 の投稿。@mysticaltech への返信。そう、見たものをコピーする。だからそれはカンニングではなくコードベースの慣習に従っているということだと述べた。個別ページで ID・時刻・全文を確認（2026-11-07、未確認棚卸し X ブラウザ便）",
+      "title": "X 投稿：@mysticaltech への返信。そう、見たものをコピーする。だからそれはカ",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2011758526063132890",
+      "verified_on": "2026-11-07"
+    },
+    {
+      "grade": 1,
+      "id": "x-prd-markdown-in-github-issues-direction-2026-01-15",
+      "note": "2026-01-15 20:35 の投稿。@mat_abele への返信。最近 PRD のセットアップをいじっていて、GitHub Issue の中で markdown ベースの PRD を使う方向に向かっていると述べた（course-video-manager Issue #64 のカード付き）。個別ページで ID・時刻・全文を確認（2026-11-07、未確認棚卸し X ブラウザ便）",
+      "title": "X 投稿：@mat_abele への返信。最近 PRD のセットアップをいじっていて、Gi",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2011764136473215387",
+      "verified_on": "2026-11-07"
+    },
+    {
+      "grade": 1,
+      "id": "x-token-spend-code-value-2026-01-15",
+      "note": "2026-01-15 22:44 の投稿。@modhamadwowj への返信。動くコードが得られるならトークンを燃やすことへの恐れが分からない。すべてのものには価値があり、自分の生み出すコードにも価値があると述べた。個別ページで ID・時刻・全文を確認（2026-11-07、未確認棚卸し X ブラウザ便）",
+      "title": "X 投稿：@modhamadwowj への返信。動くコードが得られるならトークンを燃やすこ",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2011796688617300247",
+      "verified_on": "2026-11-07"
+    },
+    {
+      "grade": 1,
+      "id": "x-prd-rfc-setup-parallel-to-ralph-2026-01-15",
+      "note": "2026-01-15 23:13 の投稿。自分宛ての返信。機能の PRD やリファクタの RFC を作るセットアップも磨いている。それは Ralph のループと完全に並行してできる。本当に魔法のようだと述べた。個別ページで ID・時刻・全文を確認（2026-11-07、未確認棚卸し X ブラウザ便）",
+      "title": "X 投稿：自分宛ての返信。機能の PRD やリファクタの RFC を作るセットアップも磨い",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2011804022160662565",
+      "verified_on": "2026-11-07"
+    },
+    {
+      "grade": 1,
+      "id": "x-code-quality-essential-ralph-sanity-2026-01-23",
+      "note": "2026-01-23 の投稿。@J_Kreutzbender への返信。両方だ。コード品質は Ralph を健全に保つために不可欠だと述べた（新規発見）。個別ページで ID・時刻・全文を確認（2026-11-07、未確認棚卸し X ブラウザ便）",
+      "title": "X 投稿：@J_Kreutzbender への返信。両方だ。コード品質は Ralph を健",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2014607967342018654",
+      "verified_on": "2026-11-07"
+    },
+    {
+      "grade": 1,
+      "id": "x-ralph-loop-optimize-integrate-discuss-2026-01-23",
+      "note": "2026-01-23 02:07 の投稿。@TheOllieJT への返信。既存の Ralph ループを最適化し、知恵を得て、どこにどう統合するかを議論することになるだろうと述べた。個別ページで ID・時刻・全文を確認（2026-11-07、未確認棚卸し X ブラウザ便）",
+      "title": "X 投稿：@TheOllieJT への返信。既存の Ralph ループを最適化し、知恵を得",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2014384339337846790",
+      "verified_on": "2026-11-07"
+    },
+    {
+      "grade": 1,
+      "id": "x-docker-sandbox-gh-auth-login-flow-2026-01-23",
+      "note": "2026-01-23 02:11 の投稿。@ghattrell への返信。自分の手順は docker sandbox run claude → gh auth login → 手動で認証フローであり、ボリュームは永続的なので問題なく動くと説明した。個別ページで ID・時刻・全文を確認（2026-11-07、未確認棚卸し X ブラウザ便）",
+      "title": "X 投稿：@ghattrell への返信。自分の手順は docker sandbox ru",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2014385385502130526",
+      "verified_on": "2026-11-07"
+    },
+    {
+      "grade": 1,
+      "id": "x-multiple-ralphs-queue-management-2026-01-23",
+      "note": "2026-01-23 03:04 の投稿。@peetzweg への返信。複数の Ralph を回すのは基本的にキュー管理の作業になるだろうと述べた。個別ページで ID・時刻・全文を確認（2026-11-07、未確認棚卸し X ブラウザ便）",
+      "title": "X 投稿：@peetzweg への返信。複数の Ralph を回すのは基本的にキュー管理の",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2014398883112092123",
+      "verified_on": "2026-11-07"
+    },
+    {
+      "grade": 1,
+      "id": "x-ppp-self-paced-cohort-not-live-2026-01-23",
+      "note": "2026-01-23 03:08 の投稿。@kamilkompala への返信。ライブワークショップでは決して PPP をしないが、セルフペースコースやコホートでは常に PPP をすると述べた。個別ページで ID・時刻・全文を確認（2026-11-07、未確認棚卸し X ブラウザ便）",
+      "title": "X 投稿：@kamilkompala への返信。ライブワークショップでは決して PPP を",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2014399752264167834",
+      "verified_on": "2026-11-07"
+    },
+    {
+      "grade": 1,
+      "id": "x-not-measured-by-code-we-produce-2026-01-23",
+      "note": "2026-01-23 03:35 の投稿。@0xTab への返信。『我々は生み出すコードで測られる』という言説には、個人的にも尊敬するプログラマーの例からも同意しないと述べた。個別ページで ID・時刻・全文を確認（2026-11-07、未確認棚卸し X ブラウザ便）",
+      "title": "X 投稿：@0xTab への返信。『我々は生み出すコードで測られる』という言説には、個人的",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2014406693052957150",
+      "verified_on": "2026-11-07"
+    },
+    {
+      "grade": 1,
+      "id": "x-programming-most-valuable-customer-service-2026-01-23",
+      "note": "2026-01-23 04:24 の投稿。@rtheoryxyz への返信。プログラミングで最も価値のある部分はカスタマーサービスだと述べた。個別ページで ID・時刻・全文を確認（2026-11-07、未確認棚卸し X ブラウザ便）",
+      "title": "X 投稿：@rtheoryxyz への返信。プログラミングで最も価値のある部分はカスタマー",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2014418856702251168",
+      "verified_on": "2026-11-07"
+    },
+    {
+      "grade": 1,
+      "id": "x-progress-txt-smoothing-function-2026-01-23",
+      "note": "2026-01-23 04:25 の投稿。@d4m1n への返信。progress.txt は外部データベースに保存し直近10件だけ取るべきだった。それはプロジェクトのログではなく、エージェントが実行したタスクの種類と規模の文脈を与えるためのもので、言わば平滑化関数だと述べた。個別ページで ID・時刻・全文を確認（2026-11-07、未確認棚卸し X ブラウザ便）",
+      "title": "X 投稿：@d4m1n への返信。progress.txt は外部データベースに保存し直近",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2014419119257616617",
+      "verified_on": "2026-11-07"
+    },
+    {
+      "grade": 1,
+      "id": "x-crypto-speculation-distancing-2026-01-23",
+      "note": "2026-01-23 04:26 の投稿。@blackgirlbytes・@captainsafia への返信。暗号資産のような未規制の金融投機には怪しい利害が入り込む余地がある。自分は近づかず、反発を避けるため早めに距離を置きたいと述べた（派遣時の指示では自己返信とされていたが、個別ページでは他者宛て返信だった）。個別ページで ID・時刻・全文を確認（2026-11-07、未確認棚卸し X ブラウザ便）",
+      "title": "X 投稿：@blackgirlbytes・@captainsafia への返信。暗号資産の",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2014419543599337714",
+      "verified_on": "2026-11-07"
+    },
+    {
+      "grade": 1,
+      "id": "x-ralph-good-idea-coin-bad-idea-2026-01-23",
+      "note": "2026-01-23 04:27 の投稿。自分宛ての返信。Ralph は良いアイデアだが、コインは悪いアイデアだ。それが自分の見解だと述べた。個別ページで ID・時刻・全文を確認（2026-11-07、未確認棚卸し X ブラウザ便）",
+      "title": "X 投稿：自分宛ての返信。Ralph は良いアイデアだが、コインは悪いアイデアだ。それが自",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2014419643474051313",
+      "verified_on": "2026-11-07"
+    },
+    {
+      "grade": 1,
+      "id": "x-agent-skills-not-received-not-dangerous-2026-01-23",
+      "note": "2026-01-23 05:18 の投稿。@msevestre への返信。よく分からない、戻す必要があるかもしれない。自分のエージェントスキルを受け取ると思っていたが受け取らない。ただし思うほど危険ではないと述べた（目撃時の約19語は誤りで全文は約31語）。個別ページで ID・時刻・全文を確認（2026-11-07、未確認棚卸し X ブラウザ便）",
+      "title": "X 投稿：@msevestre への返信。よく分からない、戻す必要があるかもしれない。自分",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2014432606402519121",
+      "verified_on": "2026-11-07"
+    },
+    {
+      "grade": 1,
+      "id": "x-md-over-json-prd-backlog-ralph-2026-01-23",
+      "note": "2026-01-23 06:25 の投稿。@EuanMorgAAAn への返信。.json は今は使っていないが否定もしない。.md の方が柔軟で人間が読みやすい。PRD はバックログに入り、Ralph が Issue と同じように食べると述べた。個別ページで ID・時刻・全文を確認（2026-11-07、未確認棚卸し X ブラウザ便）",
+      "title": "X 投稿：@EuanMorgAAAn への返信。.json は今は使っていないが否定もしな",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2014449430758412601",
+      "verified_on": "2026-11-07"
+    },
+    {
+      "grade": 1,
+      "id": "x-ralph-definition-loop-with-stop-condition-2026-01-23",
+      "note": "2026-01-23 06:57 の投稿。@zeeg への返信。無制限の完全 AFK Ralph については基本的に同意する。ただし自分が『Ralph』と呼ぶのは、停止条件付きでコーディングエージェントをループで回すこと（HITL でも AFK でも）であり、名前が実際より大げさに感じさせると述べた。個別ページで ID・時刻・全文を確認（2026-11-07、未確認棚卸し X ブラウザ便）",
+      "title": "X 投稿：@zeeg への返信。無制限の完全 AFK Ralph については基本的に同意す",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2014457414867697907",
+      "verified_on": "2026-11-07"
+    },
+    {
+      "grade": 1,
+      "id": "x-bounded-afk-ralph-quality-feedback-loops-2026-01-23",
+      "note": "2026-01-23 06:59 の投稿。自分宛ての返信。相手の返信は生み出されるコードの品質が低いことを前提にしている。有界の AFK Ralph では、フィードバックループが良ければ品質はかなりまともだと述べた。個別ページで ID・時刻・全文を確認（2026-11-07、未確認棚卸し X ブラウザ便）",
+      "title": "X 投稿：自分宛ての返信。相手の返信は生み出されるコードの品質が低いことを前提にしている。",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2014457910286332118",
+      "verified_on": "2026-11-07"
+    },
+    {
+      "grade": 1,
+      "id": "x-progress-smoothing-ten-twenty-commits-2026-01-23",
+      "note": "2026-01-23 22:42 の投稿。@ramburglar への返信。progress.txt を平滑化関数として使いたい。直近10〜20件のコミットメッセージで、行うべき作業の範囲の感覚を与えるためだ。小さなバグ修正で Issue を頻繁に切り替えてコメントだけに頼ると、その10〜20件が得られないと述べた。個別ページで ID・時刻・全文を確認（2026-11-07、未確認棚卸し X ブラウザ便）",
+      "title": "X 投稿：@ramburglar への返信。progress.txt を平滑化関数として使",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2014695320316252431",
+      "verified_on": "2026-11-07"
+    },
+    {
+      "grade": 1,
+      "id": "x-ralph-resembles-how-developers-work-2026-01-23",
+      "note": "2026-01-23 22:55 の投稿。@kentcdodds への返信。Ralph が好きなもう一つの理由は、開発者が実際に働くやり方に密接に似ているからだと述べた。個別ページで ID・時刻・全文を確認（2026-11-07、未確認棚卸し X ブラウザ便）",
+      "title": "X 投稿：@kentcdodds への返信。Ralph が好きなもう一つの理由は、開発者が",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2014698565289771076",
+      "verified_on": "2026-11-07"
+    },
+    {
+      "grade": 1,
+      "id": "x-github-as-issue-tracker-beads-untried-2026-01-23",
+      "note": "2026-01-23 22:56 の投稿。@agusmdev への返信。Beads はまだ試していないが、GitHub を Issue トラッカーとして使っていてとても気に入っていると述べた。個別ページで ID・時刻・全文を確認（2026-11-07、未確認棚卸し X ブラウザ便）",
+      "title": "X 投稿：@agusmdev への返信。Beads はまだ試していないが、GitHub を",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2014698681413300238",
+      "verified_on": "2026-11-07"
+    },
+    {
+      "grade": 1,
+      "id": "x-programming-axiom-latent-space-2026-01-23",
+      "note": "2026-01-23 23:00 の投稿。@juanluiscr27 への返信。よく知られたプログラミングの公理だから好きで、AI が適切に振る舞うための潜在空間を刺激するのに役立つと述べた（Tracer Bullets 記事カード付き）。個別ページで ID・時刻・全文を確認（2026-11-07、未確認棚卸し X ブラウザ便）",
+      "title": "X 投稿：@juanluiscr27 への返信。よく知られたプログラミングの公理だから好き",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2014699680941109712",
+      "verified_on": "2026-11-07"
+    },
+    {
+      "grade": 1,
+      "id": "x-separate-worktrees-parallel-2026-01-23",
+      "note": "2026-01-23 23:17 の投稿。@dylanwickeai への返信。それぞれが別々の worktree を持つ限りうまくいきそうだと述べた。個別ページで ID・時刻・全文を確認（2026-11-07、未確認棚卸し X ブラウザ便）",
+      "title": "X 投稿：@dylanwickeai への返信。それぞれが別々の worktree を持つ",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2014704113494143360",
       "verified_on": "2026-11-07"
     }
   ]

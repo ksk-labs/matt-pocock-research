@@ -481,6 +481,15 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 - 主張の状態: 新規（プラグインへの疑念は 2026-01-11 の引用投稿で示されており、ここで強い批判として表明された）
 - メモ: 参照先: https://x.com/mattpocockuk/status/2014627397241282564 、 https://x.com/mattpocockuk/status/2014401806713995696
 
+### 2026-01-15〜23: 未確認棚卸しで回収した1月分の返信群（progress.txt の平滑化関数の初出を含む）
+
+- 要約: 2026-11-07 の未確認棚卸し（X ブラウザ便）で、1月15日の窓を全面的に掘り直し（個別検証55件）、短い返信の ID を回収し（実測101件）、1月23日窓で目撃されていた長めの返信21件をすべて個別ページで確定した。台帳へ126件を追加した（1月分は93件から219件）。中心的な回収分は、progress.txt を「プロジェクトのログではなく、エージェントが実行したタスクの種類と規模の文脈を与える平滑化関数」と位置づけた 2026-01-23 の @d4m1n 宛て返信と、直近10〜20件のコミットメッセージで作業範囲の感覚を与えるという @ramburglar 宛て返信であり、主張 #44 の初出は2月5日ではなく1月23日だったことが確定した。その他の回収分には、Ralph の定義（停止条件付きのループ）への澄清、docker sandbox → gh auth login の手順、コード品質は Ralph を健全に保つために不可欠だという表明、暗号資産への距離置き、PRD の中身（番号付きユーザーストーリーの巨大な塊）の説明などがある。
+- 情報源: x-progress-txt-smoothing-function-2026-01-23、x-progress-smoothing-ten-twenty-commits-2026-01-23、x-ralph-definition-loop-with-stop-condition-2026-01-23、x-docker-sandbox-gh-auth-login-flow-2026-01-23、x-code-quality-essential-ralph-sanity-2026-01-23、x-crypto-speculation-distancing-2026-01-23、x-prd-numbered-user-stories-blob-2026-01-15（ほか回収分の情報源は data/sources.json と台帳 data/x-ledger.jsonl に記録）
+- 出所の確かさ: 高（全件個別ページで ID・時刻・全文を確認、2026-11-07。snowflake 由来の JST 日時との照合で不一致なし）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 既存の主張 #44 の根拠を補強（初出の遡及）
+- メモ: 項目ごとの処理結果と範囲判定は docs/x-coverage.md の各月の備考とプロジェクト記録の進捗（2026-11-07 未確認棚卸し（X 分）の統合）に記録した。1月の X 記事2本は全文確認済みに更新した（情報源 x-article-getting-started-with-ralph-2026-01-08、x-article-plan-mode-2026-01-09）。
+
 ### 2026-01-25: 完了マーカーを前に出す工夫を述べた
 
 - 要約: 返信の中で、一貫した緩和策を見つけたとして、完了マーカー（promise COMPLETE）は作業の後ではなく前に出力させる工夫を述べた
