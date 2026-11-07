@@ -1259,6 +1259,26 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 - 内容の裏付け: なし（本人の発言のみ。主張監査 #124、#123、#125、#120、#107 を更新）
 - 主張の状態: 新規
 - メモ: 最終確定分（統合バッチ12）で追加した項目。参照先: https://x.com/mattpocockuk/status/2049506712801935611
+### 2026-04-26: AFK エージェント Q&A への回答（並行化と計画、プロトタイプの資産化）
+
+- 要約: @hunvreus の AFK エージェントについての Q&A スレッドへの返信で、(1) 先の計画はあまり立てられないが、タスクあたりのトークンを増やせば（レビュー段階の追加等で）長くなるだろう、ただし AFK でもレイテンシは懸念、(2) 計画/QA と実装の並行化は自分にとって非常に大きかった、(3) nightshift のコードを丸ごと捨てることは非常に稀で、計画に力を入れるため大抵は揃っている、と述べた。続く返信では、計画から抜け出してプロトタイプを作り repo にコミットして AFK エージェントの資産として使うこと、共有理解が得られるまで grill すること、未知の未知を洗い出すため早くコードに行きたがることを述べた。
+- 原文引用: "Yes, 100%. Parallelising planning/QA and implementation has been huge for me."（2026-04-26 15:14 JST の返信。個別ページで全文を確認）
+- 情報源: x-afk-agents-qa-planning-parallel-2026-04-26、x-prototypes-as-assets-grill-shared-understanding-2026-04-26
+- 出所の確かさ: 高（本人の返信をログイン済みブラウザで直接確認、2026-11-08 の回収便。当初は要旨未記録の断片として台帳にあり、回収で全文を確定して実質的と再判定した）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2048284586241646938、https://x.com/mattpocockuk/status/2048287245501681708
+
+### 2026-04-26: Claude Code の Auto Mode はシステムプロンプトへ指示を注入すると批判した
+
+- 要約: 自分の4月24日の投稿（/grill-me を使っても Opus 4.7 がすぐ実装に飛ぶ）を引用し、その原因が分かったと述べた。Auto Mode は権限を処理するだけでなく、システムプロンプトへ指示を注入してより AFK 寄りにする。それはすべきではなく、自分のスキルをすべて乱している。フロー全体を所有していないことの代償だ、と批判した。続く自己返信では、設計判断としては両面あり得る（AFK 化しなければ auto mode らしく感じられない）とも認めつつ、自分は AFK 化しない側を好むと述べた。5月24日には、Auto Mode がスキル内の HITL チェックポイントをすべて壊し、ほぼ使い物にならなくなるとも述べている。
+- 原文引用: "Turns out Auto Mode doesn't just handle permissions / It also injects instructions into the system prompt to make it more AFK"（2026-04-26 22:01 JST の投稿。個別ページで全文を確認）
+- 情報源: x-claude-code-auto-mode-injects-instructions-2026-04-26、x-auto-mode-design-tradeoff-2026-04-26、x-auto-mode-breaks-hitl-checkpoints-2026-05-24
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-08 の回収便。当初は要旨未記録の断片として台帳にあり、回収で全文を確定して実質的と再判定した）
+- 内容の裏付け: 本人申告のみ（Auto Mode の内部動作についての本人の主張であり、製品側の公式情報での照合は未実施。主張 #196 として監査表へ追加した）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2048387101981323409
+
 ### 2026-05-01: 「A Dictionary of AI Coding」公開と3層レビュー
 - 要約: AI コーディング用語の辞典「A Dictionary of AI Coding」を告知（用語ネットワーク図つき）。辞典は wiki 化しつつあり線形ナビ付きだと述べた。レビューは3層（1. 実装／CI の自動チェック、2. 全コミットへの自動レビュー、3. PR への人間レビュー）というモデルを示した。エージェントにゴールを見せると finish line へ急ぐため、各ステップで全工程を見せないとも述べた。
 - 原文引用: 引用なし（ブラウザでの確認は要旨の取得であり、原文は参照先の各投稿で確認できる）
@@ -1573,6 +1593,26 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 - 内容の裏付け: 本人申告のみ
 - 主張の状態: 新規
 - メモ: 最終確定分（統合バッチ14）で追加した項目。参照先: https://x.com/mattpocockuk/status/2061005409779925351
+
+### 2026-05-21: コーディング規約は実装時に見せず、レビューエージェントに課させる
+
+- 要約: @dannybster への返信で、コツは実装時にコーディング規約を見せないこと（混乱させ、instruction budget を圧迫する）であり、代わりにレビューエージェントを立てて規約を課す責任を持たせると、ずっと命中率が高いと述べた。
+- 原文引用: "The trick is to not show them the coding standards during implementation - it confuses them and strains their instruction budget."（2026-05-21 18:32 JST の返信。個別ページで全文を確認）
+- 情報源: x-coding-standards-hide-from-implementer-review-agent-2026-05-21
+- 出所の確かさ: 高（本人の返信をログイン済みブラウザで直接確認、2026-11-08 の回収便。当初は要旨未記録の断片として台帳にあり、回収で全文を確定して実質的と再判定した）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 再確認（主張 #170 の系譜。コーディング規約を実装者から隠しレビューで課す教義の、8月の本格的な表明より前の形）
+- メモ: 参照先: https://x.com/mattpocockuk/status/2057394144633352511
+
+### 2026-05-24: エージェントに行き先を見せるな（/grill-me と /to-prd の結合の自戒）と、Evals の定義
+
+- 要約: @petermekh への返信で、助言は「するな」とし、エージェントが行き先を見れば見るほどそのセッションの現在の目標から集中が外れる、以前 /grill-me と /to-prd を結合していたら準備が整う前に PRD 作成を急がせることが多かったと述べた。同日、@rodrigoelias への返信で、Evals は単体テストではなく、そのメンタルモデルは本当に悪い、Evals はシステムに大量のデータを流し込む仕組みにすぎないと述べた。
+- 原文引用: "Evals are not unit tests - this is a really bad mental model for them."（2026-05-24 20:33 JST の返信。個別ページで全文を確認）
+- 情報源: x-grill-me-to-prd-combined-rushed-2026-05-24、x-evals-not-unit-tests-data-through-system-2026-05-24
+- 出所の確かさ: 高（本人の返信をログイン済みブラウザで直接確認、2026-11-08 の回収便。当初は要旨未記録の断片として台帳にあり、回収で全文を確定して実質的と再判定した）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 再確認（Evals の定義は主張 #185 の系譜。grill の運用知見は grill 系の主張群の文脈）
+- メモ: 参照先: https://x.com/mattpocockuk/status/2058460552272269797、https://x.com/mattpocockuk/status/2058511722705457451
 
 ### 2026-06-01: 「workflow」という語が workflow モードを起動する問題と用語集
 - 要約: Claude Code で「workflow」という語を言うたびに（例：新しい GitHub ワークフローを作るとき）workflow モードに入り数十のサブエージェントを起動してしまう、という不満を述べた（編集済み投稿のため X 画面の表示時刻で記録）。キーワードトリガーは既定で無効であるべきだとも述べた。同日、用語集は AI の時代に非常に強力だとし、その置き場所として GLOSSARY.md というファイル名の方向に傾いていると述べた。
@@ -4663,6 +4703,106 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 - 内容の裏付け: なし（告知の存在自体は直接確認したが、コースの規模見込み等は本人の自己申告であり、独立した裏付けはない）
 - 主張の状態: 新規
 - メモ: 投稿時刻は個別ページの表示で 2026-10-29 05:18（タイムゾーンの明記なし。項目の日付はこの表示日による）。カードリンク「Software Factories for Real Engineers」の完全な展開 URL は https://www.aihero.dev/cohorts/software-factories-for-real-engineers-xdy1m と確定した（2026-11-05、oq-008 は解決済み）。AI Hero 側のコース資料との対応付けは oq-002 の照合と該当月の遡行で扱う。参照先: https://x.com/mattpocockuk/status/2115538750147023323 統合バッチ19（X 遡行 2026 年 10 月分）で本投稿を個別ページで検証し台帳へ統合した（情報源は既存の x-mattpocockuk-pinned-software-factories を指す）。
+
+### 2026-11-01: Sandcastle v1 のピッチ（スキルが Agent() 関数になる）
+
+- 要約: Sandcastle v1 のピッチを投稿した。ソフトウェアファクトリー構築を助けるもので、6種の組み込みハーネス（Claude Code、Codex 等）か自前ハーネスを使え、主要サンドボックス事業者（Daytona、Vercel、E2B 等）と統合し、Inngest/Trigger.dev 向けの durable なファクトリー用テンプレートを同梱する。HITL（Slack・Discord）と AFK 実行の両方に対応し、repo の全スキルが Agent()、すなわちそのワークフローを呼び出す関数になる（CodeReview()、ImplementSpec()、Retro()、ImproveCodebaseArchitecture()）。自分のスキルを、自分が用意したインフラと既に使うサービスへ差し込む形だとした。
+- 原文引用: "Every skill in my repo becomes an Agent(), a function you can invoke to get that workflow"（2026-11-01 17:13 JST の投稿。個別ページで全文を確認）
+- 情報源: x-sandcastle-v1-pitch-skills-as-agent-functions-2026-11-01
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-08 の X 遡行）
+- 内容の裏付け: 本人申告のみ（ピッチの表明であり、v1 の出荷・仕様の実物確認は未実施。主張 #195 として監査表へ追加した）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2116805878187794740
+
+### 2026-11-02: AI 返信の質への不満と、第二子誕生時に1か月休む計画
+
+- 要約: このプラットフォームの AI 返信は質がひどく、通知を確認する代わりに知っている人のプロフィール画像を探して投稿をたどるようになったと述べた。続く自己返信で、第二子が生まれる時にこのプラットフォームを丸1か月休む計画だと述べ、2018年以来毎日チェックしてきたと付け加えた。
+- 原文引用: 引用なし（2投稿の要旨のみを記録する。原文は参照先の投稿で確認できる）
+- 情報源: x-ai-replies-bad-profile-pictures-notifications-2026-11-02、x-month-off-platform-second-child-2026-11-02
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-08 の X 遡行）
+- 内容の裏付け: 本人申告のみ（休止計画は本人の表明であり、実施は今後の確認事項。主張 #203 として監査表へ追加した）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2116925366669312413、https://x.com/mattpocockuk/status/2116925681649193036
+
+### 2026-11-02: Redux 的な状態管理の復権と、状態の置き場所をめぐる議論
+
+- 要約: Redux や Redux 的な枠組みの復権が必要かもしれないと投稿し、状態を1箇所だけに置くことはエージェントにとって有益で、エージェントの決定空間を制限するとした。直後の自己返信では、状態は実際には URL やサーバなど複数箇所に常に住んでいるため、その現実に対応して働く Effect system が必要だと補足した。一連の議論では、状態が複雑になるほど「1箇所」方式は効かなくなること、Foldkit についての「aha」体験の募集、状態遷移の可視性や HTML 更新の効率、エージェントが dev tools にどうアクセスするかへの問いが続いた。権限の文脈では、denylist より allowlist の方が簡単かもしれないとも述べた。
+- 原文引用: 引用なし（一連の投稿・返信の要旨のみを記録する。原文は参照先で確認できる）
+- 情報源: x-redux-comeback-state-in-one-place-2026-11-02、x-state-lives-multiple-places-effect-system-2026-11-02、x-complex-state-redux-approach-breaks-down-2026-11-02、x-foldkit-aha-moment-ask-2026-11-02、x-state-transitions-visibility-question-2026-11-02、x-foldkit-html-update-efficiency-question-2026-11-02、x-foldkit-dev-tools-agent-access-question-2026-11-02、x-allowlist-easier-than-denylist-2026-11-02
+- 出所の確かさ: 高（本人の投稿・返信をログイン済みブラウザで直接確認、2026-11-08 の X 遡行）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 新規（状態の置き場所についての立場は主張 #202 として監査表へ追加した）
+- メモ: 参照先: https://x.com/mattpocockuk/status/2116988157933560144 ほか。同日の別の返信では「編集は安いが悪いコードは高い」という方向性への同意もあった（x-edits-cheap-bad-code-expensive-2026-11-02）
+
+### 2026-11-03: モデル観の再述（SOTA なら気にしない、自分の仕事は環境）と CC Ultra £180
+
+- 要約: 一連の返信で、どのモデルかはそれが SOTA である限りあまり気にせず、自分の仕事はモデルが動作する環境をより良くすることだと述べた。Opus 4.7 から 5 は「SOTA enough」だと考えていたこと、勝敗が本当に明らかになれば乗り換えるが X はバブルであること、モデルリリースのノイズを無視することで durable なものに関心を向けられることも述べた。費用については、CC Ultra の月額 £180 が自分の支出のすべてだと事実を表明した（11月6日の返信でも同額を再述）。
+- 原文引用: 引用なし（一連の返信の要旨のみを記録する。原文は参照先で確認できる）
+- 情報源: x-model-sota-enough-job-is-environment-2026-11-03、x-switch-models-clear-winner-x-is-bubble-2026-11-03、x-opus-4-7-to-5-sota-enough-2026-11-03、x-ignore-model-release-noise-durable-things-2026-11-03、x-cc-ultra-180-pounds-only-2026-11-03
+- 出所の確かさ: 高（本人の返信をログイン済みブラウザで直接確認、2026-11-08 の X 遡行）
+- 内容の裏付け: 本人申告のみ（モデル観は主張 #177 の再確認として監査表を更新した。£180 の支出は主張 #201 として追加した）
+- 主張の状態: 再確認・新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2117566834639855962、https://x.com/mattpocockuk/status/2117503565887574143
+
+### 2026-11-03: 長命オーケストレータスレッドとソフトウェアファクトリーの組み合わせを試行
+
+- 要約: 2方式の組み合わせを試行していると投稿した。(1) 単一ドメインを扱うローカルで長命なオーケストレータスレッド（おそらく /chief-of-staff スキルを付ける。「私の Cohort 005 エージェントに話しかける」感覚だという）、(2) それをソフトウェアファクトリーに接続し、ファクトリー側で実装役をサンドボックス内で動かす。人間は平易な言葉でオーケストレータとだけ話す。各エージェントは時間をかけて wiki を構築するので、会話履歴全体を捨ててハーネスを切り替えることができ、各エージェントは skill pack を知り /implement-spec や /retro を実行できる。同内容の自己投稿を引用して再提示もした。同日、空き時間にストリーミング・プラットフォームを自作していること、機能の「言語」を理解すると機能自体を理解できることも述べた。
+- 原文引用: 引用なし（一連の投稿・返信の要旨のみを記録する。原文は参照先で確認できる）
+- 情報源: x-long-running-orchestrator-thread-software-factory-combo-2026-11-03、x-long-running-threads-single-domain-2026-11-03、x-agents-build-wiki-drop-history-switch-harnesses-2026-11-03、x-quote-agents-build-wiki-2026-11-03、x-building-streaming-platform-free-time-2026-11-03、x-understanding-language-of-feature-2026-11-03
+- 出所の確かさ: 高（本人の投稿・返信をログイン済みブラウザで直接確認、2026-11-08 の X 遡行）
+- 内容の裏付け: 本人申告のみ（試行の表明であり、成果の実測は材料内に無い。主張 #197 として監査表へ追加し、wiki の件は主張 #175 の更新にも使った）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2117570433134313951
+
+### 2026-11-03: /retro スキルの効果を評価した論文（arXiv:2610.34938）
+
+- 要約: 「史上最高の issue レポートだと思う」と述べ、自分の /retro スキルの効果を評価した論文へのリンクを付けた。論文は Treude・Baltes の実証研究で、SWE-bench Verified 30件で /retro の提案125件を分類し、24件を実装、12件のハーネス変更を評価したもの。自己返信では論文を引用し、ハーネスの自己進化には、加えた変更が後のタスクに実際に役立つかを確立する仕組みと、役立たなかった変更を見直し除去する仕組みが必要で、「/retro の変更自体を /retro する必要がある」と述べた。関連する返信では、稼働中のシステムについては時間を通じた observability で、予防できたバグを追跡しているとも述べた。
+- 原文引用: "We need to /retro whether our /retro changes actually made a difference"（2026-11-03 21:06 JST の返信。個別ページで全文を確認）
+- 情報源: x-retro-skill-paper-arxiv-2026-11-03、arxiv-retro-harness-self-evolve-2610-34938、x-retro-the-retro-changes-2026-11-03、x-running-system-observability-over-time-2026-11-03
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認し、論文自体もリンク先を開いて確認、2026-11-08 の X 遡行）
+- 内容の裏付け: 独立裏付けあり（論文の実在と内容は arXiv の原典で確認した。論文の評価結果そのものの再現検証は未実施。主張 #198 として監査表へ追加した）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2117588845864575397、https://arxiv.org/pdf/2610.34938
+
+### 2026-11-04: Zach Lloyd のファクトリー講演を must follow に追加
+
+- 要約: @zachlloydtweets を must follow リストに加えたと投稿し、ソフトウェアファクトリーについての彼の講演は素晴らしく、自分の考えるベストプラクティスの多くと一致していたと述べた。自己返信で講演動画（Warp の Zach Lloyd「Software Engineering Is Becoming Factory Engineering」、AI Engineer World's Fair、20分36秒）へのリンクを付けた。
+- 原文引用: 引用なし（要旨のみを記録する。原文は参照先で確認できる）
+- 情報源: x-zach-lloyd-must-follow-factory-talk-2026-11-04、x-zach-lloyd-factory-talk-link-2026-11-04
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認し、講演ページも開いて確認、2026-11-08 の X 遡行）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 新規（監査表への追加は見送った。推薦の表明であり、検証可能な主張には当たらないため）
+- メモ: 参照先: https://x.com/mattpocockuk/status/2117930875287679098、https://www.youtube.com/watch?v=tUPPVhBBcoM
+
+### 2026-11-04: mattpocock/skills が世界最多スター目前と、スキルのレジストリ配信構想
+
+- 要約: mattpocock/skills がスキル系リポジトリで世界最多スターまであと15スター、すべてのリポジトリの中では歴代13位にあと少しだと投稿した（自己返信「We did it」で到達を示唆）。同日、ソフトウェアファクトリーで使えるよう自分のスキルを npm などのレジストリへ出す版を作っているとも投稿した。エージェントごとに動的にし、版を固定（pin）できる形にし、添付画像ではスキルを関数として import するコード例を示した。関連する返信では、ファクトリー側が今のまま npx skills add で取り込むのは構わないとも述べた。
+- 原文引用: 引用なし（要旨のみを記録する。原文は参照先で確認できる）
+- 情報源: x-skills-repo-15-stars-from-most-starred-2026-11-04、x-skills-to-npm-registries-plan-2026-11-04、x-factories-npx-skills-add-fine-2026-11-04
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-08 の X 遡行）
+- 内容の裏付け: 本人申告のみ（順位の主張は本人の申告。スター数自体はカード表示 311k を確認した。レジストリ配信は主張 #200 として監査表へ追加した）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2117947025354539286、https://x.com/mattpocockuk/status/2117948553381515721
+
+### 2026-11-04: コード可読性の前提の再考（エージェントにとっては検証可能性）
+
+- 要約: コード可読性についての自分の前提を長年再考してきたとする長文を投稿した。可読性は (1) 人間が必要な時に飛び込んで理解できること、(2) コードが人間のドメイン言語を使うこと、に帰着する。可読性は nicety で necessity ではなく、エージェントにとっての「読みやすさ」は verifiability（検証可能性）である。モジュールは読みやすさでなく検証しやすさで判断し、独立にテスト・検証できるよう設計すべきで、性能のために可読性を少し犠牲にしてよい。循環的複雑度と関数の大きさはエージェントには関係ない。一連の返信では、AGENTS.md などはコードの隣に住む steering files＝context injectors として考えるべきこと、エージェントは人間より速くコードを処理するので読みやすさの意味が違うが変数・関数名のドメイン言語は人間と揃える必要があることを述べた。自分の投稿を引用し、ソフトウェアの基礎理解は依然重要で、我々は巨人の肩の上に立つが世界は変わった、とも述べた。
+- 原文引用: 引用なし（長文のため要旨のみを記録する。原文は参照先の投稿で確認できる）
+- 情報源: x-readability-reconsidered-verifiability-2026-11-04、x-steering-files-context-injectors-2026-11-04、x-agents-read-code-faster-domain-language-2026-11-04、x-subeditor-rebuttal-2026-11-04、x-quote-fundamentals-shoulders-of-giants-2026-11-04、x-larkinn-extraordinary-observe-this-2026-11-04
+- 出所の確かさ: 高（本人の投稿・返信をログイン済みブラウザで直接確認、2026-11-08 の X 遡行）
+- 内容の裏付け: 対象外（立場の表明自体が主題。主張 #199 として監査表へ追加した）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2117953152376799498。翌11月5日の CRAP への評価（検証可能性の部分だけが有用）と同じ軸の議論である
+
+### 2026-11-04: one-way door の PR は全件人間がレビューすべき
+
+- 要約: @PyrosAI への返信で、人間は one-way door（一度通ると戻れない）の PR をすべてレビューすべきであり、産業によって一方通行ドアの多さは違う。ユーザーがいることも助けになると述べた。
+- 原文引用: 引用なし（要旨のみを記録する。原文は参照先で確認できる）
+- 情報源: x-one-way-door-prs-human-review-every-one-2026-11-04
+- 出所の確かさ: 高（本人の返信をログイン済みブラウザで直接確認、2026-11-08 の X 遡行）
+- 内容の裏付け: 対象外（発言の存在自体が主題。主張 #187 の再確認として監査表を更新した）
+- 主張の状態: 再確認
+- メモ: 参照先: https://x.com/mattpocockuk/status/2117980688058343700
 
 ### 2026-11-05: CRAP は検証可能性の部分だけが有用だと述べた
 
