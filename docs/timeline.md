@@ -4783,3 +4783,13 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 - 内容の裏付け: 対象外（発言の存在自体が主題）
 - 主張の状態: 新規
 - メモ: 参照先: https://x.com/mattpocockuk/status/2119100286518304813。主張監査への追加は見送った（通りすがりの観察であり、監査表の対象とする検証可能な主張・発展した立場には当たらないため）。
+
+### 2026-11-08: 自動圧縮のタイミングと圧縮の改善について言及した
+
+- 要約: @DogPawHat への返信で、タイミングの悪い自動圧縮に時々やられるため、クリア／圧縮のタイミングは厳しく管理していると述べた。圧縮自体は大幅に改善したが、自動圧縮はまだだという趣旨。
+- 原文引用: "Yes, although I still occasionally get whomped by a badly timed autocompaction / So I keep a tight rein over when I clear/compact / Albeit compaction has massively, massively improved - but autocompaction hasn't quite yet"（2026-11-08 05:33 JST の返信。個別ページで全文を確認）
+- 情報源: x-autocompaction-timing-compaction-improvement-2026-11-08
+- 出所の確かさ: 高（本人の返信をログイン済みブラウザで直接確認、2026-11-08 の前方キャッチアップ）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2119166398778032408。主張監査への追加は見送った（通りすがりの観察であり、監査表の対象とする検証可能な主張・発展した立場には当たらないため）。

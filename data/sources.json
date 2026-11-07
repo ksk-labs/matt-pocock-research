@@ -21051,6 +21051,15 @@
         "type": "本人のX（返信）",
         "url": "https://x.com/mattpocockuk/status/2119100286518304813",
         "verified_on": "2026-11-08"
+    },
+    {
+        "grade": 1,
+        "id": "x-autocompaction-timing-compaction-improvement-2026-11-08",
+        "note": "2026-11-08 05:33 の返信（@DogPawHat 宛て、スレッド内に @dexhorthy も表示）。タイミングの悪い自動圧縮（autocompaction）に時々やられるため、クリア／圧縮（clear/compact）のタイミングは厳しく管理していると述べた。圧縮自体は大幅に改善したが、自動圧縮はまだだという趣旨。個別ページで ID・時刻・全文を確認（2026-11-08、前方キャッチアップ）。リンクなし",
+        "title": "X 返信：自動圧縮のタイミングと圧縮の改善について",
+        "type": "本人のX（返信）",
+        "url": "https://x.com/mattpocockuk/status/2119166398778032408",
+        "verified_on": "2026-11-08"
     }
   ]
 }

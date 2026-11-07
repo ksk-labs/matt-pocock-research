@@ -4462,3 +4462,5 @@
 {"id": "2119100286518304813", "date": "2026-11-08", "kind": "reply", "substantive": true, "source_id": "x-harness-passing-context-information-2026-11-08", "gist": "@AidenAllred2 への返信（自身の直前の返信への自己返信を含むスレッド）。どのモデルを使っているのか尋ねつつ、ハーネスがモデルへ文脈情報を渡しているのは非常に興味深く、見たことがないと述べた", "links": []}
 {"id": "2119103817430237548", "date": "2026-11-08", "kind": "reply", "substantive": false, "source_id": null, "gist": "@AidenAllred2 への返信。T3 code の仕様か最近の Claude Code の変更によるものだろうと推測し、会話中のコンテキストウィンドウの使用割合を尋ねた", "links": []}
 {"id": "2119121084003827969", "date": "2026-11-08", "kind": "reply", "substantive": false, "source_id": null, "gist": "@AidenAllred2 への返信。トークン量の多さへの驚きを述べた短文", "links": []}
+{"id": "2119166069952950453", "date": "2026-11-08", "kind": "reply", "substantive": false, "source_id": null, "gist": "@AidenAllred2 への返信。自分は決してやらないと同意し、警告を低く調整できないかと述べた短文", "links": []}
+{"id": "2119166398778032408", "date": "2026-11-08", "kind": "reply", "substantive": true, "source_id": "x-autocompaction-timing-compaction-improvement-2026-11-08", "gist": "@DogPawHat への返信。タイミングの悪い自動圧縮に時々やられるため、クリア／圧縮のタイミングは厳しく管理していると述べた。圧縮自体は大幅に改善したが、自動圧縮はまだだという趣旨", "links": []}
