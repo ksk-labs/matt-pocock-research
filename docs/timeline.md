@@ -4763,3 +4763,13 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 - 内容の裏付け: 対象外（発言の存在自体が主題）
 - 主張の状態: 新規
 - メモ: 参照先: https://x.com/mattpocockuk/status/2118971776680308946。React の理解の重要性（#151）の議論の続きにあたる。主張 #180 として監査表へ追加した。
+
+### 2026-11-07: mattpocock/skills が Thoughtworks Technology Radar に掲載された
+
+- 要約: Thoughtworksへの謝意とともに、自身の agent skills 集（mattpocock/skills）が Thoughtworks Technology Radar（Vol. 35、Trial、2026-11-04公開）に掲載されたことへの驚きを述べた。添付画像は Radar の掲載画面。
+- 原文引用: "Thanks @thoughtworks! Markdown files in the Thoughtworks Technology Radar, who'd have thunk"（2026-11-07 23:00 JST の投稿。個別ページで全文を確認）
+- 情報源: x-skills-thoughtworks-tech-radar-2026-11-07
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-07 の前方キャッチアップ）
+- 内容の裏付け: 独立裏付けあり（Thoughtworks Technology Radar Vol. 35 の Tools ページに mattpocock/skills の掲載項目を確認。情報源 thoughtworks-radar-vol35-mattpocock-skills）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2119067549438542226。投稿内のリンクは添付画像（写真）のみで、外部サイトへの直接リンクはない。主張 #194 として監査表へ追加した。

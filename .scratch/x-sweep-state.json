@@ -26749,6 +26749,12 @@
       "kind": "返信",
       "note": "@jsjoeio・@grok への返信。本文なし、aicodingdictionary.com カードのみ（2026-11-07 のプロフィール返信タブ遡行で回収）",
       "status_id": 2107531195064230167
+    },
+    {
+      "datetime": "2026-11-07 23:00",
+      "kind": "投稿",
+      "note": "Thoughtworksへの謝意とともに、自身のagent skills集（mattpocock/skills）がThoughtworks Technology Radar（Vol. 35、Trial、2026-11-04公開）に掲載されたことへの驚きを述べた投稿。添付画像はRadarの掲載画面",
+      "status_id": 2119067549438542226
     }
   ],
   "correction": {
@@ -27284,7 +27290,7 @@
   "status": "running",
   "unacquired_days": [],
   "unacquired_note": "残穴パス（2026-11-05）で日窓はすべて少なくとも1回は末尾まで消化し、実質投稿の個別検証は一巡した。残る留保は partial_progress.remaining_holes の通りであり、1月分は完了（留保つき）として扱う",
-  "updated_at": "2026-11-07T21:52:03+09:00",
+  "updated_at": "2026-11-07T23:57:00+09:00",
   "unconfirmed_sweep_queue": {
     "ordered_by": "ユーザー指示 2026-11-06 21:09 JST「未確認のものも必ず実施してください」",
     "trigger": "7月分統合（統合デリゲート完了と月次報告）の直後に、同一ブラウザタスク（@muse_ksk セッション、読み取り専用）へ棚卸し便として派遣する。8月分の遡行より前に実施する",

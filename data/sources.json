@@ -21024,6 +21024,24 @@
       "type": "本人のX（返信）",
       "url": "https://x.com/mattpocockuk/status/2116258076017701143",
       "verified_on": "2026-11-07"
+    },
+    {
+      "grade": 1,
+      "id": "x-skills-thoughtworks-tech-radar-2026-11-07",
+      "note": "2026-11-07 23:00 の投稿。Thoughtworksへの謝意とともに、自身のagent skills集（mattpocock/skills）がThoughtworks Technology Radar（Vol. 35、Trial、2026-11-04公開）に掲載されたことへの驚きを述べた投稿。添付画像はRadarの掲載画面。個別ページで ID・時刻・全文を確認（2026-11-07、前方キャッチアップ 23:51 JST枠）。",
+      "title": "X 投稿：mattpocock/skills が Thoughtworks Technology Radar に掲載された",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2119067549438542226",
+      "verified_on": "2026-11-07"
+    },
+    {
+      "grade": 1,
+      "id": "thoughtworks-radar-vol35-mattpocock-skills",
+      "note": "Thoughtworks Technology Radar Vol. 35（Tools）の掲載項目81。mattpocock/skills（\"Skills For Real Engineers\"）をエージェント型ソフトウェアエンジニアリング向けの agent skills 集として紹介し、Trial と位置づけている。掲載日は投稿の添付画像の表示で 2026-11-04。2026-11-07 の検索で確認。",
+      "title": "Thoughtworks Technology Radar Vol. 35：mattpocock/skills の掲載",
+      "type": "第三者（Thoughtworks Technology Radar）",
+      "url": "https://www.thoughtworks.com/radar/tools?blipid=202005059",
+      "verified_on": "2026-11-07"
     }
   ]
 }
