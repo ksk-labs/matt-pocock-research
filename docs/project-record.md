@@ -3,7 +3,7 @@
 Matt Pocock の AI エンジニアリングに関する発言・活動を、一次情報優先で時系列に記録し、月次と X 前方キャッチアップで追跡する調査プロジェクトの正本記録。
 
 - 作成日: 2026-11-04
-- 最終更新: 2026-11-07
+- 最終更新: 2026-11-08
 - セキュリティレベル: 標準（判定: 扱うのは公開された情報のみで、ユーザーの個人データも資格情報そのものも保持しない。雛形の判定手順の3問すべてに「いいえ」）
 - 雛形バージョン: v2.5.0（生成時に複写した雛形の CHANGELOG 先頭の版で確認、2026-11-04）
 
@@ -132,6 +132,8 @@ Matt Pocock（X: @mattpocockuk、GitHub: mattpocock、Total TypeScript の作者
 - 2026-11-08: checks の gitleaks ステップの failure 2件（run 42363067976、run 42389800700）の原因をジョブログで特定した。いずれもスキャン自体は no leaks found で、失敗は gitleaks-action による SARIF 成果物アップロードの停滞（Error: Upload progress stalled.、開始から約5分でタイムアウト）である。秘密情報の検出ではない。run 42389800700（HEAD fb6ed5f0de58346958def35144b32733577a97a2）については失敗ジョブの再実行を要求しドレインを実行して completed・success へ回復させた（API 実測。全ジョブ success）。あわせて、ローカル作業コピーを HEAD から同期し直した（fb6ed5f0 の文言是正23か所の反映と、ローカルの x-coverage.md にあった文字化けの解消。台帳・情報源は JSON として再パース済み）。恒久対策は open_caveats (17) に残した。
 
 ## 進捗
+- 2026-11-08: 深掘り第3チャンク第1バッチを実施した。主要の定義は stars 1,000以上（2026-11-08 の GitHub API 実測で公開リポジトリ225件を全件列挙。該当6件のうち skills は第1チャンクで台帳化済み）。残り5件（sandcastle、ts-reset、dictionary-of-ai-coding、ts-error-translator、evalite）の README を精読し、data/github-ledger.jsonl へ5行を追加した（計49行）。作業の状態は .scratch/github-chunk3-state.json に記録し、stars 100〜999の14件は次バッチ以降の残件とした。第三者出演の棚卸し（oq-005）は 2026-11-05 に解決済みのため、第3チャンクに残るのは GitHub 側のみ。本更新のコミットの Actions 結論はプッシュ後に確認し、状態ファイルのローカル写しと次の記録更新に同梱する（open_caveats）。
+  検証記録: 対象外（記録への追記）
 - 2026-11-07: 統合バッチ16の検証根拠となる中間ファイル・証拠ファイルをリポジトリへコミットした（AQ-095、コミット 01cafb5763d47c7e53ddc2f3d0d07107778673f2）。対象は .scratch/jul-integration/ 16件（items.json・excluded.json・snowflake_check.py・生成スクリプト一式ほか）、.scratch/jun-integration/build_claims.py（主張 #150 の復元定義を含む）、証拠ファイル .scratch/jul-browser-evidence-part1〜3.md の計20件（合計 1,139,799 バイト。2026-11-07 16:20 時点の計測 1,139,125 バイトからの差分は、AQ-106 の文言是正（18:28 JST）による生成スクリプト4件の変更分）。秘密情報の機械的走査は muse-workspace の秘密情報パターン（data/secret-patterns.json）の全パターンで 0件（長い文字列は投稿スラッグ類であることを確認）。コミットしなかった4件と理由・所在: rows.json（411,808 バイト）は assemble.py の生成物（items.json から再生成可能。757件の id は items.json の883件の部分集合であることを再確認）、new_sources.json（180,366 バイト）は同じく assemble.py の生成物、sources-compact.txt（62,168 バイト）は new_sources.json の整形写し（221件、同順）、msg.txt（100 バイト）は統合バッチ16のコミットメッセージ草案（当該コミットは着地済み）。いずれもローカルの .scratch/jul-integration/ に残る。__pycache__ の .pyc は生成物のため除外。
   検証記録: 対象外（記録への追記）
 - 2026-11-07: 統合バッチ19補足2（プロフィール投稿タブ遡行便の結果）を実施した。未回収だったオリジナル4件（10月7日3件、10月10日の Paris ワークショップ告知1件）は投稿タブでも見つからず、NOT FOUND 31件全件が全経路（窓・フレーズ検索・スレッド会話表示・返信タブ・投稿タブ）試行済み・未回収として確定した。10月分の最終件数は項目実数で VERIFIED 486件・対象外40件・リポスト9件（遡行側の最終集計は VERIFIED 489件。差異の内訳は網羅表の 2026-10 行と状態ファイルに記録）。本補足は記録の文言更新のみで、台帳・情報源・時系列・主張への変更はない。

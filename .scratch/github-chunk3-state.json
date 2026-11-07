@@ -1,0 +1,117 @@
+{
+  "chunk": 3,
+  "criterion": "stars 1,000以上（2026-11-08 の GitHub API 実測。mattpocock の公開リポジトリ225件を全件列挙し stargazers_count で降順に並べた）",
+  "enumerated_at": "2026-11-08T05:12:00+09:00",
+  "total_public_repos": 225,
+  "major_repos": [
+    {
+      "name": "skills",
+      "stars": 317542,
+      "forks": 26568,
+      "description": "Skills for Real Engineers. Straight from my .agents directory."
+    },
+    {
+      "name": "sandcastle",
+      "stars": 8909,
+      "forks": 964,
+      "description": "Orchestrate sandboxed coding agents in TypeScript with sandcastle.run()"
+    },
+    {
+      "name": "ts-reset",
+      "stars": 8641,
+      "forks": 151,
+      "description": "A 'CSS reset' for TypeScript, improving types for common JavaScript API's"
+    },
+    {
+      "name": "dictionary-of-ai-coding",
+      "stars": 5397,
+      "forks": 609,
+      "description": "AI coding jargon, explained in plain English."
+    },
+    {
+      "name": "ts-error-translator",
+      "stars": 2455,
+      "forks": 91,
+      "description": "VSCode extension to turn TypeScript errors into plain English"
+    },
+    {
+      "name": "evalite",
+      "stars": 1738,
+      "forks": 108,
+      "description": "Evaluate your LLM-powered apps with TypeScript"
+    }
+  ],
+  "batch_1": {
+    "done": [
+      "sandcastle",
+      "ts-reset",
+      "dictionary-of-ai-coding",
+      "ts-error-translator",
+      "evalite"
+    ],
+    "note": "skills は第1チャンクで台帳化済み（44行）。本バッチで5行を追加し台帳は計49行。",
+    "ledger_rows_after": 49
+  },
+  "remaining": {
+    "stars_100_999": [
+      {
+        "name": "course-video-manager",
+        "stars": 873
+      },
+      {
+        "name": "xstate-catalogue",
+        "stars": 835
+      },
+      {
+        "name": "zod-fetch",
+        "stars": 697
+      },
+      {
+        "name": "mattpocock",
+        "stars": 676
+      },
+      {
+        "name": "agent-rules-books",
+        "stars": 576
+      },
+      {
+        "name": "total-typescript-monorepo",
+        "stars": 367
+      },
+      {
+        "name": "xstate-codegen",
+        "stars": 254
+      },
+      {
+        "name": "ai-engineer-workshop-2026-project",
+        "stars": 234
+      },
+      {
+        "name": "pkg-demo",
+        "stars": 182
+      },
+      {
+        "name": "sextant",
+        "stars": 178
+      },
+      {
+        "name": "ai-hero-cli",
+        "stars": 151
+      },
+      {
+        "name": "xstate-next-boilerplate",
+        "stars": 137
+      },
+      {
+        "name": "ai-sdk-tips",
+        "stars": 131
+      },
+      {
+        "name": "graph-docs-cli",
+        "stars": 118
+      }
+    ],
+    "note": "次バッチ以降で README 精読と台帳化を行う。stars 100未満は本チャンクの範囲外とし、必要になれば別途判断する。"
+  },
+  "third_party": "oq-005（第三者出演・登壇の網羅的な棚卸し）は 2026-11-05 に解決済み。2026-11-06 の未確認棚卸しで未確認候補3件も決着した。したがって第3チャンクに残るのは GitHub 側のみ。"
+}
