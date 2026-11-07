@@ -21042,6 +21042,15 @@
       "type": "第三者（Thoughtworks Technology Radar）",
       "url": "https://www.thoughtworks.com/radar/tools?blipid=202005059",
       "verified_on": "2026-11-07"
+    },
+    {
+        "grade": 1,
+        "id": "x-harness-passing-context-information-2026-11-08",
+        "note": "2026-11-08 01:10 の返信（@AidenAllred2 宛て、自身の直前の返信への自己返信を含むスレッド）。どのモデルを使っているのか尋ねつつ、ハーネスがモデルへ文脈情報を渡しているのは非常に興味深く、見たことがないと述べた。Claude Code の thinking tokens についてのスレッド内での返信。個別ページで ID・時刻・全文を確認（2026-11-08、前方キャッチアップ）。リンクなし",
+        "title": "X 返信：ハーネスがモデルへ文脈情報を渡しているのは見たことがない",
+        "type": "本人のX（返信）",
+        "url": "https://x.com/mattpocockuk/status/2119100286518304813",
+        "verified_on": "2026-11-08"
     }
   ]
 }

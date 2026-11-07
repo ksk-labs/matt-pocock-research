@@ -4773,3 +4773,13 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 - 内容の裏付け: 独立裏付けあり（Thoughtworks Technology Radar Vol. 35 の Tools ページに mattpocock/skills の掲載項目を確認。情報源 thoughtworks-radar-vol35-mattpocock-skills）
 - 主張の状態: 新規
 - メモ: 参照先: https://x.com/mattpocockuk/status/2119067549438542226。投稿内のリンクは添付画像（写真）のみで、外部サイトへの直接リンクはない。主張 #194 として監査表へ追加した。
+
+### 2026-11-08: ハーネスがモデルへ文脈情報を渡していることに言及した
+
+- 要約: @AidenAllred2 への返信で、どのモデルを使っているのか尋ねつつ、ハーネスがモデルへ文脈情報を渡しているのは非常に興味深く、見たことがないと述べた。Claude Code の thinking tokens についてのスレッド内での返信。
+- 原文引用: "Or rather, what model are you using? Either way, something in the harness is passing in context information to the model, which is very cool - I've not seen that before, hence why I'm asking."（2026-11-08 01:10 JST の返信。個別ページで全文を確認）
+- 情報源: x-harness-passing-context-information-2026-11-08
+- 出所の確かさ: 高（本人の返信をログイン済みブラウザで直接確認、2026-11-08 の前方キャッチアップ）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2119100286518304813。主張監査への追加は見送った（通りすがりの観察であり、監査表の対象とする検証可能な主張・発展した立場には当たらないため）。
