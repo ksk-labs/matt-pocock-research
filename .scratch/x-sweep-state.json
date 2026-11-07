@@ -26761,13 +26761,13 @@
     "cause": "未確認（X の検索機能側の障害／制限とみられるが断定しない）",
     "detail": "1月2日分の日別検索以降、すべての検索クエリ（日別・キーワード分割・広期間・フレーズ検索）でページ内エラー『問題が発生しました。再読み込みしてください。』が継続した。再読み込み・再試行・60秒の冷却でも復旧しなかった。プロフィール画面は正常に読み込めた。ログインウォール・レート制限の明示・ボットチェック・CAPTCHA は表示されなかった"
   },
-  "last_integration": "統合バッチ19（X 遡行 2026 年 10 月分の最終確定分、2026-11-07）。ブラウザ項目化プールは項目レベルの転記で再構成できる VERIFIED 485件・対象外40件・リポスト9件・行534件・NOT FOUND 当初45件（遡行側集計の VERIFIED 486件とは10月3日に1件の差異）。統合側の範囲再判定で95件を対象外とし、台帳へ390件を追加した（累計4,457件）。実質的な93件を情報源として登録した（累計2,336件、すべて格付け1。うち1件は既存の固定投稿の情報源への統合）。主張 #181〜#193 を新設し、#10・#14・#121・#123・#137・#170・#171・#172・#173・#175・#177 を更新した（主張は #1〜#193）。時系列へ10月の新規82項目を追加し、非Xの既存3項目へ X 側の情報源・検証を併記した。スノーフレーク照合は525件中7件で時刻の不一致（6件は対象外の窓表示時刻、1件は証拠側で検証済み）、日付の不一致は0件。あわせて9月分の未確認4点の決着（講演動画と Playground の完全 URL 取得、9月20日・28日の投稿0件の再確認による確定）を台帳・情報源・網羅表・プロジェクト記録へ反映した。confirmed_integrated には、未反映だった1月分短文返信9件を補填した上で10月分の統合分を追加し、台帳の完全な写しへ戻した。コミット SHA と checks の結論は last_integration_pending_bundle に記録し、次の記録更新でプロジェクト記録へ排出する。補足（2026-11-07）: プロフィール返信タブ遡行で回収した1件を台帳へ追加した（累計4,458件。台帳のみの記録）。回収便が新規とした13日の2件は既統合だったため二重に追加していない。NOT FOUND の残りは31件（返信27件は全経路試行済み、オリジナル4件は投稿タブ側の遡行が残る経路）。",
-  "last_integration_pending_bundle": "統合バッチ19補足（2026-11-07）のコミットと checks 結論。プッシュ後の API 実測で確定し、本バンドルへ確定記録する（次の記録更新時にプロジェクト記録へ排出する）。なおバッチ19本体の結論（コミット 2a56608fce8cdf933bcf0b05bc19d1aab1c76cce、run 42370907207 は completed・success）はプロジェクト記録の統合バッチ19補足の項目へ排出済みである。",
+  "last_integration": "統合バッチ19（X 遡行 2026 年 10 月分の最終確定分、2026-11-07）。ブラウザ項目化プールは項目レベルの転記で再構成できる VERIFIED 485件・対象外40件・リポスト9件・行534件・NOT FOUND 当初45件（遡行側集計の VERIFIED 486件とは10月3日に1件の差異）。統合側の範囲再判定で95件を対象外とし、台帳へ390件を追加した（累計4,457件）。実質的な93件を情報源として登録した（累計2,336件、すべて格付け1。うち1件は既存の固定投稿の情報源への統合）。主張 #181〜#193 を新設し、#10・#14・#121・#123・#137・#170・#171・#172・#173・#175・#177 を更新した（主張は #1〜#193）。時系列へ10月の新規82項目を追加し、非Xの既存3項目へ X 側の情報源・検証を併記した。スノーフレーク照合は525件中7件で時刻の不一致（6件は対象外の窓表示時刻、1件は証拠側で検証済み）、日付の不一致は0件。あわせて9月分の未確認4点の決着（講演動画と Playground の完全 URL 取得、9月20日・28日の投稿0件の再確認による確定）を台帳・情報源・網羅表・プロジェクト記録へ反映した。confirmed_integrated には、未反映だった1月分短文返信9件を補填した上で10月分の統合分を追加し、台帳の完全な写しへ戻した。コミット SHA と checks の結論は last_integration_pending_bundle に記録し、次の記録更新でプロジェクト記録へ排出する。補足（2026-11-07）: プロフィール返信タブ遡行で回収した1件を台帳へ追加した（累計4,458件。台帳のみの記録）。回収便が新規とした13日の2件は既統合だったため二重に追加していない。NOT FOUND の残りは31件（返信27件は全経路試行済み、オリジナル4件は投稿タブ側の遡行が残る経路）。補足2（2026-11-07）: オリジナル4件も投稿タブで見つからず、NOT FOUND 31件全件が全経路試行済み・未回収として確定した。",
+  "last_integration_pending_bundle": "統合バッチ19補足（コミット 60b6ca54db9241baa1f75677e67f59d09e71efd3）の checks 結論: run 42372005734 は completed・success（2026-11-07 に統合担当が API で実測）。統合バッチ19補足2のコミットと checks 結論は、プッシュ後の API 実測で確定し、本バンドルへ確定記録する（次の記録更新時にプロジェクト記録へ排出する）。",
   "last_resume": {
     "at": "2026-11-05 12:47〜12:51 JST（実測、ブラウザ再開実行）",
     "detail": "検索エラーは解消した（プローブ検索が正常に読み込まれた）。制限表示・CAPTCHA は無し。個別ページで完全確定した7件（1月1〜2日、15日）を台帳へ統合し、実質的5件を情報源登録した（docs/timeline.md に2項目、docs/claims-audit.md に4件を追加）。2026-11-04 の証拠メモ由来の ID 対応付けの誤りを訂正した。固定投稿のカードリンクの完全 URL を確定し、oq-008 を決着した"
   },
-  "next_action": "10月分の遡行は完了し、統合バッチ19とその補足で統合済みである（コミットと checks 結論は last_integration_pending_bundle に記録）。最終累計は項目レベルの転記＋返信タブ回収分で VERIFIED 486件・対象外40件・リポスト9件・行535件（遡行側の最終集計489件とは、10月3日の転記漏れ1件と、回収便が新規とみなした既統合2件の重複2件で差異3件。証拠は .scratch/oct-browser-evidence-part1.md 〜 part5.md と .scratch/oct-recovery-evidence-2026-11-07.md）。NOT FOUND は31件が残る（返信27件は窓・フレーズ検索・スレッド会話表示・返信タブの全経路を試行済み。オリジナル4件（10月7日3件、10月10日の Paris ワークショップ告知1件）は投稿タブ側の遡行が残る経路で、回収便の結果が戻れば補足統合を別途行う。詳細は docs/x-coverage.md の 2026-10 行とプロジェクト記録の open_caveats (16)）。10月分の月次報告はメインが行う。次は11月分の遡行である（前方キャッチアップが11月分の一部を先行取得している）。",
+  "next_action": "10月分の遡行は完了し、統合バッチ19とその補足で統合済みである（コミットと checks 結論は last_integration_pending_bundle に記録）。最終累計は項目レベルの転記＋返信タブ回収分で VERIFIED 486件・対象外40件・リポスト9件・行535件（遡行側の最終集計489件とは、10月3日の転記漏れ1件と、回収便が新規とみなした既統合2件の重複2件で差異3件。証拠は .scratch/oct-browser-evidence-part1.md 〜 part5.md と .scratch/oct-recovery-evidence-2026-11-07.md）。NOT FOUND 31件は全経路（窓・フレーズ検索・スレッド会話表示・返信タブ・投稿タブ）を試行済みで、未回収として確定した。詳細は docs/x-coverage.md の 2026-10 行とプロジェクト記録の open_caveats (16)）。10月分の月次報告はメインが行う。次は11月分の遡行である（前方キャッチアップが11月分の一部を先行取得している）。",
   "next_range": {
     "from": "2026-09-01",
     "label": "2026年9月分",
@@ -27257,7 +27257,7 @@
     "oct_final": {
       "batch": "統合バッチ19",
       "integrated": 391,
-      "note": "10月分の最終確定分を統合した。留保（10月3日の件数差異1件、NOT FOUND 実質35件、10月10日は窓表示のみ、第三者目撃3件、10月23日のリンク未確認）は docs/x-coverage.md の 2026-10 行に集約した。統合側の範囲再判定で95件を対象外とした。遡行側の集計（VERIFIED 486件）との差異1件を含む。返信タブ遡行の回収3件を補足統合した（いずれも台帳のみ）。",
+      "note": "10月分の最終確定分を統合した。留保（10月3日の件数差異1件、NOT FOUND 31件（全経路試行済み・未回収で確定）、10月10日は窓表示のみ、第三者目撃3件、10月23日のリンク未確認）は docs/x-coverage.md の 2026-10 行に集約した。統合側の範囲再判定で95件を対象外とした。遡行側の集計（VERIFIED 486件）との差異1件を含む。返信タブ遡行の回収1件を補足統合した（台帳のみ）。",
       "out_integration": 95,
       "pool": {
         "not_found": 45,
@@ -27270,7 +27270,7 @@
     },
     "oct_recovery_supplement": {
       "evidence": ".scratch/oct-recovery-evidence-2026-11-07.md（追補: プロフィール返信タブ遡行便）",
-      "status": "Reply-tab sweep: Oct 7 +1 newly integrated (2107531195064230167, card-only reply) -> VERIFIED 26. Oct 13 finds (2109999994371518608, 2110001628497477754) were already integrated in batch 19; their NOT FOUND fragment records were closed as the same posts (no double-add). Oct 13 NOT FOUND 4 -> 2. Cumulative item-listed: VERIFIED 486, out 40, reposts 9, 535 rows. Oct 20 MEGA self-reply 2112549765372399754 reconfirmed within the 7 VERIFIED. Oct 10 jeremybosma row confirmed as a misdisplay of Oct 7 2107756788649230714 (no separate post). Remaining NOT FOUND 31 (replies 27 tried all routes; originals 4 await the posts-tab sweep).",
+      "status": "Reply-tab sweep: Oct 7 +1 newly integrated (2107531195064230167, card-only reply) -> VERIFIED 26. Oct 13 finds (2109999994371518608, 2110001628497477754) were already integrated in batch 19; their NOT FOUND fragment records were closed as the same posts (no double-add). Oct 13 NOT FOUND 4 -> 2. Cumulative item-listed: VERIFIED 486, out 40, reposts 9, 535 rows. Oct 20 MEGA self-reply 2112549765372399754 reconfirmed within the 7 VERIFIED. Oct 10 jeremybosma row confirmed as a misdisplay of Oct 7 2107756788649230714 (no separate post). Remaining NOT FOUND 31 (replies 27 + originals 4); the posts-tab sweep also found none of the 4 originals, so all 31 are closed as unrecovered after all routes (windows, phrase search, thread views, reply tab, posts tab).",
       "note": "統合バッチ19補足で統合した。"
     }
   },
@@ -27284,7 +27284,7 @@
   "status": "running",
   "unacquired_days": [],
   "unacquired_note": "残穴パス（2026-11-05）で日窓はすべて少なくとも1回は末尾まで消化し、実質投稿の個別検証は一巡した。残る留保は partial_progress.remaining_holes の通りであり、1月分は完了（留保つき）として扱う",
-  "updated_at": "2026-11-07T21:13:50+09:00",
+  "updated_at": "2026-11-07T21:33:49+09:00",
   "unconfirmed_sweep_queue": {
     "ordered_by": "ユーザー指示 2026-11-06 21:09 JST「未確認のものも必ず実施してください」",
     "trigger": "7月分統合（統合デリゲート完了と月次報告）の直後に、同一ブラウザタスク（@muse_ksk セッション、読み取り専用）へ棚卸し便として派遣する。8月分の遡行より前に実施する",
