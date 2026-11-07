@@ -1,0 +1,1398 @@
+{
+ "annotations": {
+  "2072005620975145121": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072011642481549627": {
+   "decision": "substantive",
+   "slug": "book-is-refined-typescript-course",
+   "links": "none"
+  },
+  "2072020143849210175": {
+   "decision": "substantive",
+   "slug": "daily-wiki-podcast-plan",
+   "links": "none"
+  },
+  "2072042214188847178": {
+   "decision": "substantive",
+   "slug": "wizard-skill-setup-cli",
+   "links": "media"
+  },
+  "2072042422440226956": {
+   "decision": "minor",
+   "links": "media"
+  },
+  "2072042483337306352": {
+   "decision": "minor",
+   "links": "media"
+  },
+  "2072057169625616777": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072063697090990424": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072143747740008491": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "同意だけの断片（「その通り、そうなる」）で、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2072144163374551521": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072221214601343350": {
+   "decision": "substantive",
+   "slug": "dont-overload-agents-md-context-pointer",
+   "links": "none"
+  },
+  "2072221324735291476": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "感謝だけの断片（「ありがとう、ニック」）で、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2072221402757804334": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072221493514142047": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072221750876602525": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072238508731670533": {
+   "decision": "substantive",
+   "slug": "context-vocab-pointer-rule",
+   "links": "none"
+  },
+  "2072247137379742174": {
+   "decision": "substantive",
+   "slug": "wizard-built-podcast-infra",
+   "links": "none"
+  },
+  "2072248509013598303": {
+   "decision": "minor",
+   "links": "media"
+  },
+  "2072249110258651495": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072256202793222553": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "同意だけの断片（「それは正しい」）で、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2072258926519730249": {
+   "decision": "substantive",
+   "slug": "wiki-not-full-context-window",
+   "links": "none"
+  },
+  "2072261576770437392": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072263530934366531": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072264322374361589": {
+   "decision": "substantive",
+   "slug": "compact-clear-handoff-mental-models",
+   "links": "none"
+  },
+  "2072275002783613300": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072276872730230903": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072289804725735544": {
+   "decision": "substantive",
+   "slug": "verbosity-missing-shared-language-grill-with-docs",
+   "links": "none"
+  },
+  "2072320135382073778": {
+   "decision": "substantive",
+   "slug": "agent-managed-wiki-best-decision",
+   "links": "none"
+  },
+  "2072324464407117976": {
+   "decision": "substantive",
+   "slug": "wiki-pruning-interview-plan",
+   "links": "none"
+  },
+  "2072327391276408893": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072327905523151320": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072330058832715837": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072338003301699886": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072342658089971973": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072343173595029659": {
+   "decision": "substantive",
+   "slug": "research-skill-proposal",
+   "links": "media"
+  },
+  "2072344347316474030": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072348668598927772": {
+   "decision": "substantive",
+   "slug": "decision-mapping-skill-proposal",
+   "links": "none"
+  },
+  "2072358017966694583": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "同意と評価の断片（「そう、少し原始的だ」）で対象が文脈に依存し、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2072379135268143163": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072388731969917328": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072389084622798917": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072391000706662641": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072413217574326605": {
+   "decision": "minor",
+   "links": "media"
+  },
+  "2072439606394462470": {
+   "decision": "substantive",
+   "slug": "agents-md-scars-too-broad-pointers",
+   "links": "none"
+  },
+  "2072439857935221124": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072564691168026964": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072599827540578664": {
+   "decision": "substantive",
+   "slug": "wayfinder-name-decided-orchestrator",
+   "links": "none"
+  },
+  "2072601303927160997": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072604084956221483": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072606502095814668": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072623114219835733": {
+   "decision": "substantive",
+   "slug": "to-prd-to-spec-to-issues-to-tickets-rename",
+   "links": "none"
+  },
+  "2072625252144730215": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072625291990532165": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072627018202538280": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072629917779439875": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072630005591404940": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072635175339532774": {
+   "decision": "minor",
+   "links": "media"
+  },
+  "2072638587267387803": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072657344949887340": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072657439535624674": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072661085866316268": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "反対の断片（「強く反対する」）のみで、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2072664021371678738": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072680599802831258": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072681519156527107": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072696761504669921": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "相づちの断片（「いつも通りだ」）のみで、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2072696880350249274": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072715921114665268": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072716979195326905": {
+   "decision": "substantive",
+   "slug": "wayfinder-skill-course-planning",
+   "links": "none"
+  },
+  "2072719678087070205": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "感謝だけの断片（「フォローしてくれてありがとう」）で、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2072743476765012080": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072774233453638136": {
+   "decision": "substantive",
+   "slug": "symlink-skills-token-cost",
+   "links": "none"
+  },
+  "2072774972414566614": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072775050168598779": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072791481530601913": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072792309150736800": {
+   "decision": "substantive",
+   "slug": "claude-bg-agents-tip",
+   "links": "none"
+  },
+  "2072792311184949526": {
+   "decision": "minor",
+   "links": "media"
+  },
+  "2072925076899467694": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072925280507720068": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "称賛だけの断片（「すごい、とてもいい」）で、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2072925442382643217": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072925960131809516": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072926203682406427": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072961646079729882": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072974002235011469": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072985928990138389": {
+   "decision": "substantive",
+   "slug": "claude-handoff-harness-not-skill",
+   "links": "none"
+  },
+  "2072988266253406568": {
+   "decision": "substantive",
+   "slug": "wayfinder-prototype-course-editor-modal",
+   "links": "media"
+  },
+  "2072990220358701142": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "返答の断片（「できたら」）のみで、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2072996604018143557": {
+   "decision": "substantive",
+   "slug": "model-classification-harder-fable-glm",
+   "links": "none"
+  },
+  "2072999535068983359": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2072999606749720606": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2073013428847854023": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2073078353729347818": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2073139215332782297": {
+   "decision": "substantive",
+   "slug": "user-invoked-skills-effect-review",
+   "links": "none"
+  },
+  "2073139502596383162": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2073140298671091947": {
+   "decision": "substantive",
+   "slug": "skill-evals-hard-understatement",
+   "links": "none"
+  },
+  "2073141475454390440": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2073142499204366474": {
+   "decision": "substantive",
+   "slug": "eval-difficulty-classifier-agent-skill",
+   "links": "none"
+  },
+  "2073142582423564517": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "同意だけの断片（「全体として、eval は難しいことに同意する」）で、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2073143668341387630": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2073144074412978453": {
+   "decision": "substantive",
+   "slug": "eval-not-unit-test-of-effort",
+   "links": "none"
+  },
+  "2073292341775909140": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2073308461144715637": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2073345455031726282": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2073376906427183590": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "感想の断片（「自分もここに考えがある」）のみで主張の内容を形成せず、リンク／メディアも無いため"
+  },
+  "2073401892542050776": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2073403421646852454": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2073458834505347154": {
+   "decision": "substantive",
+   "slug": "agents-md-essential-primitive-misused",
+   "links": "none"
+  },
+  "2073473197991715246": {
+   "decision": "substantive",
+   "slug": "delete-agents-md-pointer-index-prune",
+   "links": "none"
+  },
+  "2073521844913602783": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2073526967568081001": {
+   "decision": "substantive",
+   "slug": "writing-skills-quality-not-speed",
+   "links": "none"
+  },
+  "2073711736838918436": {
+   "decision": "substantive",
+   "slug": "code-review-reading-scale",
+   "links": "none"
+  },
+  "2073712940692242594": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2073763576074928228": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2073769544087208148": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "同意だけの断片（「同意する、何も変わらない」）で、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2073811512938868814": {
+   "decision": "substantive",
+   "slug": "wayfinder-prd-secondary-to-primary",
+   "links": "media"
+  },
+  "2073821471588106608": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2073825244347801859": {
+   "decision": "substantive",
+   "slug": "wayfinder-map-parallel-tickets-prd",
+   "links": "none"
+  },
+  "2073828629566431625": {
+   "decision": "substantive",
+   "slug": "separate-implementation-review-sessions",
+   "links": "none"
+  },
+  "2073828961381937245": {
+   "decision": "minor",
+   "links": "media"
+  },
+  "2073829316555657241": {
+   "decision": "substantive",
+   "slug": "fable-factual-hallucinations-never-trust-llm",
+   "links": "none"
+  },
+  "2073830135824875663": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2073865769176162392": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2073866163063275984": {
+   "decision": "substantive",
+   "slug": "fable-same-failure-modes",
+   "links": "none"
+  },
+  "2073866345618158873": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2073867318858289406": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2073867440686014635": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2073867527159939197": {
+   "decision": "minor",
+   "links": "media"
+  },
+  "2073867607850074395": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2073868414045581393": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2073868682531307983": {
+   "decision": "substantive",
+   "slug": "skepticism-unsourced-llm-claims",
+   "links": "none"
+  },
+  "2073869558817980530": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074049429040930966": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074049885981065246": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074050028595745053": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074050154047369244": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074050315775574400": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074052255397839165": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074053139385225650": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074060484047712521": {
+   "decision": "substantive",
+   "slug": "tee-dev-server-output-agents-md-pointer",
+   "links": "none"
+  },
+  "2074070772956447231": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074103494525550883": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074139429090873682": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074141461289795639": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074142501317890435": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074144273822265428": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "応答の断片（「言ってもいない言葉を引用して返されても」）で、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2074147715210997924": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074149038266449959": {
+   "decision": "substantive",
+   "slug": "skills-v11-preview",
+   "links": "none"
+  },
+  "2074149669827907902": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074150448580132869": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074150517047963942": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074151015608123752": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074152104332087365": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074154130294124756": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074155434324177388": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074155535016882531": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074157588925575237": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074159255469306011": {
+   "decision": "substantive",
+   "slug": "grill-me-attribution-handling",
+   "links": "none"
+  },
+  "2074182981166535149": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074195268409372693": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074218527884464523": {
+   "decision": "substantive",
+   "slug": "writing-great-skills-beyond-skills",
+   "links": "none"
+  },
+  "2074220673732391107": {
+   "decision": "substantive",
+   "slug": "grill-me-skills-sh-ranking-5th",
+   "links": "media"
+  },
+  "2074229179097170415": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074383672308822276": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074396093387846134": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074410117156557275": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074428775031353493": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074446031618453910": {
+   "decision": "substantive",
+   "slug": "claude-code-proxy-tool-question",
+   "links": "none"
+  },
+  "2074446749045772680": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074447334650302971": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074447505719275762": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074447573406949783": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074460338288746582": {
+   "decision": "substantive",
+   "slug": "claude-code-proxy-bloat-quest",
+   "links": "none"
+  },
+  "2074464823232888987": {
+   "decision": "substantive",
+   "slug": "kill-claude-code-system-prompt-bloat",
+   "links": "media"
+  },
+  "2074468145109058037": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074468772224614412": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074470775940100204": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074470949508796802": {
+   "decision": "minor",
+   "links": "media"
+  },
+  "2074483775493247182": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074503581504311756": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074508978587934871": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074512567913918524": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "時期の断片（「おそらく明日」）のみで、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2074512745681035559": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074519686201348408": {
+   "decision": "substantive",
+   "slug": "to-issues-expand-migrate-contract",
+   "links": "media"
+  },
+  "2074524896667856964": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074535914588590379": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074536796675772725": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "相づちの1語（「Maybe!」）のみで、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2074554856426070063": {
+   "decision": "minor",
+   "links": "media"
+  },
+  "2074578998592450561": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074582321403949457": {
+   "decision": "substantive",
+   "slug": "dependency-cruiser-deep-modules",
+   "links": "media"
+  },
+  "2074582483564183891": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074582920744800459": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074597716286447750": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "同意だけの断片（「同意、私も好きではない」）で、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2074598435559272609": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074598961025785939": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074603389200089379": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074756274978161019": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074775109353538006": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074779444460355592": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074779664585801959": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074779828281061874": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074793537359454582": {
+   "decision": "substantive",
+   "slug": "skills-org-adoption-question",
+   "links": "none"
+  },
+  "2074845283909820820": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074860312423997800": {
+   "decision": "substantive",
+   "slug": "mattpocock-skills-v11-release",
+   "links": "media"
+  },
+  "2074862457336533264": {
+   "decision": "substantive",
+   "slug": "ai-coding-crash-course-announcement",
+   "links": "media"
+  },
+  "2074864045245469158": {
+   "decision": "minor",
+   "links": "media"
+  },
+  "2074864144210096156": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074867829669540157": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074872642608288184": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "理由への言及の断片（「それが自分を納得させた理由」）のみで主張の内容を形成せず、リンク／メディアも無いため"
+  },
+  "2074872910720737355": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074874811096916065": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074874888922251774": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074878991631106150": {
+   "decision": "substantive",
+   "slug": "cognitive-load-vs-context-load",
+   "links": "none"
+  },
+  "2074879065408860228": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074882273942331628": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "称賛の断片（「会話とのつながりは分からないが良いね」）で、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2074920504289264068": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "感嘆だけの断片（「So cool!」）で、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2074920578532663661": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074921508141465714": {
+   "decision": "substantive",
+   "slug": "setup-skills-custom-issue-tracker",
+   "links": "none"
+  },
+  "2074923800043376800": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "同意の断片（「そうだ、これが出荷されたら」）で、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2074923924886884547": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074924112653234278": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074924326093004951": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "1語の断片（「I shan't」）のみで、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2074925664017265131": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074957396930158779": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074957738103161060": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074957977857982649": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2074959177655402806": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "称賛だけの断片（「Cool idea!」）で、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2074959349156315533": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075082407082852832": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075082485151527361": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075082548804243839": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075082940082479428": {
+   "decision": "substantive",
+   "slug": "full-flow-wayfinder-to-code-review",
+   "links": "none"
+  },
+  "2075097320824139924": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075103329911194002": {
+   "decision": "substantive",
+   "slug": "teach-morning-tea-metaphors",
+   "links": "media"
+  },
+  "2075106497176981692": {
+   "decision": "substantive",
+   "slug": "code-is-cheap-phrase-critique",
+   "links": "none"
+  },
+  "2075106565145694265": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "同意だけの断片（「そうだ、それがその役割」）で、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2075131676707971389": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "感嘆の1語（「Fantastic!」）のみで、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2075131822904672259": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "同意の断片（「100% true」）のみで、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2075137501560246748": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075138165858288122": {
+   "decision": "substantive",
+   "slug": "teach-works-in-claude-cowork",
+   "links": "media"
+  },
+  "2075145664263029119": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075149990658191668": {
+   "decision": "substantive",
+   "slug": "agent-harness-environment-definition",
+   "links": "media"
+  },
+  "2075151883837071632": {
+   "decision": "minor",
+   "links": "media"
+  },
+  "2075154912254501264": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075156591196704790": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075165134691992029": {
+   "decision": "substantive",
+   "slug": "ai-pr-descriptions-moratorium-rebuttal",
+   "links": "none"
+  },
+  "2075165324408713248": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "挨拶の断片（「9月に会いましょう」）のみで、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2075165738386559275": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075166355070886169": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075177657965113649": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075185368572276984": {
+   "decision": "substantive",
+   "slug": "readability-not-subjective",
+   "links": "none"
+  },
+  "2075205451021426895": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "否定の1語（「No!」）のみで、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2075213224216010926": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075216313891291565": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075218406266036236": {
+   "decision": "substantive",
+   "slug": "skills-tutorial-video-full-flow",
+   "links": "media"
+  },
+  "2075218408824561984": {
+   "decision": "minor",
+   "links": "media"
+  },
+  "2075225168247468337": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "同意だけの断片（「そうだ、それは確かに本質的な部分」）で、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2075230223986053468": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075233243838697883": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075233353993789675": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "同意の1語（「Yes」）のみで、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2075233620235604477": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075250791674257685": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075250865674318137": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075251141311418498": {
+   "decision": "minor",
+   "links": "media"
+  },
+  "2075251319019884799": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "反応の断片（「知ってよかった、自分も試すべきだ」）のみで、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2075251509151854886": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075251689297227940": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075251790128246829": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075253897879273815": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075256127361630498": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075272197925396669": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075278283877294166": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075278497887449276": {
+   "decision": "substantive",
+   "slug": "push-friction-left",
+   "links": "none"
+  },
+  "2075279087023653018": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075284584661475564": {
+   "decision": "substantive",
+   "slug": "team-agent-session-metrics-oss-prs",
+   "links": "none"
+  },
+  "2075284710071140688": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075288579002044769": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075312312974508401": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075315723631497705": {
+   "decision": "substantive",
+   "slug": "personal-wiki-podcast-cli-update",
+   "links": "none"
+  },
+  "2075320900958724487": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075323197562442229": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075325878800634280": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "評価の断片（「害にはならない」）のみで、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2075330437614846243": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075330569529893037": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075330677222814191": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075493779318980843": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075494296875126971": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075494652145287540": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075495703028142364": {
+   "decision": "substantive",
+   "slug": "custom-skills-install-cli-proposal",
+   "links": "none"
+  },
+  "2075497710103261437": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075497888793206957": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "相づちの1語（「isntit」）のみで、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2075499301430546547": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075505624096350655": {
+   "decision": "substantive",
+   "slug": "deep-modules-setup-skill",
+   "links": "media"
+  },
+  "2075505851771584945": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075507268150284374": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075508268152082551": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075508942021476489": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "同意の1語（「Exactamundo」）のみで、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2075509408407134582": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075515115651084393": {
+   "decision": "substantive",
+   "slug": "skills-distribute-good-practice-bet",
+   "links": "none"
+  },
+  "2075516859986624970": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075517083786395852": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075523910766878868": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "名詞の1語（「Complement」）のみで、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2075528720106840107": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075566935358546409": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "感想の断片（「聞けて嬉しい」）のみで、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2075567105726910630": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075567206985789790": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2075569153633575151": {
+   "decision": "minor",
+   "links": "none"
+  }
+ },
+ "oos_judgments": {
+  "2072344187383562256": {
+   "decision": "exclude",
+   "reason": "感嘆の1語（「Dang」）のみで、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2072610478476464579": {
+   "decision": "exclude",
+   "reason": "拍手の絵文字のみで、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2072623736327487672": {
+   "decision": "exclude",
+   "reason": "同意の1語（「100%」）のみで、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2072924886482166158": {
+   "decision": "exclude",
+   "reason": "感嘆だけの短い返信（「Neat idea!」）で、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2072925555465314428": {
+   "decision": "exclude",
+   "reason": "感嘆だけの短い返信（「I do! Hooray!」）で、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2072926081653322046": {
+   "decision": "exclude",
+   "reason": "感嘆の1語（「Amazing!」）のみで、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2072983830927974780": {
+   "decision": "exclude",
+   "reason": "感嘆の1語（「Incredible」）のみで、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2073139685153448183": {
+   "decision": "exclude",
+   "reason": "称賛の1語（「Nice」）のみで、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2073143932683272490": {
+   "decision": "exclude",
+   "reason": "同意だけの短い返信（「I agree with all of that 👌」）で、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2073345532282446059": {
+   "decision": "exclude",
+   "reason": "数値の断片（「50/50」）のみで、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2073461113954377830": {
+   "decision": "exclude",
+   "reason": "同意の1語（「Agree」）のみで、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2073807001499406621": {
+   "decision": "exclude",
+   "reason": "称賛の1語（「Beautiful」）のみで、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2073865423762739381": {
+   "decision": "exclude",
+   "reason": "数値の1語（「40k」）のみで、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2073887064219672631": {
+   "decision": "exclude",
+   "reason": "同意の1語（「Yes」）のみで、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2074155499512041732": {
+   "decision": "exclude",
+   "reason": "同意の1語（「Yep!」）のみで、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2074166696701513752": {
+   "decision": "exclude",
+   "reason": "同意の1語（「Yes」）のみで、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2074239747262681376": {
+   "decision": "exclude",
+   "reason": "逆さ顔の絵文字のみで、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2074496792410878377": {
+   "decision": "exclude",
+   "reason": "称賛だけの短い返信（「Great idea!」）で、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  }
+ }
+}

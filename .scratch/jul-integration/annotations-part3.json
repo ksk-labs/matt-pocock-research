@@ -1,0 +1,1154 @@
+{
+ "annotations": {
+  "2082851323771326681": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082880629092347942": {
+   "decision": "substantive",
+   "slug": "review-with-positive-instructions-not-negative",
+   "links": "none"
+  },
+  "2082885965798920502": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082886149333258415": {
+   "decision": "substantive",
+   "slug": "llms-bad-at-negative-instructions-code-review-works",
+   "links": "none"
+  },
+  "2082886831750688808": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082915624087425485": {
+   "decision": "minor",
+   "links": "media"
+  },
+  "2082918166078865618": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082918384606314949": {
+   "decision": "substantive",
+   "slug": "wayfinder-team-shared-tracker-nested-maps",
+   "links": "none"
+  },
+  "2082918470103048413": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082925086546235461": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2083102438022656140": {
+   "decision": "substantive",
+   "slug": "prefers-light-meet-them-where-they-are-selling",
+   "links": "none"
+  },
+  "2083111661225820497": {
+   "decision": "substantive",
+   "slug": "opus-5-jargon-shared-language-grill-with-docs",
+   "links": "none"
+  },
+  "2083115194268438833": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2083115603854766122": {
+   "decision": "minor",
+   "links": "media"
+  },
+  "2083133631862624283": {
+   "decision": "substantive",
+   "slug": "shared-agreed-language-reduces-redundancy-alignment",
+   "links": "none"
+  },
+  "2083133786833740004": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2083146971506745662": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2083154520096362966": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "感謝と作業中である旨だけの返信（「ありがとう、取り組んでいる」）で、完結した主張・質問を形成せず、リンク／メディアも無いため"
+  },
+  "2083188543946457451": {
+   "decision": "substantive",
+   "slug": "wayfinder-video-fastest-to-100k-views",
+   "links": "media"
+  },
+  "2083192182517748214": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2083192304316158272": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2083193329504616457": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2083195552703943148": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2079249749996081509": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "メンションのみの短い返信（「cc @joelhooks」）で、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2079317125638783180": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2079318617041035618": {
+   "decision": "substantive",
+   "slug": "claude-code-plugin-approved-managed-skill-install",
+   "links": "none"
+  },
+  "2079501025434550624": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2079506509411635549": {
+   "decision": "substantive",
+   "slug": "greenfield-codebases-do-not-exist-all-brownfield",
+   "links": "none"
+  },
+  "2079507298163048788": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2079534578285371544": {
+   "decision": "substantive",
+   "slug": "filmed-grill-me-lesson-46-questions",
+   "links": "none"
+  },
+  "2079539388749369680": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "スキル名（/implement）のみの一語ポインタで、主張・質問が無く、リンク／メディアも無いため"
+  },
+  "2079542127139160542": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2079546611101733097": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2079576626535256194": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2079607280350191733": {
+   "decision": "substantive",
+   "slug": "effect-from-20-features-to-queues-concurrency-staple",
+   "links": "none"
+  },
+  "2079679893479018727": {
+   "decision": "substantive",
+   "slug": "why-breaks-ties-prefers-interview-over-small-talk",
+   "links": "none"
+  },
+  "2079830440869855606": {
+   "decision": "substantive",
+   "slug": "claude-ai-chat-underpowered-vs-claude-code",
+   "links": "media"
+  },
+  "2079845268707516835": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2079852909282435421": {
+   "decision": "substantive",
+   "slug": "submitting-codex-plugin-for-skills",
+   "links": "none"
+  },
+  "2079879414297330146": {
+   "decision": "substantive",
+   "slug": "decision-tree-when-stuck-at-end-of-work-chunk",
+   "links": "media"
+  },
+  "2079882858655535402": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2079887646403280928": {
+   "decision": "substantive",
+   "slug": "clear-equals-new-session-no-state-in-terminal",
+   "links": "none"
+  },
+  "2079892366786277377": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2079892484075688305": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "同意だけの断片（「おそらく本当だ」）で、対象が単独では特定できず、完結した主張・質問を形成せず、リンク／メディアも無いため"
+  },
+  "2079892900175864207": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2079893804039942502": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2079900522853626241": {
+   "decision": "substantive",
+   "slug": "handoff-narrow-use-new-harness-directory-mid-phase",
+   "links": "none"
+  },
+  "2079901836845154532": {
+   "decision": "substantive",
+   "slug": "prefers-compact-unless-handoff-portability-needed",
+   "links": "none"
+  },
+  "2079902001354158183": {
+   "decision": "substantive",
+   "slug": "pausing-at-natural-break-is-the-phase-boundary",
+   "links": "none"
+  },
+  "2079918840511631791": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2079918909872890361": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "メンション（@tldraw）のみで、完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2079925132001194205": {
+   "decision": "substantive",
+   "slug": "harnesses-promise-context-handling-none-seen-working",
+   "links": "none"
+  },
+  "2079926515257520400": {
+   "decision": "substantive",
+   "slug": "split-plan-into-spec-and-tickets",
+   "links": "none"
+  },
+  "2079926855788855524": {
+   "decision": "substantive",
+   "slug": "multi-phase-plan-spec-destination-tickets-journey",
+   "links": "none"
+  },
+  "2079926961313345825": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2079937400306868441": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2079940415122178140": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2079942782295093317": {
+   "decision": "substantive",
+   "slug": "wayfinder-used-as-planner-or-as-implementer",
+   "links": "none"
+  },
+  "2079943049921146894": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2079949437254705436": {
+   "decision": "substantive",
+   "slug": "dislikes-memory-systems-prefers-stateless-harness",
+   "links": "none"
+  },
+  "2079952609419407431": {
+   "decision": "minor",
+   "links": "media"
+  },
+  "2079999765350171119": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2080000544102375889": {
+   "decision": "substantive",
+   "slug": "to-spec-to-tickets-fit-afk-agents",
+   "links": "none"
+  },
+  "2080001909486682311": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2080042258670252518": {
+   "decision": "minor",
+   "links": "media"
+  },
+  "2080042422688481454": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2080044920501342366": {
+   "decision": "substantive",
+   "slug": "spec-tickets-belong-in-issues-not-local-markdown",
+   "links": "none"
+  },
+  "2080048263667831027": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2080183646254752194": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2080191683279360079": {
+   "decision": "substantive",
+   "slug": "smart-zone-150k-compact-only-at-phase-boundaries",
+   "links": "none"
+  },
+  "2080198102267343243": {
+   "decision": "substantive",
+   "slug": "pi-harness-based-on-wayfinder-on-release-list",
+   "links": "none"
+  },
+  "2080228104497201628": {
+   "decision": "substantive",
+   "slug": "seeking-cli-for-managing-multiple-agents-in-terminal",
+   "links": "none"
+  },
+  "2080228481133072660": {
+   "decision": "substantive",
+   "slug": "herdr-unusable-wispr-flow-paste-bug-on-windows",
+   "links": "none"
+  },
+  "2080251950281429028": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2080274002967204310": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2080274176359768263": {
+   "decision": "substantive",
+   "slug": "drawing-decision-tree-led-to-more-manual-compacting",
+   "links": "none"
+  },
+  "2080277204970143986": {
+   "decision": "substantive",
+   "slug": "pattern-agent-cli-for-editing-custom-ui-for-viewing",
+   "links": "none"
+  },
+  "2080279667479585173": {
+   "decision": "substantive",
+   "slug": "considering-writing-great-skills-becomes-writing-for-agents",
+   "links": "none"
+  },
+  "2080283071593545898": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2080286071741460739": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2080290080543895635": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2080290135241826640": {
+   "decision": "minor",
+   "links": "media"
+  },
+  "2080549567288795412": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2080573297557721316": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2080576449933644071": {
+   "decision": "substantive",
+   "slug": "do-not-blame-model-when-harness-fix-is-easy",
+   "links": "none"
+  },
+  "2080675075397685300": {
+   "decision": "substantive",
+   "slug": "goal-wishlist-many-tasks-compact-between-completion",
+   "links": "none"
+  },
+  "2080675623232495985": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2080678109804741043": {
+   "decision": "substantive",
+   "slug": "mid-task-compact-is-brutal-tried-it",
+   "links": "none"
+  },
+  "2080678327086465028": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2080678376562475416": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2080704113201893589": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2080707614095139144": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2080708852228456585": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2080748648120439249": {
+   "decision": "substantive",
+   "slug": "opus-5-no-special-opinion-well-designed-harness",
+   "links": "none"
+  },
+  "2080760177494577332": {
+   "decision": "substantive",
+   "slug": "generic-review-skill-hard-needs-curated-standards",
+   "links": "none"
+  },
+  "2080760324945301917": {
+   "decision": "substantive",
+   "slug": "own-code-review-delegates-to-standards-and-spec",
+   "links": "none"
+  },
+  "2080763436783259992": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2080901797376307563": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2080901890322080071": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2080905425449308448": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2080913962137215470": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "相づちだけの断片（「ちょうどこのことを考えていた」）で、完結した主張・質問を形成せず、リンク／メディアも無いため"
+  },
+  "2080990416069935328": {
+   "decision": "substantive",
+   "slug": "chorizo-salad-sandwich-llm-behaviour-metaphor",
+   "links": "none"
+  },
+  "2080990652204982456": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "同意だけの断片（「その通りだ」）で、完結した主張・質問を形成せず、リンク／メディアも無いため"
+  },
+  "2080990787236487176": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2080994568778944957": {
+   "decision": "minor",
+   "links": "media"
+  },
+  "2080995054043193661": {
+   "decision": "substantive",
+   "slug": "we-are-all-engineering-managers-now-strategists",
+   "links": "none"
+  },
+  "2081103551141499289": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2081103647702724772": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2081105631591698694": {
+   "decision": "substantive",
+   "slug": "vessel-useful-when-empty-context-window-same",
+   "links": "none"
+  },
+  "2081125731019465195": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2081436097402298436": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2081436341078839318": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2081447569293516935": {
+   "decision": "substantive",
+   "slug": "do-not-over-rely-on-specific-model-they-come-and-go",
+   "links": "none"
+  },
+  "2081455636408078708": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2081455769564701021": {
+   "decision": "substantive",
+   "slug": "run-afk-accept-latency-speed-up-the-environment",
+   "links": "none"
+  },
+  "2081473558698492060": {
+   "decision": "substantive",
+   "slug": "get-grilled-before-you-build",
+   "links": "none"
+  },
+  "2081474728913510855": {
+   "decision": "substantive",
+   "slug": "aligning-after-building-costs-far-more-waiter-metaphor",
+   "links": "none"
+  },
+  "2081475376383979929": {
+   "decision": "substantive",
+   "slug": "prototype-without-grilling-first-was-terrible-lesson",
+   "links": "none"
+  },
+  "2081475524128383293": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2081482446566998172": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2081485598095786372": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2081655893427450117": {
+   "decision": "substantive",
+   "slug": "keep-skills-light-small-skills-survive-model-change",
+   "links": "none"
+  },
+  "2081656305043857437": {
+   "decision": "substantive",
+   "slug": "good-codebase-easy-to-change-without-breaking",
+   "links": "none"
+  },
+  "2081656338543775896": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2081672829016084727": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2081676095368085646": {
+   "decision": "substantive",
+   "slug": "plan-mode-rushes-to-plans-and-assets",
+   "links": "none"
+  },
+  "2081682593179672617": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2081685158915109161": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2081702807753703823": {
+   "decision": "substantive",
+   "slug": "code-is-agent-environment-garbage-in-garbage-out",
+   "links": "none"
+  },
+  "2081703888889987554": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2081708568743473238": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2081712536173383832": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "スキル名（/codebase-design）のみの一語ポインタで、主張・質問が無く、リンク／メディアも無いため"
+  },
+  "2081728682322723171": {
+   "decision": "minor",
+   "links": "media"
+  },
+  "2081731202877157614": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2081739847912378406": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2081762573670613421": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2081766519642423807": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2081766847477666147": {
+   "decision": "substantive",
+   "slug": "teleprompter-first-day-filming-less-tiring-better-quality",
+   "links": "none"
+  },
+  "2081767421598204003": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2081768373721985302": {
+   "decision": "substantive",
+   "slug": "custom-editor-teleprompter-sync-personal-software",
+   "links": "none"
+  },
+  "2081771165060571302": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2081773309599822321": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2081775436778844193": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "同意だけの断片（「同じだ」）で、完結した主張・質問を形成せず、リンク／メディアも無いため"
+  },
+  "2081786578213478483": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "否定だけの断片（「もちろん違う」）で、対象が単独では特定できず、完結した主張・質問を形成せず、リンク／メディアも無いため"
+  },
+  "2081796528260198766": {
+   "decision": "substantive",
+   "slug": "showing-final-state-early-rushes-agent-plan-mode-flaw",
+   "links": "none"
+  },
+  "2081802193271705612": {
+   "decision": "substantive",
+   "slug": "skills-already-minimal-primitives-converge-plan-build-review",
+   "links": "none"
+  },
+  "2081806240255037516": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2081826481160761376": {
+   "decision": "substantive",
+   "slug": "skills-enable-people-not-agent-owning-process",
+   "links": "none"
+  },
+  "2082014998587408556": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082015891915448499": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082022401647210952": {
+   "decision": "substantive",
+   "slug": "llm-wiki-useful-personally-not-yet-for-code-questions",
+   "links": "none"
+  },
+  "2082028549125624164": {
+   "decision": "substantive",
+   "slug": "skills-now-claude-code-plugin-no-manual-sync",
+   "links": "none"
+  },
+  "2082030282547265798": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082032592149193201": {
+   "decision": "minor",
+   "links": "media"
+  },
+  "2082032745325170693": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082036894217441499": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082037035536105526": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082043744736485442": {
+   "decision": "substantive",
+   "slug": "initially-opposed-managed-install-gave-in-to-demand",
+   "links": "none"
+  },
+  "2082043793704960236": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082043922855993396": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082060853319213481": {
+   "decision": "substantive",
+   "slug": "agents-md-pruning-section-longest-deepest-course-video",
+   "links": "none"
+  },
+  "2082071519325274113": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082076477018005644": {
+   "decision": "substantive",
+   "slug": "plan-mode-does-not-plan-enough-grill-me-helps",
+   "links": "none"
+  },
+  "2082080647166722356": {
+   "decision": "substantive",
+   "slug": "adrs-good-plans-are-dead-wood",
+   "links": "none"
+  },
+  "2082080770227609830": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082083915116720472": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082085429566693725": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082087683757629538": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082090265834037360": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082092243360293212": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082099249374732378": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082100294960152753": {
+   "decision": "substantive",
+   "slug": "nothing-beats-starting-a-wayfinder-session",
+   "links": "none"
+  },
+  "2082100694970949745": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082428884570538345": {
+   "decision": "substantive",
+   "slug": "considering-emoji-in-grilling-for-batch-questions",
+   "links": "media"
+  },
+  "2082429670834757887": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082429774253715955": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082430190462894170": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082430949891985627": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082431973084012767": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082445901612650558": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082446168362021233": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082454759550627904": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082454807516696853": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082456028717654525": {
+   "decision": "substantive",
+   "slug": "another-overwhelming-spec-from-wayfinder-to-spec",
+   "links": "media"
+  },
+  "2082456422428586316": {
+   "decision": "substantive",
+   "slug": "skills-mostly-disable-model-invocation-600-token-load",
+   "links": "none"
+  },
+  "2082458449539899869": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082460649922175311": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082470683712360592": {
+   "decision": "substantive",
+   "slug": "test-seams-agreed-in-to-spec-checked-in-review",
+   "links": "none"
+  },
+  "2082151211990487051": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "バージョン名（「v1.2」）の1語のみで、完結した主張・質問を形成せず、リンク／メディアも無いため"
+  },
+  "2082151253975449924": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082151299479474272": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082151432803782862": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082151524927504429": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082163089961529682": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082203667948503417": {
+   "decision": "substantive",
+   "slug": "ask-matt-needs-improvement-map-issues-use-wayfinder",
+   "links": "none"
+  },
+  "2082206769304961266": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082214494114132032": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082353046370046400": {
+   "decision": "substantive",
+   "slug": "plan-mode-drops-asset-rushing-prompt-claude-code",
+   "links": "none"
+  },
+  "2082353237185765648": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082353677344362505": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "称賛だけの断片（「なんて素晴らしい仕事だ」）で、完結した主張・質問を形成せず、リンク／メディアも無いため"
+  },
+  "2082369395616075927": {
+   "decision": "substantive",
+   "slug": "renamed-to-writing-for-agents-confirmed",
+   "links": "none"
+  },
+  "2082418101916741978": {
+   "decision": "substantive",
+   "slug": "told-my-agent-you-are-absolutely-right",
+   "links": "none"
+  },
+  "2082493938343043457": {
+   "decision": "substantive",
+   "slug": "wayfinder-decisions-then-to-spec-then-afk-handoff",
+   "links": "none"
+  },
+  "2082495441183154233": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082501090453458974": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082515122224878060": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082520244464083263": {
+   "decision": "substantive",
+   "slug": "designed-for-afk-work-uses-sandcastle",
+   "links": "none"
+  },
+  "2082525605954834591": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082527109914775955": {
+   "decision": "substantive",
+   "slug": "grill-with-docs-single-session-wayfinder-multi-session",
+   "links": "none"
+  },
+  "2082527279511450028": {
+   "decision": "substantive",
+   "slug": "delete-spec-when-done-that-is-not-sdd",
+   "links": "none"
+  },
+  "2082528210319745433": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082537296964792734": {
+   "decision": "substantive",
+   "slug": "workflow-to-spec-to-tickets-implement-clear-between",
+   "links": "none"
+  },
+  "2082545875922882718": {
+   "decision": "substantive",
+   "slug": "inputs-synced-to-private-wiki-agent-to-manage-calendar",
+   "links": "none"
+  },
+  "2082546094861373541": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082546347622674752": {
+   "decision": "substantive",
+   "slug": "waterfall-wrong-fidelity-agile-right-fidelity-wayfinder",
+   "links": "none"
+  },
+  "2082547448413630502": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082548658440921166": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "感嘆だけの断片（「とても寂しい」）で、完結した主張・質問を形成せず、リンク／メディアも無いため"
+  },
+  "2082560787114041784": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082562900258852901": {
+   "decision": "substantive",
+   "slug": "added-icons-to-custom-tldraw-app-small-things-matter",
+   "links": "media"
+  },
+  "2082716260949696942": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082716789557928007": {
+   "decision": "minor",
+   "links": "media"
+  },
+  "2082746319873913337": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082748002226032666": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082774006189449355": {
+   "decision": "substantive",
+   "slug": "wayfinder-most-ambitious-projects-frontier-planning",
+   "links": "media"
+  },
+  "2082774008605364671": {
+   "decision": "minor",
+   "links": "media"
+  },
+  "2082775680249376914": {
+   "decision": "substantive",
+   "slug": "scoping-is-a-human-decision-map-has-out-of-scope",
+   "links": "none"
+  },
+  "2082776493311029373": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082777151091138794": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "冗談だけの断片（「君はクランカーだね」）で、完結した主張・質問を形成せず、リンク／メディアも無いため"
+  },
+  "2082784059978133809": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082791646719066564": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082792609810976962": {
+   "decision": "substantive",
+   "slug": "flush-out-uncertainty-before-implementation-prototype",
+   "links": "none"
+  },
+  "2082806413546430581": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082808019465707746": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "名詞句のみの断片（「極めて短いバースト状の活動」）で、動詞を欠き完結した主張・質問・指示を形成せず、リンク／メディアも無いため"
+  },
+  "2082808572870578552": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082812207851585903": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082812839903867282": {
+   "decision": "substantive",
+   "slug": "building-new-docs-site-for-skills-repo",
+   "links": "media"
+  },
+  "2082813200043503985": {
+   "decision": "exclude",
+   "links": "none",
+   "reason": "称賛だけの断片（「〜からの素晴らしいものだ」）で、完結した主張・質問を形成せず、リンク／メディアも無いため"
+  },
+  "2082814640623378587": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082817962965180761": {
+   "decision": "substantive",
+   "slug": "libraries-need-footgun-skills-not-usage-skills",
+   "links": "none"
+  },
+  "2082822681246736472": {
+   "decision": "minor",
+   "links": "none"
+  },
+  "2082827466943439128": {
+   "decision": "minor",
+   "links": "none"
+  }
+ },
+ "oos_judgments": {
+  "2083096017335927058": {
+   "decision": "exclude",
+   "reason": "スキル名1語のみの断片で、完結した主張・質問を形成せず、リンク／メディアも無いため対象外のまま"
+  },
+  "2083196512968823264": {
+   "decision": "exclude",
+   "reason": "完了を伝える1語のみの断片で、完結した主張・質問を形成せず、リンク／メディアも無いため対象外のまま"
+  },
+  "2079231193908687129": {
+   "decision": "exclude",
+   "reason": "同意のみの1語（「Yes!」）で、完結した主張・質問を形成せず、リンク／メディアも無いため対象外のまま"
+  },
+  "2079461987164061929": {
+   "decision": "exclude",
+   "reason": "肯定のみの1語（「Yes」）で、主張・質問が無く、リンク／メディアも無いため対象外のまま"
+  },
+  "2079497412909937062": {
+   "decision": "exclude",
+   "reason": "同意のみの1語（「Yes!」）で、完結した主張・質問を形成せず、リンク／メディアも無いため対象外のまま"
+  },
+  "2079506566634467746": {
+   "decision": "exclude",
+   "reason": "同意のみの1語（「Yessir」）で、主張・質問が無く、リンク／メディアも無いため対象外のまま"
+  },
+  "2079514084479803479": {
+   "decision": "exclude",
+   "reason": "同意のみの1語相当（「100%」）で、完結した主張・質問を形成せず、リンク／メディアも無いため対象外のまま"
+  },
+  "2079514124233462150": {
+   "decision": "exclude",
+   "reason": "否定のみの1語（「No」）で、完結した主張・質問を形成せず、リンク／メディアも無いため対象外のまま"
+  },
+  "2079892801920102424": {
+   "decision": "exclude",
+   "reason": "疑問詞1語（「Why?」）のみの断片で、単独では完結した質問を形成せず、リンク／メディアも無いため対象外のまま"
+  },
+  "2079904046001819752": {
+   "decision": "exclude",
+   "reason": "称賛のみの1語（「Niice」）で、主張・質問が無く、リンク／メディアも無いため対象外のまま"
+  },
+  "2080183322739646906": {
+   "decision": "exclude",
+   "reason": "絵文字（❤️❤️）のみで、完結した主張・質問を形成せず、リンク／メディアも無いため対象外のまま"
+  },
+  "2080278767621021767": {
+   "decision": "exclude",
+   "reason": "疑問詞相当の1語（「WSL?」）のみの断片で、単独では完結した質問を形成せず、リンク／メディアも無いため対象外のまま"
+  },
+  "2080991003041743322": {
+   "decision": "exclude",
+   "reason": "名詞1語（「Supper」）のみで、完結した主張・質問を形成せず、リンク／メディアも無いため対象外のまま"
+  },
+  "2082070576449855927": {
+   "decision": "exclude",
+   "reason": "称賛のみの1語（「Nice!」）で、主張・質問が無く、リンク／メディアも無いため対象外のまま"
+  },
+  "2082114222347927675": {
+   "decision": "exclude",
+   "reason": "感嘆のみの1語（「Enjoy!」）で、主張・質問が無く、リンク／メディアも無いため対象外のまま"
+  },
+  "2082501291775857033": {
+   "decision": "exclude",
+   "reason": "同意のみの1語（「Exactly」）で、完結した主張・質問を形成せず、リンク／メディアも無いため対象外のまま"
+  },
+  "2082545933770772486": {
+   "decision": "exclude",
+   "reason": "称賛のみの1語（「Noice」）で、主張・質問が無く、リンク／メディアも無いため対象外のまま"
+  },
+  "2082560359106261211": {
+   "decision": "exclude",
+   "reason": "名詞1語（「Windows」）のみで、完結した主張・質問を形成せず、リンク／メディアも無いため対象外のまま"
+  },
+  "2082716503422443830": {
+   "decision": "exclude",
+   "reason": "称賛のみの1語（「Fantastic」）で、主張・質問が無く、リンク／メディアも無いため対象外のまま"
+  },
+  "2082779069511311533": {
+   "decision": "exclude",
+   "reason": "相づちだけの2語（「No worries!」）で、完結した主張・質問を形成せず、リンク／メディアも無いため対象外のまま"
+  },
+  "2082822718928384352": {
+   "decision": "exclude",
+   "reason": "同意のみの1語（「Exactamundo」）で、完結した主張・質問を形成せず、リンク／メディアも無いため対象外のまま"
+  }
+ }
+}
