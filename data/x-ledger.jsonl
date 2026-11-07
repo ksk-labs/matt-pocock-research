@@ -4234,7 +4234,7 @@
 {"id": "2109737340654510109", "date": "2026-10-13", "kind": "reply", "substantive": false, "source_id": null, "gist": "@oronbz への返信。用語集は使い方から育てるべきで、ただ付け足すものではない。これは意図的なものだ", "links": []}
 {"id": "2109737545328431553", "date": "2026-10-13", "kind": "reply", "substantive": false, "source_id": null, "gist": "@ngriffin_uk への返信。「これらの markdown 文書のほとんど」という言い方は用語集に不利益をもたらしている。用語集は本当に小さくて価値が高い", "links": []}
 {"id": "2109738574165782764", "date": "2026-10-13", "kind": "reply", "substantive": false, "source_id": null, "gist": "@oronbz への返信。用語集への投資は同じ領域で2回作業するときにだけ報われる。それはかなり速く起きる", "links": []}
-{"id": "2109738699118235846", "date": "2026-10-13", "kind": "reply", "substantive": false, "source_id": null, "gist": "@bios_hazard への返信。プレフィックス付けは必須だ。面倒になったらマルチ用語集のセットアップへの切り替えを検討するとよい", "links": []}
+{"id": "2109738699118235846", "date": "2026-10-13", "kind": "reply", "substantive": false, "source_id": null, "gist": "@bios_hazard への返信。プレフィックス付けは必須だ。面倒になったらマルチ用語集のセットアップへの切り替えを検討するとよい（返信タブでは親が @biosdotdev（Joe Still）と表示された。ハンドルの表記ゆれ／変更の可能性として注記する）", "links": []}
 {"id": "2109739294302597169", "date": "2026-10-13", "kind": "reply", "substantive": false, "source_id": null, "gist": "@ALL_Jonah への返信。用語集はリポジトリとともに成長するが速くはない。剪定して小さく保つことが本質的な作業だ", "links": []}
 {"id": "2109740988466155673", "date": "2026-10-13", "kind": "reply", "substantive": false, "source_id": null, "gist": "@bios_hazard への返信。用語集の分割はやるのが厄介で、夢はそれをやらなくて済むことだ", "links": []}
 {"id": "2109917502142644665", "date": "2026-10-13", "kind": "reply", "substantive": false, "source_id": null, "gist": "@FarZenith への返信。時には実装チケットを作る前に、同僚によるレビューのために仕様を出すこともある。一緒にやりたいなら「/to-spec and /to-tickets」と言えばよい", "links": []}
@@ -4455,3 +4455,4 @@
 {"id": "2116284173539242250", "date": "2026-10-31", "kind": "reply", "substantive": false, "source_id": null, "gist": "@rodrgds・@cleverhoods への返信。Claude Code はスキル内のものを実際に実行するので、呼び出し方により慎重でなければならない", "links": []}
 {"id": "2116422197564604689", "date": "2026-10-31", "kind": "reply", "substantive": false, "source_id": null, "gist": "@jaggy_twit・@cleverhoods への返信。両方ともユーザー起動のみなのでスキル同士の呼び出しはできない、という回答", "links": []}
 {"id": "2116526444444598652", "date": "2026-10-31", "kind": "reply", "substantive": false, "source_id": null, "gist": "@sieveringthomas・@0x15f への返信。ペアプログラミングと PR は古典的な議論で、どちらも素晴らしい", "links": []}
+{"id": "2107531195064230167", "date": "2026-10-07", "kind": "reply", "substantive": false, "source_id": null, "gist": "@jsjoeio・@grok への返信。本文なし、aicodingdictionary.com カードのみ（2026-11-07 のプロフィール返信タブ遡行で回収）", "links": [], "link_note": "リンク／メディア付きだが、完全な URL は未確認（個別ページで確認、2026-11-07。X 遡行 2026 年 10 月分の返信タブ回収分）"}
