@@ -52,66 +52,43 @@
     "note": "skills は第1チャンクで台帳化済み（44行）。本バッチで5行を追加し台帳は計49行。",
     "ledger_rows_after": 49
   },
-  "remaining": {
-    "stars_100_999": [
-      {
-        "name": "course-video-manager",
-        "stars": 873
-      },
-      {
-        "name": "xstate-catalogue",
-        "stars": 835
-      },
-      {
-        "name": "zod-fetch",
-        "stars": 697
-      },
-      {
-        "name": "mattpocock",
-        "stars": 676
-      },
-      {
-        "name": "agent-rules-books",
-        "stars": 576
-      },
+  "batch_2": {
+    "done": [
+      "course-video-manager",
+      "xstate-catalogue",
+      "zod-fetch",
+      "mattpocock",
+      "agent-rules-books",
+      "xstate-codegen",
+      "ai-engineer-workshop-2026-project",
+      "sextant",
+      "ai-hero-cli",
+      "xstate-next-boilerplate",
+      "graph-docs-cli"
+    ],
+    "note": "stars 100〜999の14件のうち11件の README を精読し、台帳へ11行を追加して計60行とした。残り3件はルートに README が無く台帳行を作らなかった（詳細は no_readme）。",
+    "ledger_rows_after": 60,
+    "no_readme": [
       {
         "name": "total-typescript-monorepo",
-        "stars": 367
-      },
-      {
-        "name": "xstate-codegen",
-        "stars": 254
-      },
-      {
-        "name": "ai-engineer-workshop-2026-project",
-        "stars": 234
+        "stars": 367,
+        "reason": "ルートに README が無い（ルート一覧で確認。CLAUDE.md と docs/ はある）"
       },
       {
         "name": "pkg-demo",
-        "stars": 182
-      },
-      {
-        "name": "sextant",
-        "stars": 178
-      },
-      {
-        "name": "ai-hero-cli",
-        "stars": 151
-      },
-      {
-        "name": "xstate-next-boilerplate",
-        "stars": 137
+        "stars": 182,
+        "reason": "ルートに README が無い（ルート一覧で確認）"
       },
       {
         "name": "ai-sdk-tips",
-        "stars": 131
-      },
-      {
-        "name": "graph-docs-cli",
-        "stars": 118
+        "stars": 131,
+        "reason": "ルートに README が無い（ルート一覧で確認）"
       }
-    ],
-    "note": "次バッチ以降で README 精読と台帳化を行う。stars 100未満は本チャンクの範囲外とし、必要になれば別途判断する。"
+    ]
+  },
+  "remaining": {
+    "stars_100_999": [],
+    "note": "第2バッチで完了。stars 100〜999 の14件のうち11件を台帳化し、残り3件（total-typescript-monorepo、pkg-demo、ai-sdk-tips）はルートに README が無く台帳行を作らなかった（詳細は batch_2.no_readme）。stars 100未満は本チャンクの範囲外とし、必要になれば別途判断する。"
   },
   "third_party": "oq-005（第三者出演・登壇の網羅的な棚卸し）は 2026-11-05 に解決済み。2026-11-06 の未確認棚卸しで未確認候補3件も決着した。したがって第3チャンクに残るのは GitHub 側のみ。"
 }
