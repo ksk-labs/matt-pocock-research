@@ -4933,3 +4933,23 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 - 内容の裏付け: 対象外（発言の存在自体が主題）
 - 主張の状態: 新規
 - メモ: 参照先: https://x.com/mattpocockuk/status/2119166398778032408。主張監査への追加は見送った（通りすがりの観察であり、監査表の対象とする検証可能な主張・発展した立場には当たらないため）。
+
+### 2026-11-08: リクエストをプロキシして確認したが context management に関するものは無かった
+
+- 要約: @RonitChidara @AidenAllred2 への返信で、リクエストをプロキシして送られる内容をすべて確認したが、context management に関するものは何もなかったと述べた。@AidenAllred2 との文脈（ハーネスがモデルへ文脈情報を渡していることへの言及）の続きにあたる。
+- 原文引用: "It can't - I've proxied the request so I can see everything that's sent and there's nothing about context management"（2026-11-08 18:28 JST の返信。個別ページで全文を確認）
+- 情報源: x-proxied-request-no-context-management-2026-11-08
+- 出所の確かさ: 高（本人の返信をログイン済みブラウザで直接確認、2026-11-08 の前方キャッチアップで初確認、2026-11-09 の前方キャッチアップで再確認）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2119361365311701350。主張 #204 として監査表へ追加した。
+
+### 2026-11-08: Sandcastle v1 のタスクは構造化出力を返せる
+
+- 要約: @DigitalAnalog9 への返信で、Sandcastle v1 のタスクは構造化出力を返すことができ、それをもとに判断できると述べた。
+- 原文引用: "Absolutely, tasks in Sandcastle v1 can return structured output so you can make decisions"（2026-11-08 18:42 JST の返信。個別ページで全文を確認）
+- 情報源: x-sandcastle-v1-tasks-structured-output-2026-11-08
+- 出所の確かさ: 高（本人の返信をログイン済みブラウザで直接確認、2026-11-08 の前方キャッチアップで初確認、2026-11-09 の前方キャッチアップで再確認）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2119364855090352312。主張 #205 として監査表へ追加した。Sandcastle v1 のピッチ（主張 #195）の具体化にあたる。

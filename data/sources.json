@@ -21483,6 +21483,24 @@
         "type": "本人のX（返信）",
         "url": "https://x.com/mattpocockuk/status/2119166398778032408",
         "verified_on": "2026-11-08"
+    },
+    {
+      "grade": 1,
+      "id": "x-proxied-request-no-context-management-2026-11-08",
+      "note": "2026-11-08 18:28 の返信（@RonitChidara @AidenAllred2 宛て）。リクエストをプロキシして送られる内容をすべて確認したが、context management に関するものは何もなかったと述べた。@AidenAllred2 との文脈（ハーネスがモデルへ文脈情報を渡す件）の続きにあたる。個別ページで ID・時刻・全文を確認（2026-11-08 の前方キャッチアップで初確認、2026-11-09 の前方キャッチアップで再確認）。リンクなし",
+      "title": "X 返信：リクエストをプロキシして確認したが context management に関するものは無かった",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2119361365311701350",
+      "verified_on": "2026-11-09"
+    },
+    {
+      "grade": 1,
+      "id": "x-sandcastle-v1-tasks-structured-output-2026-11-08",
+      "note": "2026-11-08 18:42 の返信（@DigitalAnalog9 宛て）。Sandcastle v1 のタスクは構造化出力を返すことができ、それをもとに判断できると述べた。個別ページで ID・時刻・全文を確認（2026-11-08 の前方キャッチアップで初確認、2026-11-09 の前方キャッチアップで再確認）。リンクなし",
+      "title": "X 返信：Sandcastle v1 のタスクは構造化出力を返せる",
+      "type": "本人のX（返信）",
+      "url": "https://x.com/mattpocockuk/status/2119364855090352312",
+      "verified_on": "2026-11-09"
     }
   ]
 }
