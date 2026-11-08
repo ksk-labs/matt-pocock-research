@@ -116,6 +116,7 @@ Matt Pocock（X: @mattpocockuk、GitHub: mattpocock、Total TypeScript の作者
 ## 進捗
 
 - 2026-11-08: プロジェクト記録の常駐指示と履歴を分離した（Pocock フロー導入・段階3第3チャンク）。冒頭に「読み方」節を置き、常駐指示の範囲（冒頭メタと目的・範囲・構成・運用ルールの4節）を明示した。規則の実質は変更していない。形の決定と根拠は ~/workspace/pocock-flow-adoption/STAGE3.md が正。あわせて節の順序を雛形の順序へ揃えた。
+  検証記録: ~/workspace/goals/stalled-work-self-audit/hidden_files/aq-161-split-verification.md（対象: matt-pocock-research プロジェクト記録の常駐指示と履歴の分離）
 
 - 2026-11-08: 深掘り第3チャンク第2バッチを実施した。stars 100〜999の14件のうち11件（course-video-manager、xstate-catalogue、zod-fetch、mattpocock、agent-rules-books、xstate-codegen、ai-engineer-workshop-2026-project、sextant、ai-hero-cli、xstate-next-boilerplate、graph-docs-cli）の README を精読し、data/github-ledger.jsonl へ11行を追加した（計60行）。stars は全14件を API で再確認し、状態ファイルの値と差異は無かった。残り3件（total-typescript-monorepo、pkg-demo、ai-sdk-tips）はルートに README が無く（API でルート一覧を確認）、台帳行は作らず残件とした。作業の状態は .scratch/github-chunk3-state.json に記録した。なお、第1バッチの進捗行は統合バッチ20（コミット 89797b2）の上書きで現行 head から失われている（最終更新も 2026-11-08 から 2026-11-07 へ戻っていた）。本更新で最終更新を 2026-11-08 へ戻した。第1バッチの進捗行を本更新で直下に復旧した。本更新のコミット b02116c6aa11df97775845b7594518902f8680a4 の checks は run 42427958678 で completed・success である（2026-11-08 に API で実測。ジョブ別: checks・environment・taint すべて success）。
   検証記録: ~/workspace/goals/stalled-work-self-audit/hidden_files/aq-154-chunk3-verification.md（対象: 深掘り第3チャンク第1・第2バッチ）
