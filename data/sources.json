@@ -21520,5 +21520,24 @@
       "url": "https://x.com/mattpocockuk/status/2119748545691402733",
       "verified_on": "2026-11-09"
     }
+,
+    {
+      "grade": 1,
+      "id": "x-grilling-tip-why-not-what-2026-11-10",
+      "note": "2026-11-10 05:22 の投稿。grill での助言：作るもの（what）ではなく理由（why）を説明すること。解決策から話すとエージェントは実装の詰問に終始するが、問題を説明すれば創造的な余地が生まれ、より深く良い会話になると述べた。BAD/GOOD の具体例付き。個別ページで ID・時刻・全文を確認（2026-11-10 の前方キャッチアップ）。リンクなし",
+      "title": "X 投稿：grill では作るものではなく理由を説明する",
+      "type": "本人のX（投稿）",
+      "url": "https://x.com/mattpocockuk/status/2119888414736859356",
+      "verified_on": "2026-11-10"
+    },
+    {
+      "grade": 1,
+      "id": "x-agree-tell-agents-wtf-lint-rule-2026-11-10",
+      "note": "2026-11-10 05:33 の引用投稿。@badlogicgames の投稿（エージェントの出力が駄目なときに伝え直すことが 2026 年でも最も重要なスキルだという主張）に同意し、「not ever again. new lint rule」という修正を加えた。個別ページで ID・時刻・全文を確認（2026-11-10 の前方キャッチアップ）。引用元は @badlogicgames の 2026-11-10 02:19 JST の投稿（ID 2119842382023680391）",
+      "title": "X 引用投稿：エージェントへの伝え直しに同意し lint ルール化を付け加えた",
+      "type": "本人のX（引用投稿）",
+      "url": "https://x.com/mattpocockuk/status/2119891047840919932",
+      "verified_on": "2026-11-10"
+    }
   ]
 }
