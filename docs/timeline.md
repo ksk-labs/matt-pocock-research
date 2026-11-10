@@ -4993,3 +4993,43 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 - 内容の裏付け: 対象外（発言の存在自体が主題）
 - 主張の状態: 新規
 - メモ: 参照先: https://x.com/mattpocockuk/status/2119891047840919932。引用元は @badlogicgames の 2026-11-10 02:19 JST の投稿（ID 2119842382023680391）。主張 #209 として監査表へ追加した。
+
+### 2026-11-10: 計画は適切な忠実度で行う場合にのみ有効
+
+- 要約: @GergelyOrosz への返信で、計画は適切な忠実度で行う場合にのみ有効だと述べた。/wayfinder などで1か月かけて計画しても望むものが得られないという話をいまだに聞く。テキスト中心の計画が原因の可能性がある。エージェントによりプロトタイプ作成と早期フィードバック収集はかつてなく容易になったので、アジャイルも AI で良くなると述べた。
+- 原文引用: "Yes, but only if it's done at the right fidelity. I still hear stories of folks taking a month to plan something (with, say, /wayfinder) and not getting what they want at the end. That's probably because they're mostly planning with text, not code. Building prototypes and gathering early feedback has never been easier with agents. So agile is ALSO better with AI"（2026-11-10 19:24 JST の返信。個別ページで全文を確認。原文は段落区切りあり）
+- 情報源: x-planning-right-fidelity-2026-11-10
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-10 の前方キャッチアップ）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2120100383527682165。主張 #210 として監査表へ追加した。
+
+### 2026-11-10: ウォーターフォールとアジャイルの違いは薄れた
+
+- 要約: @GergelyOrosz への自己スレッドの返信で、ウォーターフォールとアジャイルの違いは薄れたと述べた。違いは人間の労働の適用方法にあった。今は基本的に「計画するか、どれだけ、どの忠実度でか」という問題になったと述べた。
+- 原文引用: "Essentially the differences between waterfall and agile have faded. Because the differences were about how you applied human labour. Now, it's basically "do you plan? how much? at what fidelity?""（2026-11-10 19:26 JST の返信。個別ページで全文を確認。原文は段落区切りあり）
+- 情報源: x-waterfall-agile-distinction-faded-2026-11-10
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-10 の前方キャッチアップ）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2120100656195555654。主張 #211 として監査表へ追加した。
+
+### 2026-11-10: エージェントはグッドハートの法則を大幅に悪化させる
+
+- 要約: エージェントはグッドハートの法則を大幅に悪化させると述べた。エージェントは指標のハックが非常にうまいので、PR数などを追跡する組織は破綻している。生産性の測定はもともと不可能だったが、今では積極的に有害になりうると述べた。
+- 原文引用: "Agents make Goodhart's Law a LOT worse: "When a measure becomes a target, it ceases to be a good measure." Agents are incredibly good at gaming metrics. So any organisation that says "we track your number of PR's" is fucked. Measuring productivity was already impossible. Now it might be actively harmful."（2026-11-10 19:36 JST の投稿。個別ページで全文を確認。原文は段落区切りあり）
+- 情報源: x-goodhart-agents-worsen-measurement-2026-11-10
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-10 の前方キャッチアップ）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2120103371335962979。主張 #212 として監査表へ追加した。
+
+### 2026-11-10: grilling 用の decision ticket ボードを試作中
+
+- 要約: grilling 用の別の UI を試作中だと投稿した。チームが実装前に決定について話し合える共有の「decision ticket」ボードで、アライメントをレビューまで残さず早期に済ませるという趣旨。
+- 原文引用: "Playing around with a different UI for grilling. A shared 'decision ticket' board, where your team can talk through decisions before implementation. Why leave all the alignment until review - get it done early"（2026-11-10 21:45 JST の投稿。個別ページで全文を確認）
+- 情報源: x-grilling-decision-ticket-board-2026-11-10
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-10 の前方キャッチアップ）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2120135880916808093。画像添付あり（t.co/ZiMABVXnWA）。主張 #213 として監査表へ追加した。
