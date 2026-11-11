@@ -21582,6 +21582,24 @@
    "type": "本人のX（投稿）",
    "url": "https://x.com/mattpocockuk/status/2120260969750540327",
    "verified_on": "2026-11-11"
+  },
+  {
+   "grade": 1,
+   "id": "x-course-ddd-most-mind-blowing-2026-11-11",
+   "note": "2026-11-11 22:06 の投稿。コースで受講者を最も驚かせているのはエージェントの話ではなく DDD（ドメイン駆動設計）だと述べた。ユビキタス言語を作り、エージェントとともに使い、コードをそれに合わせてリファクタリングするという趣旨。個別ページで ID・時刻・全文を確認（2026-11-11 の前方キャッチアップ）。リンクなし",
+   "title": "X 投稿：コースで最も驚かせているのは DDD",
+   "type": "本人のX（投稿）",
+   "url": "https://x.com/mattpocockuk/status/2120503390333768170",
+   "verified_on": "2026-11-11"
+  },
+  {
+   "grade": 1,
+   "id": "x-grill-use-every-time-2026-11-11",
+   "note": "2026-11-11 22:54 の返信。grill のたびに grill-with-docs を使うべきだと述べた（@_thneed の「grill-with-docs I think?」という問いへの返信）。個別ページで ID・時刻・全文を確認（2026-11-11 の前方キャッチアップ）。リンクなし",
+   "title": "X 投稿：grill では毎回 grill-with-docs を使う",
+   "type": "本人のX（返信）",
+   "url": "https://x.com/mattpocockuk/status/2120515557371871613",
+   "verified_on": "2026-11-11"
   }
  ]
 }

@@ -5043,3 +5043,23 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 - 内容の裏付け: 対象外（発言の存在自体が主題）
 - 主張の状態: 新規
 - メモ: 参照先: https://x.com/mattpocockuk/status/2120260969750540327。画像添付あり（Catalin氏の投稿のスクリーンショット、t.co/umO84wVD7a）。主張 #214 として監査表へ追加した。返信9件は台帳のみ（ID 2120261712699900309、2120262332354077102、2120262371075670256、2120262528701956125、2120269279991836878、2120273977385922673、2120274646348030270、2120274753219068368、2120274797448069515）。
+
+### 2026-11-11: コースで最も受講者を驚かせているのは DDD だと投稿
+
+- 要約: コースで受講者を最も驚かせているのはエージェントの話ではなく DDD（ドメイン駆動設計）だと投稿した。ユビキタス言語を作り、エージェントとともに使い、コードをそれに合わせてリファクタリングするという趣旨で、「どれだけ良いか信じられないほどだ」と述べた。
+- 原文引用: "As expected, the thing that is blowing people's minds most in my course is not the agentic stuff. It's the DDD stuff - domain-driven design. Building a ubiquitous language, using it with the agent, and refactoring the code to use it. Just bonkers how good it is"（2026-11-11 22:06 JST の投稿。個別ページで全文を確認）
+- 情報源: x-course-ddd-most-mind-blowing-2026-11-11
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-11 の前方キャッチアップ）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2120503390333768170。リンクなし。主張 #215 として監査表へ追加した。
+
+### 2026-11-11: grill では毎回 grill-with-docs を使うと返信
+
+- 要約: grill のたびに grill-with-docs を使うべきだと返信した。@_thneed の「grill-with-docs I think?」という問いに対するもので、「Correct, use it every time you grill」と述べた。
+- 原文引用: "Correct, use it every time you grill"（2026-11-11 22:54 JST の返信。個別ページで全文を確認）
+- 情報源: x-grill-use-every-time-2026-11-11
+- 出所の確かさ: 高（本人の返信をログイン済みブラウザで直接確認、2026-11-11 の前方キャッチアップ）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2120515557371871613。リンクなし。主張 #216 として監査表へ追加した。
