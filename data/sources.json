@@ -21600,6 +21600,33 @@
    "type": "本人のX（返信）",
    "url": "https://x.com/mattpocockuk/status/2120515557371871613",
    "verified_on": "2026-11-11"
+  },
+  {
+   "grade": 1,
+   "id": "x-pi-live-interview-creators-2026-11-12",
+   "note": "2026-11-12 01:31 の投稿。Pi の作者 @mitsuhiko と @badlogicgames とのライブインタビューを月曜 16:20 UTC（2026-11-17 01:20 JST）に実施すると告知した。AI 時代のコードの書き方について creators of Pi から学ぶ趣旨。リンク先の YouTube ライブ「LIVE: Writing code that doesn't suck with the creators of Pi」は 2026/11/17 1:20 開始予定で確認済み。個別ページで ID・時刻・全文を確認（2026-11-12 の前方キャッチアップ）。リンク：https://www.youtube.com/live/ZBTegd8DUZM",
+   "title": "X 投稿：Pi の作者らとのライブインタビューを告知",
+   "type": "本人のX（投稿）",
+   "url": "https://x.com/mattpocockuk/status/2120554967035433183",
+   "verified_on": "2026-11-12"
+  },
+  {
+   "grade": 1,
+   "id": "x-ddd-non-coding-work-2026-11-12",
+   "note": "2026-11-12 04:54 の返信。非コーディング業務への DDD の適用について「Extremely well」と答えた（@builtwithjon の「How well does this work for non-coding work? I'm thinking of DDD'ing my entire business repo.」という問いへの返信）。業務プロセスを言語で固めれば、それを助けるアプリを作るのはごく簡単になるという趣旨。個別ページで ID・時刻・全文を確認（2026-11-12 の前方キャッチアップ）。リンクなし",
+   "title": "X 投稿：非コーディング業務への DDD の適用は非常にうまくいく",
+   "type": "本人のX（返信）",
+   "url": "https://x.com/mattpocockuk/status/2120606009861284188",
+   "verified_on": "2026-11-12"
+  },
+  {
+   "grade": 1,
+   "id": "x-ddd-describe-business-processes-2026-11-12",
+   "note": "2026-11-12 04:56（最終更新）の @builtwithjon の投稿への引用投稿。業務プロセスを明確で一貫した言語で記述できれば、自動化に必要なソフトウェアは半分できたも同然であり、DDD はかつてないほど強力だという趣旨。編集済み投稿（旧バージョン ID 2120606488372957346、文言「...you've basically already built all the software...」）。中間の「...」は投稿本文そのものに含まれる文字であることを個別ページで確認。個別ページで ID・時刻・全文を確認（2026-11-12 の前方キャッチアップ）。リンク：引用元 https://x.com/builtwithjon/status/2120555188906041811",
+   "title": "X 投稿：業務プロセスを言語で記述できればソフトウェアは半分できたも同然",
+   "type": "本人のX（引用投稿）",
+   "url": "https://x.com/mattpocockuk/status/2120606575819956439",
+   "verified_on": "2026-11-12"
   }
  ]
 }

@@ -5063,3 +5063,33 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 - 内容の裏付け: 対象外（発言の存在自体が主題）
 - 主張の状態: 新規
 - メモ: 参照先: https://x.com/mattpocockuk/status/2120515557371871613。リンクなし。主張 #216 として監査表へ追加した。
+
+### 2026-11-12: Pi の作者らとのライブインタビューを月曜 16:20 UTC に実施すると告知
+
+- 要約: Pi の作者 @mitsuhiko と @badlogicgames とのライブインタビューを月曜 16:20 UTC（2026-11-17 01:20 JST）に実施すると告知した。AI 時代のコードの書き方について creators of Pi から学ぶ趣旨で、YouTube ライブへのリンクを付けた。
+- 原文引用: "Super excited to be doing another one of my live interviews / This time, with two legends in the space: @mitsuhiko and @badlogicgames / You'll learn how the creators of Pi think code should be written in the AI age / Monday, 4:20PM UTC"（2026-11-12 01:31 JST の投稿。個別ページで全文を確認）
+- 情報源: x-pi-live-interview-creators-2026-11-12
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-12 の前方キャッチアップ）
+- 内容の裏付け: あり（YouTube ライブ「LIVE: Writing code that doesn't suck with the creators of Pi」のページで 2026/11/17 1:20 開始予定を確認）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2120554967035433183。リンク：https://www.youtube.com/live/ZBTegd8DUZM。主張 #217 として監査表へ追加した。
+
+### 2026-11-12: 非コーディング業務への DDD の適用は非常にうまくいくと返信
+
+- 要約: 非コーディング業務への DDD の適用について「Extremely well」と返信した。@builtwithjon の「How well does this work for non-coding work? I'm thinking of DDD'ing my entire business repo.」という問いに対するもので、業務プロセスを言語で固めれば、それを助けるアプリを作るのはごく簡単になるという趣旨で述べた。
+- 原文引用: "Extremely well / Especially because once you nail down your processes in language it's then pretty trivial to build an app to help you"（2026-11-12 04:54 JST の返信。個別ページで全文を確認）
+- 情報源: x-ddd-non-coding-work-2026-11-12
+- 出所の確かさ: 高（本人の返信をログイン済みブラウザで直接確認、2026-11-12 の前方キャッチアップ）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2120606009861284188。リンクなし。主張 #218 として監査表へ追加した（04:56 の引用投稿と同一の主張）。
+
+### 2026-11-12: 業務プロセスを言語で記述できればソフトウェアは半分できたも同然だと投稿
+
+- 要約: @builtwithjon の投稿を引用し、業務プロセスを明確で一貫した言語で記述できれば、自動化に必要なソフトウェアは半分できたも同然であり、DDD はかつてないほど強力だと投稿した。
+- 原文引用: "One odd quirk of AI is that if you can describe your business processes in clear, consistent language... / ...you've already half-built all the software you need to automate the process / DDD has never been more powerful"（2026-11-12 04:56 JST 最終更新の引用投稿。個別ページで全文を確認。中間の「...」は投稿本文そのものに含まれる文字）
+- 情報源: x-ddd-describe-business-processes-2026-11-12
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-12 の前方キャッチアップ）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2120606575819956439。引用元: https://x.com/builtwithjon/status/2120555188906041811。編集済み投稿（旧バージョン ID 2120606488372957346）。主張 #218 として監査表へ追加した。
