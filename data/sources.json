@@ -21627,6 +21627,51 @@
    "type": "本人のX（引用投稿）",
    "url": "https://x.com/mattpocockuk/status/2120606575819956439",
    "verified_on": "2026-11-12"
+  },
+  {
+   "grade": 1,
+   "id": "x-agent-treat-me-like-tool-call-2026-11-12",
+   "note": "2026-11-12 17:28 の単独投稿。エージェントに「treat me like a tool call」と指示した、と投稿した。リンクなし。2026-11-12 の前方キャッチアップで確認。",
+   "title": "X 投稿：エージェントに「treat me like a tool call」と指示した",
+   "type": "本人のX（投稿）",
+   "url": "https://x.com/mattpocockuk/status/2120795868509151239",
+   "verified_on": "2026-11-12"
+  },
+  {
+   "grade": 1,
+   "id": "x-home-repo-pattern-article-2026-11-12",
+   "note": "2026-11-12 20:18 の単独投稿。複数リポジトリにまたがるエージェント運用の単純な解決策として Home Repo パターンの正式な記事を紹介した。リンク先 https://www.aihero.dev/the-home-repo-pattern は記事「The Home Repo Pattern」（公開 2026-11-12、7 min read）であることを確認済み。個別ページで ID・時刻・全文を確認（2026-11-13 の前方キャッチアップ）。",
+   "title": "X 投稿：Home Repo パターンの記事公開を告知",
+   "type": "本人のX（投稿）",
+   "url": "https://x.com/mattpocockuk/status/2120838662254420341",
+   "verified_on": "2026-11-12"
+  },
+  {
+   "grade": 1,
+   "id": "x-home-repo-pattern-video-2026-11-12",
+   "note": "2026-11-12 20:52 の単独投稿（動画約8分53秒）。複数リポジトリにまたがるエージェント作業の煩わしさ（スキル・ステアリングファイル・ツールの置き場所の問題）を挙げ、数か月使ってきた解決策として Home Repo パターンを提案した。20:18 の記事投稿と同一テーマの動画版。文末の t.co は動画自体へのリンクで外部記事リンクなし。動画の音声内容は未確認。個別ページで ID・時刻・全文を確認（2026-11-13 の前方キャッチアップ）。",
+   "title": "X 投稿：Home Repo パターンを動画で提案",
+   "type": "本人のX（投稿）",
+   "url": "https://x.com/mattpocockuk/status/2120847219788308872",
+   "verified_on": "2026-11-12"
+  },
+  {
+   "grade": 1,
+   "id": "x-home-repo-setup-prompt-2026-11-12",
+   "note": "2026-11-12 20:53 の自己返信（20:52 の動画投稿への続き）。自分の Home Repo を設定するためのコピー可能なプロンプトを提示した。リンク先の記事ページ「The Home Repo Pattern」に同一のセットアップ用プロンプトが掲載されていることを確認済み。個別ページで ID・時刻・全文を確認（2026-11-13 の前方キャッチアップ）。リンク：https://www.aihero.dev/the-home-repo-pattern",
+   "title": "X 投稿：Home Repo 設定用のコピー可能なプロンプトを提示",
+   "type": "本人のX（返信）",
+   "url": "https://x.com/mattpocockuk/status/2120847356539400629",
+   "verified_on": "2026-11-12"
+  },
+  {
+   "grade": 1,
+   "id": "x-follower-milestone-400k-2026-11-12",
+   "note": "2026-11-12 21:19 の単独投稿。1月に20万、8月に30万を達成し、2週間後に40万に到達する見込みだと述べて感謝した。23:52 JST 時点のプロフィール表示はフォロワー数 38.9 万。リンクなし。2026-11-12 の前方キャッチアップで確認。",
+   "title": "X 投稿：フォロワー数の節目への感謝",
+   "type": "本人のX（投稿）",
+   "url": "https://x.com/mattpocockuk/status/2120854082730541515",
+   "verified_on": "2026-11-12"
   }
  ]
 }

@@ -5093,3 +5093,53 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 - 内容の裏付け: 対象外（発言の存在自体が主題）
 - 主張の状態: 新規
 - メモ: 参照先: https://x.com/mattpocockuk/status/2120606575819956439。引用元: https://x.com/builtwithjon/status/2120555188906041811。編集済み投稿（旧バージョン ID 2120606488372957346）。主張 #218 として監査表へ追加した。
+
+### 2026-11-12: エージェントに「treat me like a tool call」と指示したと投稿
+
+- 要約: エージェントに「treat me like a tool call」と指示した、と単独投稿で述べた。エージェントへの指示の言い回しに関する発言。
+- 原文引用: "I just told my agent "treat me like a tool call" So degrading"（2026-11-12 17:28 JST の投稿。2026-11-12 の前方キャッチアップで確認）
+- 情報源: x-agent-treat-me-like-tool-call-2026-11-12
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-12 の前方キャッチアップ）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2120795868509151239。リンクなし。主張 #219 として監査表へ追加した。
+
+### 2026-11-12: Home Repo パターンの記事公開を告知
+
+- 要約: 複数リポジトリにまたがるエージェント運用の単純な解決策として、Home Repo パターンの正式な記事を公開したと告知した。組織のリポジトリに適用して自分で設定するのを助けるプロンプトが記事に含まれている。
+- 原文引用: "Published a proper article on the Home Repo pattern - the simple solution to running agents across multiple repos. / Contains a prompt you can run on your org's repos to help you set it up for yourself. / Enjoy your new home"（2026-11-12 20:18 JST の投稿。2026-11-13 の前方キャッチアップで個別ページ確定）
+- 情報源: x-home-repo-pattern-article-2026-11-12
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-13 の前方キャッチアップ）
+- 内容の裏付け: あり（リンク先の記事ページ「The Home Repo Pattern」（aihero.dev、公開 2026-11-12）でパターンの内容とセットアップ用プロンプトを確認）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2120838662254420341。リンク：https://www.aihero.dev/the-home-repo-pattern。主張 #220 として監査表へ追加した（20:52 の動画投稿、20:53 のプロンプト提示と同一の主張）。
+
+### 2026-11-12: Home Repo パターンを動画で提案
+
+- 要約: 複数リポジトリにまたがるエージェント作業の煩わしさ（スキル・ステアリングファイル・ツールの置き場所の問題）を挙げ、数か月使ってきた解決策として Home Repo パターンを動画（約8分53秒）で提案した。20:18 の記事投稿と同一テーマの動画版。
+- 原文引用: "Working with agents across multiple repos is a pain / Where do you put the skills? The steering files? The tooling? / Let me propose a solution I've been using for months (that I thought was too boring and obvious to post) / It's a pattern called the Home Repo. Enjoy:"（2026-11-12 20:52 JST の投稿。2026-11-13 の前方キャッチアップで個別ページ確定）
+- 情報源: x-home-repo-pattern-video-2026-11-12
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-13 の前方キャッチアップ）
+- 内容の裏付け: あり（リンク先の記事ページ「The Home Repo Pattern」でパターンの内容を確認。動画の音声内容は未確認）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2120847219788308872。リンクなし（文末の t.co は動画自体へのリンク）。主張 #220 として監査表へ追加した。
+
+### 2026-11-12: Home Repo 設定用のコピー可能なプロンプトを提示
+
+- 要約: 20:52 の動画投稿への自己返信で、自分の Home Repo を設定するためのコピー可能なプロンプトを提示した。プロンプト自体はリンク先の記事ページに掲載されている。
+- 原文引用: "Here's a copy-pasteable prompt you can use to set up your own home repo:"（2026-11-12 20:53 JST の返信。2026-11-13 の前方キャッチアップで個別ページ確定）
+- 情報源: x-home-repo-setup-prompt-2026-11-12
+- 出所の確かさ: 高（本人の返信をログイン済みブラウザで直接確認、2026-11-13 の前方キャッチアップ）
+- 内容の裏付け: あり（リンク先の記事ページ「The Home Repo Pattern」に同一のセットアップ用プロンプトが掲載されていることを確認）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2120847356539400629。リンク：https://www.aihero.dev/the-home-repo-pattern。主張 #220 として監査表へ追加した。
+
+### 2026-11-12: フォロワー数の節目への感謝を投稿
+
+- 要約: 1月に20万、8月に30万を達成し、2週間後に40万に到達する見込みだと述べて、X での1年への感謝を単独投稿で述べた。
+- 原文引用: "Hit 200K in January / Hit 300K in August / Will hit 400K in 2 weeks' time / Thanks for a crazy year on X, folks. Glad you're enjoying it!"（2026-11-12 21:19 JST の投稿。2026-11-12 の前方キャッチアップで確認）
+- 情報源: x-follower-milestone-400k-2026-11-12
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-12 の前方キャッチアップ）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2120854082730541515。リンクなし。23:52 JST 時点のプロフィール表示はフォロワー数 38.9 万。主張 #221 として監査表へ追加した。
