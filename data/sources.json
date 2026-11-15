@@ -21672,6 +21672,159 @@
    "type": "本人のX（投稿）",
    "url": "https://x.com/mattpocockuk/status/2120854082730541515",
    "verified_on": "2026-11-12"
+  },
+  {
+   "grade": 1,
+   "id": "x-animatic-pr-video-dream-2026-11-13",
+   "note": "2026-11-13 17:21 の単独投稿。重要な PR にはすべて、その仕組みを示す動画を添えるのが夢であり、そのための /animatic スキルに取り組んでいると述べた。リンクなし。2026-11-13 の前方キャッチアップで確認。",
+   "title": "X 投稿：重要な PR には動画を添える夢と /animatic スキル",
+   "type": "本人のX（投稿）",
+   "url": "https://x.com/mattpocockuk/status/2121156583979962734",
+   "verified_on": "2026-11-13"
+  },
+  {
+   "grade": 1,
+   "id": "x-animatic-latency-problem-2026-11-13",
+   "note": "2026-11-13 17:22 の自己返信（17:21 の /animatic 投稿への続き）。目下の問題は遅延であり、できるだけ速くしようとしていると述べた。リンクなし。2026-11-13 の前方キャッチアップで確認。",
+   "title": "X 投稿：/animatic の目下の問題は遅延",
+   "type": "本人のX（返信）",
+   "url": "https://x.com/mattpocockuk/status/2121156751307481134",
+   "verified_on": "2026-11-13"
+  },
+  {
+   "grade": 1,
+   "id": "x-animatic-getting-better-2026-11-13",
+   "note": "2026-11-13 19:53 の自己返信（17:21 の /animatic 投稿への続き）。本文「Getting better」に、/animatic 生成の Before/After 比較表の画像を付けた。表の数値: Wall clock 397秒→96秒、Model time 244秒→85秒、Turns 27→12、Cost $1.38→$0.49、Script time per build 〜50秒（未検証）→〜6秒（全フレーム検証済み）。画像の展開先 https://x.com/mattpocockuk/status/2121194833176105259/photo/1 は月次確認のブラウザ走査で確認。画像の数値が何の計測かは投稿からは分からず、留保とする。2026-11-13 の前方キャッチアップで確認。",
+   "title": "X 投稿：/animatic の改善を示す Before/After 比較表",
+   "type": "本人のX（返信）",
+   "url": "https://x.com/mattpocockuk/status/2121194833176105259",
+   "verified_on": "2026-11-13"
+  },
+  {
+   "grade": 1,
+   "id": "x-setup-animatic-two-skills-preview-2026-11-13",
+   "note": "2026-11-13 21:00 の単独投稿。/setup-animatic（道具選びとセットアップ）と /animatic（アップロード用動画の作成）の2スキルを開発中で、しばらく使ってきたとしてプレビュー動画を提示した。動画は1分42秒、タイトルカードは「PROPOSAL · MATTPOCOCK/SKILLS — An animatic on every PR — two in-progress skills」。展開先 https://x.com/mattpocockuk/status/2121211579098083668/video/1 は月次確認のブラウザ走査で確認。動画の音声内容は未確認。2026-11-13 の前方キャッチアップで確認。",
+   "title": "X 投稿：/setup-animatic と /animatic の2スキルを開発中と告知",
+   "type": "本人のX（投稿）",
+   "url": "https://x.com/mattpocockuk/status/2121211579098083668",
+   "verified_on": "2026-11-13"
+  },
+  {
+   "grade": 1,
+   "id": "x-animatic-playwright-screenshots-2026-11-13",
+   "note": "2026-11-13 22:23 の @p_wilfried_ 宛て返信。Playwright 等で撮ったスクリーンショット／動画も取り込めるが、それでも時間はかからないと述べた。リンクなし。2026-11-13 の前方キャッチアップで確認。",
+   "title": "X 投稿：/animatic は Playwright の撮影物も取り込める",
+   "type": "本人のX（返信）",
+   "url": "https://x.com/mattpocockuk/status/2121232432322015368",
+   "verified_on": "2026-11-13"
+  },
+  {
+   "grade": 1,
+   "id": "x-animatic-setup-reliability-2026-11-13",
+   "note": "2026-11-13 22:53 の @p_wilfried_ 宛て返信。animatic を作らなくてもセットアップは必須であり、エージェントの作業がずっと信頼できるようになると述べた。リンクなし。2026-11-13 の前方キャッチアップで確認。",
+   "title": "X 投稿：セットアップは animatic 無しでも必須で信頼性を上げる",
+   "type": "本人のX（返信）",
+   "url": "https://x.com/mattpocockuk/status/2121240050197532898",
+   "verified_on": "2026-11-13"
+  },
+  {
+   "grade": 1,
+   "id": "x-animatic-reusable-process-2026-11-13",
+   "note": "2026-11-13 23:19 の @synthshareai 宛て返信。animatic は1本なら簡単に作れるが、たくさん作るなら再利用可能なプロセスが非常に貴重だと述べた。リンクなし。2026-11-13 の前方キャッチアップで確認。",
+   "title": "X 投稿：animatic の量産には再利用可能なプロセスが貴重",
+   "type": "本人のX（返信）",
+   "url": "https://x.com/mattpocockuk/status/2121246524395098439",
+   "verified_on": "2026-11-13"
+  },
+  {
+   "grade": 1,
+   "id": "x-animatic-voice-latency-captions-2026-11-14",
+   "note": "2026-11-14 04:48 の @_onmax 宛て返信。/animatic について、音声は設定可でたいてい2倍速で見る、遅延とトークン消費が大きな懸念で単純さを保つことが必須、字幕をオンにする、品質は悪くないが驚くほどではない、と述べた。リンクなし。2026-11-14 の前方キャッチアップで確認。",
+   "title": "X 投稿：/animatic の音声・遅延・字幕・品質への言及",
+   "type": "本人のX（返信）",
+   "url": "https://x.com/mattpocockuk/status/2121329381041684601",
+   "verified_on": "2026-11-14"
+  },
+  {
+   "grade": 1,
+   "id": "x-tickets-instructions-close-on-done-2026-11-15",
+   "note": "2026-11-15 00:44 の @nateberkopec 宛て返信。@nateberkopec の「仕様を issue やチケットのバックログに変える AI SDLC ワークフロー」への返信で、チケットは個別の作業への指示にすぎず、作業完了とともに閉じるものであり、目的地だけを選んで進むのではなく右左の指示も与えることに例えた。リンクなし。全文は月次確認のブラウザ走査で個別ページ確定。2026-11-15 の前方キャッチアップで確認。",
+   "title": "X 投稿：チケットは個別作業への指示で完了とともに閉じる",
+   "type": "本人のX（返信）",
+   "url": "https://x.com/mattpocockuk/status/2121630366180192528",
+   "verified_on": "2026-11-15"
+  },
+  {
+   "grade": 1,
+   "id": "x-tickets-implementation-detail-2026-11-15",
+   "note": "2026-11-15 17:51 の @_lopopolo・@nateberkopec 宛て返信。チケットを価値あるものとして扱ってはいないが、それは目的地へ向かう途中の実装上の詳細にすぎず、価値が低いことには同意するが「使うな」と言うのはおかしいと述べた。00:44 のチケット観の続き。リンクなし。2026-11-15 の月次確認で確認。",
+   "title": "X 投稿：チケットは目的地への実装上の詳細にすぎない",
+   "type": "本人のX（返信）",
+   "url": "https://x.com/mattpocockuk/status/2121888708005900582",
+   "verified_on": "2026-11-15"
+  },
+  {
+   "grade": 1,
+   "id": "x-animatic-what-skill-solving-for-2026-11-15",
+   "note": "2026-11-15 17:58 の @codemonkeyz31 宛て返信。11-13 の /animatic 投稿への返信スレッドで「どういう意味か。何のスキルがこれを解決するのか」と問うた。リンクなし。2026-11-15 の月次確認で確認。",
+   "title": "X 投稿：/animatic は何のスキルが解決するのかと問う",
+   "type": "本人のX（返信）",
+   "url": "https://x.com/mattpocockuk/status/2121890503163630045",
+   "verified_on": "2026-11-15"
+  },
+  {
+   "grade": 1,
+   "id": "youtube-KJr1Q-k-yH0",
+   "note": "本人の YouTube チャンネル（情報源 youtube-mattpocockuk）の Short（公開 2026-11-06 21:19 UTC＝2026-11-07 06:19 JST。公式 RSS で確認）。/retro スキルに関する論文 arXiv:2610.34938 を紹介する内容（RSS のタイトルによる。音声確認は未実施であり、全編解析はプロジェクト記録の次のアクションへ登録した）。論文自体は情報源 arxiv-retro-harness-self-evolve-2610-34938 として登録済み。",
+   "title": "Someone wrote a PAPER about my skill",
+   "type": "本人のYouTube動画",
+   "url": "https://www.youtube.com/watch?v=KJr1Q-k-yH0",
+   "verified_on": "2026-11-15"
+  },
+  {
+   "grade": 1,
+   "id": "youtube-ZBTegd8DUZM",
+   "note": "本人の YouTube チャンネル（情報源 youtube-mattpocockuk）のライブ配信ページ（公開 2026-11-11 16:30 UTC＝2026-11-12 01:30 JST。公式 RSS で確認）。Pi の作者 Mario Zechner・Armin Ronacher との対談ライブ。2026-11-15 時点では配信前であり、開始予定は 2026-11-17 01:20 JST（X 告知 x-pi-live-interview-creators-2026-11-12 で確認）。音声確認は配信後に行う（全編解析はプロジェクト記録の次のアクションへ登録した）。",
+   "title": "LIVE: Writing code that doesn't suck with the creators of Pi",
+   "type": "本人のYouTube動画",
+   "url": "https://www.youtube.com/watch?v=ZBTegd8DUZM",
+   "verified_on": "2026-11-15"
+  },
+  {
+   "grade": 1,
+   "id": "youtube-hWe-j78vNpc",
+   "note": "本人の YouTube チャンネル（情報源 youtube-mattpocockuk）の単独収録動画（公開 2026-11-12 11:55 UTC＝20:55 JST。公式 RSS で確認）。Home Repo パターンの動画版。X 投稿 x-home-repo-pattern-video-2026-11-12（2026-11-12 20:52、動画約8分53秒）の動画と同一の可能性が高いが、長さ・内容の照合は未確認であり、全編解析で照合する（音声確認は未実施。全編解析はプロジェクト記録の次のアクションへ登録した）。",
+   "title": "The Home Repo: The effortless multi-repo agent setup",
+   "type": "本人のYouTube動画",
+   "url": "https://www.youtube.com/watch?v=hWe-j78vNpc",
+   "verified_on": "2026-11-15"
+  },
+  {
+   "grade": 1,
+   "id": "youtube-zyQxyNQZ8B4",
+   "note": "本人の YouTube チャンネル（情報源 youtube-mattpocockuk）の Short（公開 2026-11-12 12:46 UTC＝21:46 JST。公式 RSS で確認）。Home Repo パターンの短尺版（RSS のタイトルによる。音声確認は未実施であり、全編解析はプロジェクト記録の次のアクションへ登録した）。",
+   "title": "The Home Repo Pattern",
+   "type": "本人のYouTube動画",
+   "url": "https://www.youtube.com/watch?v=zyQxyNQZ8B4",
+   "verified_on": "2026-11-15"
+  },
+  {
+   "grade": 1,
+   "id": "github-skills-pr1416-software-factory-job-wording",
+   "note": "mattpocock/skills の PR #1416（2026-11-11 のコミット d18183f「software-factory: \"job\" is the CI vendor's word; explore leaves findings」と、2026-11-12 のマージコミット 5863806。GitHub API で確認）。software-factory スキルとコースの factory 間で「job」表記に drift があり、Cohort 005 の学生の指摘で修正した。変更は skills/in-progress/software-factory/SKILL.md と EXAMPLE-TASKS.md。",
+   "title": "mattpocock/skills PR #1416: software-factory の「job」表記の drift 修正",
+   "type": "本人のGitHub",
+   "url": "https://github.com/mattpocock/skills/pull/1416",
+   "verified_on": "2026-11-15"
+  },
+  {
+   "grade": 1,
+   "id": "github-evalite-deprecation-2026-11-09",
+   "note": "mattpocock/evalite の非推奨化（2026-11-09。PR #409、マージコミット 4129d73。GitHub API で確認）。コミット 3584b77「Deprecate Evalite: add notice and Langfuse migration notes to README」と 00b2187「Replace docs banner with deprecation notice」で、README に非推奨の通知と Langfuse への移行案を追加した。",
+   "title": "mattpocock/evalite の非推奨化（Langfuse への移行案つき）",
+   "type": "本人のGitHub",
+   "url": "https://github.com/mattpocock/evalite/pull/409",
+   "verified_on": "2026-11-15"
   }
  ]
 }

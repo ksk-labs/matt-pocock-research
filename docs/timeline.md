@@ -5143,3 +5143,123 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 - 内容の裏付け: 対象外（発言の存在自体が主題）
 - 主張の状態: 新規
 - メモ: 参照先: https://x.com/mattpocockuk/status/2120854082730541515。リンクなし。23:52 JST 時点のプロフィール表示はフォロワー数 38.9 万。主張 #221 として監査表へ追加した。
+
+### 2026-11-13: 重要な PR には動画を添える夢と /animatic スキルを投稿
+
+- 要約: 重要な PR にはすべて、その仕組みを示す動画を添えるのが夢であり、そのための /animatic スキルに取り組んでいると単独投稿で述べた。
+- 原文引用: "My dream is for every important PR to be accompanied by a video that shows folks how it works" / "Working on an /animatic skill for this"（2026-11-13 17:21 JST の投稿。2026-11-13 の前方キャッチアップで確認）
+- 情報源: x-animatic-pr-video-dream-2026-11-13
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-13 の前方キャッチアップ）
+- 内容の裏付け: あり（21:00 の投稿で /setup-animatic と /animatic の2スキルとプレビュー動画が提示された）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2121156583979962734。リンクなし。主張 #222 として監査表へ追加した。
+
+### 2026-11-13: /animatic の目下の問題は遅延だと自己返信
+
+- 要約: 17:21 の /animatic 投稿への自己返信で、目下の問題は遅延であり、できるだけ速くしようとしていると述べた。
+- 原文引用: "The problem at the moment is latency - trying to get the thing as fast as possible"（2026-11-13 17:22 JST の返信。2026-11-13 の前方キャッチアップで確認）
+- 情報源: x-animatic-latency-problem-2026-11-13
+- 出所の確かさ: 高（本人の返信をログイン済みブラウザで直接確認、2026-11-13 の前方キャッチアップ）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2121156751307481134。リンクなし。主張 #222 として監査表へ追加した。
+
+### 2026-11-13: /animatic の改善を示す Before/After 比較表を投稿
+
+- 要約: 17:21 の /animatic 投稿への自己返信で「Getting better」と述べ、/animatic 生成の Before/After 比較表の画像を付けた。表の数値は Wall clock 397秒→96秒、Model time 244秒→85秒、Turns 27→12、Cost $1.38→$0.49、Script time per build 〜50秒（未検証）→〜6秒（全フレーム検証済み）。
+- 原文引用: "Getting better"（2026-11-13 19:53 JST の返信。画像付き。2026-11-13 の前方キャッチアップで確認。画像の展開先は月次確認のブラウザ走査で確認）
+- 情報源: x-animatic-getting-better-2026-11-13
+- 出所の確かさ: 高（本人の返信をログイン済みブラウザで直接確認、2026-11-13 の前方キャッチアップ）
+- 内容の裏付け: あり（画像の比較表そのものが改善の実物である。ただし表の数値が何の計測かは投稿からは分からず留保とする）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2121194833176105259。画像: https://x.com/mattpocockuk/status/2121194833176105259/photo/1。主張 #222 として監査表へ追加した。
+
+### 2026-11-13: /setup-animatic と /animatic の2スキルを開発中と告知
+
+- 要約: /setup-animatic（道具選びとセットアップ）と /animatic（アップロード用動画の作成）の2スキルを開発中で、しばらく使ってきたとしてプレビュー動画を提示した。
+- 原文引用: "Tired of walls of markdown? Try an /animatic. / I'm working on two skills: / - /setup-animatic, that chooses the tooling and sets it up on your machine (or a remote machine) / - /animatic, that creates a video ready for upload / I've been using them for a while. Here's a preview:"（2026-11-13 21:00 JST の投稿。2026-11-13 の前方キャッチアップで確認）
+- 情報源: x-setup-animatic-two-skills-preview-2026-11-13
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-13 の前方キャッチアップ）
+- 内容の裏付け: あり（プレビュー動画 1分42秒の実物を確認。タイトルカードは「PROPOSAL · MATTPOCOCK/SKILLS — An animatic on every PR — two in-progress skills」。動画の音声内容は未確認）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2121211579098083668。動画: https://x.com/mattpocockuk/status/2121211579098083668/video/1。主張 #222 として監査表へ追加した。
+
+### 2026-11-13: /animatic は Playwright の撮影物も取り込めると返信
+
+- 要約: @p_wilfried_ 宛て返信で、Playwright 等で撮ったスクリーンショット／動画も取り込めるが、それでも時間はかからないと述べた。
+- 原文引用: "No - it can also incorporate screenshots/videos taken by Playwright etc, but still doesn't take long."（2026-11-13 22:23 JST の返信。2026-11-13 の前方キャッチアップで確認）
+- 情報源: x-animatic-playwright-screenshots-2026-11-13
+- 出所の確かさ: 高（本人の返信をログイン済みブラウザで直接確認、2026-11-13 の前方キャッチアップ）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2121232432322015368。リンクなし。主張 #222 として監査表へ追加した。
+
+### 2026-11-13: セットアップは animatic 無しでも必須で信頼性を上げると返信
+
+- 要約: @p_wilfried_ 宛て返信で、animatic を作らなくてもセットアップは必須であり、エージェントの作業がずっと信頼できるようになると述べた。
+- 原文引用: "IMO you HAVE to set this up even if you don't want to do animatics, it makes any agent's work so much more reliable"（2026-11-13 22:53 JST の返信。2026-11-13 の前方キャッチアップで確認）
+- 情報源: x-animatic-setup-reliability-2026-11-13
+- 出所の確かさ: 高（本人の返信をログイン済みブラウザで直接確認、2026-11-13 の前方キャッチアップ）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2121240050197532898。リンクなし。主張 #222 として監査表へ追加した。
+
+### 2026-11-13: animatic の量産には再利用可能なプロセスが貴重だと返信
+
+- 要約: @synthshareai 宛て返信で、animatic は1本なら簡単に作れるが、たくさん作るなら再利用可能なプロセスが非常に貴重だと述べた。
+- 原文引用: "Of course it's simple to make one of these, once / But if you want to make a lot of them, having a reusable process is invaluable"（2026-11-13 23:19 JST の返信。2026-11-13 の前方キャッチアップで確認）
+- 情報源: x-animatic-reusable-process-2026-11-13
+- 出所の確かさ: 高（本人の返信をログイン済みブラウザで直接確認、2026-11-13 の前方キャッチアップ）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2121246524395098439。リンクなし。主張 #222 として監査表へ追加した。
+
+### 2026-11-14: /animatic の音声・遅延・字幕・品質への言及を返信
+
+- 要約: @_onmax 宛て返信で、/animatic について音声は設定可でたいてい2倍速で見る、遅延とトークン消費が大きな懸念で単純さを保つことが必須、字幕をオンにする、品質は悪くないが驚くほどではない、と述べた。
+- 原文引用: "1. Yep, voice is configurable and mostly you'll watch these on 2x speed / 2. Latency and token spend is a huge concern with these so IMO keeping things simple is essential / 3. Turn closed captions on / 4. It's fine, not amazing"（2026-11-14 04:48 JST の返信。2026-11-14 の前方キャッチアップで確認）
+- 情報源: x-animatic-voice-latency-captions-2026-11-14
+- 出所の確かさ: 高（本人の返信をログイン済みブラウザで直接確認、2026-11-14 の前方キャッチアップ）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2121329381041684601。リンクなし。主張 #222 として監査表へ追加した。
+
+### 2026-11-15: チケットは個別作業への指示で完了とともに閉じると返信
+
+- 要約: @nateberkopec の「仕様を issue やチケットのバックログに変える AI SDLC ワークフロー」への返信で、チケットは個別の作業への指示にすぎず、作業完了とともに閉じるものであり、目的地だけを選んで進むのではなく右左の指示も与えることに例えた。
+- 原文引用: "Madness / A ticket is just an instruction to do a discreet piece of work, closed as soon as the work is complete / This is like saying you can only navigate by choosing a destination, not giving right/left directions"（2026-11-15 00:44 JST の返信。全文は月次確認のブラウザ走査で個別ページ確定）
+- 情報源: x-tickets-instructions-close-on-done-2026-11-15
+- 出所の確かさ: 高（本人の返信をログイン済みブラウザで直接確認、2026-11-15 の前方キャッチアップと月次確認）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2121630366180192528。リンクなし。返信先は @nateberkopec の「Any AI SDLC workflow which involves taking a spec and turning it into a backlog of issues or tickets」という投稿。主張 #223 として監査表へ追加した。
+
+### 2026-11-15: チケットは目的地への実装上の詳細にすぎないと返信
+
+- 要約: @_lopopolo・@nateberkopec 宛て返信で、チケットを価値あるものとして扱ってはいないが、それは目的地へ向かう途中の実装上の詳細にすぎず、価値が低いことには同意するが「使うな」と言うのはおかしいと述べた。00:44 のチケット観の続き。
+- 原文引用: "But I'm not treating the ticket as anything valuable, it's just an implementation detail on the way to the destination. / I agree that they aren't worth much, but saying don't use them is just odd"（2026-11-15 17:51 JST の返信。2026-11-15 の月次確認で確認）
+- 情報源: x-tickets-implementation-detail-2026-11-15
+- 出所の確かさ: 高（本人の返信をログイン済みブラウザで直接確認、2026-11-15 の月次確認）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2121888708005900582。リンクなし。主張 #223 として監査表へ追加した。
+
+### 2026-11-15: /animatic は何のスキルが解決するのかと問う返信
+
+- 要約: @codemonkeyz31 宛て返信で、11-13 の /animatic 投稿への返信スレッドにおいて「どういう意味か。何のスキルがこれを解決するのか」と問うた。
+- 原文引用: "How so? What skill is this solving for?"（2026-11-15 17:58 JST の返信。2026-11-15 の月次確認で確認）
+- 情報源: x-animatic-what-skill-solving-for-2026-11-15
+- 出所の確かさ: 高（本人の返信をログイン済みブラウザで直接確認、2026-11-15 の月次確認）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2121890503163630045。リンクなし。主張 #222 として監査表へ追加した。
+
+### 2026-11-09: Evalite を非推奨化し Langfuse への移行を案内
+
+- 要約: mattpocock/evalite の README に非推奨の通知と Langfuse への移行案を追加し、Evalite を非推奨化した（PR #409、2026-11-09 マージ）。
+- 原文引用: （コミットメッセージ）"Deprecate Evalite: add notice and Langfuse migration notes to README"（コミット 3584b77。GitHub API で確認）
+- 情報源: github-evalite-deprecation-2026-11-09
+- 出所の確かさ: 高（本人のリポジトリのコミットと PR を GitHub API で直接確認、2026-11-15 の月次確認）
+- 内容の裏付け: あり（README の変更コミットそのものが実物である）
+- 主張の状態: 新規
+- メモ: 参照先: https://github.com/mattpocock/evalite/pull/409。マージコミット 4129d73。主張 #224 として監査表へ追加した。
