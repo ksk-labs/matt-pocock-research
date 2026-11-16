@@ -5263,3 +5263,113 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 - 内容の裏付け: あり（README の変更コミットそのものが実物である）
 - 主張の状態: 新規
 - メモ: 参照先: https://github.com/mattpocock/evalite/pull/409。マージコミット 4129d73。主張 #224 として監査表へ追加した。
+
+### 2026-11-16: 2025年11月以降の AI コーディング史を綴る
+
+- 要約: 2025年11月以降の AI コーディング史を月ごとに綴った長文の単独投稿。Opus 4.5 のリリースと OpenClaw の構築、モデルがコーディング作業の 95% をこなせるという合意、Ralph loops の流行、認知負債への懸念、スキルの爆発、SOTA 開発者が数か月コードを書いていないこと、HTML の不合理な有効性、Loop Engineering、software factory 講演の氾濫、Opus 5 と ASD-STE100、Grok Bot と manager スレッド、約束された速度向上の未実現、No-slop manifesto と並べ、TL;DR として「誰もコードを書かなくなっており、その意味をまだ模索中」と締めた。
+- 原文引用: "TL;DR: no-one is writing code anymore, and we are still figuring out what that means"（2026-11-16 20:16 JST の単独投稿。2026-11-17 の前方キャッチアップで個別ページで全文を確認）
+- 情報源: x-ai-coding-history-2026-11-16
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-17 の前方キャッチアップ）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2122287575557706226。リンクなし。主張 #226 として監査表へ追加した。
+
+### 2026-11-16: 手でコードを書いている人をもう知らないと返信
+
+- 要約: @paulbkimdev 宛て返信で、手でコードを書いている人をもう知らないと述べた。
+- 原文引用: "I don't know anyone still writing code by hand"（2026-11-16 20:44 JST の返信。2026-11-17 の前方キャッチアップで確認）
+- 情報源: x-no-one-writing-code-by-hand-2026-11-16
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-17 の前方キャッチアップ）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2122294784236966191。リンクなし。主張 #226 として監査表へ追加した。
+
+### 2026-11-16: Home Repo の llm-wiki を説明する返信
+
+- 要約: @nateberkopec 宛て返信で、Home Repo の llm-wiki について説明した。良いツイート／Discord メッセージ／Slack メッセージ／Gmail／YouTube コメント／LinkedIn コメントをすべて取り込み、聴衆の理解に不可欠だと述べた。主張には日付（日付またはコミットへの permalinks）を必ず付け、古くなりにくくしている。いずれ圧縮が必要になるが、まだ必要はないと述べた。
+- 原文引用: "Yes, I use a llm-wiki in my home repo, it ingests every good tweet/Discord message/Slack message/gmail/YouTube comment/LinkedIn comment"（2026-11-16 20:22 JST の返信。2026-11-17 の前方キャッチアップで確認）
+- 情報源: x-llm-wiki-home-repo-2026-11-16
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-17 の前方キャッチアップ）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2122289114183516440。リンクなし。主張 #225 として監査表へ追加した。
+
+### 2026-11-16: llm-wiki の具体例を挙げる返信
+
+- 要約: @mattpocockuk・@nateberkopec 宛て自己返信で、llm-wiki の具体例を挙げた。「/wayfinder について人々は何に混乱しているか」「今何を聞かれているか」「コンピレーション動画にできる100のヒントを出して」といった質問に答えられ、回答の質は非常に高いと述べた。
+- 原文引用: "As a concrete example, it allows me to answer questions like: \"What do people get confused about with /wayfinder?\""（2026-11-16 20:23 JST の返信。2026-11-17 の前方キャッチアップで確認）
+- 情報源: x-llm-wiki-concrete-examples-2026-11-16
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-17 の前方キャッチアップ）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2122289504027546106。リンクなし。主張 #225 として監査表へ追加した。
+
+### 2026-11-16: llm-wiki は記憶ではなくエージェント向けデータ構造だと返信
+
+- 要約: @mattpocockuk・@nateberkopec 宛て自己返信で、llm-wiki を「記憶」とは呼ばず、既存のデータから作るエージェント向けのデータ構造だと述べた。
+- 原文引用: "But I wouldn't really describe it as \"memory\", it's just creating a more agent-friendly data structure out of existing data"（2026-11-16 20:24 JST の返信。2026-11-17 の前方キャッチアップで確認）
+- 情報源: x-llm-wiki-not-memory-2026-11-16
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-17 の前方キャッチアップ）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2122289744243503184。リンクなし。主張 #225 として監査表へ追加した。
+
+### 2026-11-16: 速度は欠陥率次第だと返信
+
+- 要約: @ddyods 宛て返信で、速度は欠陥率次第で、バグを抑えなければ 1倍（あるいはそれ以下）に落ちると述べた。
+- 原文引用: "IMO it all depends on the defect rate, you WILL get slowed back down to 1x (or slower) if you don't stay on top of bugs"（2026-11-16 20:30 JST の返信。2026-11-17 の前方キャッチアップで確認）
+- 情報源: x-defect-rate-speed-2026-11-16
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-17 の前方キャッチアップ）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2122291330038874532。リンクなし。主張 #229 として監査表へ追加した。
+
+### 2026-11-16: SOP は人間監査、llm-wiki は時々の監査でよいと返信
+
+- 要約: @nateberkopec 宛て返信で、llm-wiki は3時間ごとに最新のものを集めると述べ、SOP はより構造化して人間が監査すべきで、llm-wiki は時々の人間監査でよいと述べた。
+- 原文引用: "Yes I would agree with that prior - i.e. SOP's should be more structured and largely human-audited. LLM-wiki only needs occasional human audit"（2026-11-16 20:53 JST の返信。2026-11-17 の前方キャッチアップで確認）
+- 情報源: x-sop-human-audit-llm-wiki-2026-11-16
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-17 の前方キャッチアップ）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2122296878008283161。リンクなし。主張 #225 として監査表へ追加した。
+
+### 2026-11-16: @poteto の講演「nuance tends to lead to slop」を紹介
+
+- 要約: @poteto の AIE Code 講演を「excellent」と紹介する単独投稿。最も独創的な要点として「nuance tends to lead to slop」を挙げ、品質を上げるにはエージェントの判断からニュアンスを除く API と自動チェックを設計すべきだと述べた。useEffect の禁止、説明コメントの 99% の禁止、複雑さを隠す API の作成を挙げた。添付画像は講演スライド。
+- 原文引用: "\"nuance tends to lead to slop\""（2026-11-16 22:11 JST の単独投稿。2026-11-17 の前方キャッチアップで個別ページで全文を確認）
+- 情報源: x-poteto-talk-nuance-slop-2026-11-16
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-17 の前方キャッチアップ）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2122316570852487441。投稿自体に外部リンクはなく、添付画像は講演スライド。「Full talk below」は自己返信 2122316636895981883 の YouTube リンクを指す。講演動画の内容自体は未確認（Lauren Tan 調査で全編解析の対象）。主張 #227 として監査表へ追加した。
+
+### 2026-11-16: 「SOTA」は自分にとっての SOTA だと返信
+
+- 要約: @paulbkimdev 宛て返信で、「SOTA」と言うときは自分にとっての SOTA を意味すると述べ、自分の見方だけが重要だと思うほど近視眼的だと思われるならブロックに値するほどの非常識さだと述べた。
+- 原文引用: "I suppose I meant \"SOTA to me\", or \"what I consider SOTA\""（2026-11-16 22:13 JST の返信。2026-11-17 の前方キャッチアップで確認）
+- 情報源: x-sota-to-me-2026-11-16
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-17 の前方キャッチアップ）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2122317108394565741。リンクなし。主張 #228 として監査表へ追加した。
+
+### 2026-11-16: Pi 開発者へのインタビュー配信を告知
+
+- 要約: Pi の開発者 @badlogicgames と @mitsuhiko を招き、現在のソフトウェアエンジニアリングのメタについてインタビューする YouTube ライブを告知する単独投稿。「もっとゆっくり進む必要があるかもしれない」と述べた。開始は 4:20PM UTC（2026-11-17 01:20 JST）。
+- 原文引用: "Starting in a couple of hours! / I'll be interviewing @badlogicgames and @mitsuhiko about the current software engineering meta"（2026-11-16 22:47 JST の単独投稿。2026-11-17 の前方キャッチアップで個別ページで全文とリンク先を確認）
+- 情報源: x-pi-creators-interview-announce-2026-11-16
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-17 の前方キャッチアップ）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2122325627529519558。リンク先は YouTube ライブ「LIVE: Writing code that doesn't suck with the creators of Pi」（https://www.youtube.com/live/ZBTegd8DUZM、Matt Pocock チャンネル）。動画自体は情報源 youtube-ZBTegd8DUZM として登録済みで、全編解析は次のアクションへ登録済み。主張 #230 として監査表へ追加した。
+
+### 2026-11-17: 用語集と ADR はコードで表現できないもののためにあると返信
+
+- 要約: @kevinjrosenberg・@poteto 宛て返信で、コードで表現できないものについては用語集と ADR を明示的に用意すると述べた。
+- 原文引用: "Define 'heavily'? Just a glossary and some ADR's explicitly for stuff the code can't represent"（2026-11-17 00:22 JST の返信。2026-11-17 の前方キャッチアップで確認）
+- 情報源: x-glossary-adrs-2026-11-17
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-17 の前方キャッチアップ）
+- 内容の裏付け: 対象外（発言の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2122349585385525621。リンクなし。主張 #231 として監査表へ追加した。

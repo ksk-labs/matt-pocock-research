@@ -21825,6 +21825,105 @@
    "type": "本人のGitHub",
    "url": "https://github.com/mattpocock/evalite/pull/409",
    "verified_on": "2026-11-15"
+  },
+  {
+   "grade": 1,
+   "id": "x-ai-coding-history-2026-11-16",
+   "note": "2026-11-16 20:16 の単独投稿。2025年11月以降の AI コーディング史を月ごとに綴った長文（Nov 2025: Opus 4.5 リリースと OpenClaw の構築、Dec 2025: モデルがコーディング作業の 95% をこなせるという合意、Jan 2026: Ralph loops の流行、Feb: 認知負債への懸念、Mar: スキルの爆発、Apr: ほとんどの SOTA 開発者が数か月コードを書いていない、May: HTML の不合理な有効性、Jun: Loop Engineering、Jul: あらゆる講演が software factory、Aug: Opus 5 と ASD-STE100、Sep: Grok Bot と manager スレッド、Oct: 約束された速度向上は未実現、Nov: No-slop manifesto）。TL;DR は「no-one is writing code anymore, and we are still figuring out what that means」。リンクなし。2026-11-17 の前方キャッチアップで個別ページで全文を確認。",
+   "title": "X 投稿：2025年11月以降の AI コーディング史",
+   "type": "本人のX（投稿）",
+   "url": "https://x.com/mattpocockuk/status/2122287575557706226",
+   "verified_on": "2026-11-17"
+  },
+  {
+   "grade": 1,
+   "id": "x-no-one-writing-code-by-hand-2026-11-16",
+   "note": "2026-11-16 20:44 の @paulbkimdev 宛て返信。「I don't know anyone still writing code by hand」と述べた。リンクなし。2026-11-17 の前方キャッチアップで確認。",
+   "title": "X 投稿：手でコードを書いている人をもう知らない",
+   "type": "本人のX（返信）",
+   "url": "https://x.com/mattpocockuk/status/2122294784236966191",
+   "verified_on": "2026-11-17"
+  },
+  {
+   "grade": 1,
+   "id": "x-llm-wiki-home-repo-2026-11-16",
+   "note": "2026-11-16 20:22 の @nateberkopec 宛て返信。Home Repo で llm-wiki を使っており、良いツイート／Discord メッセージ／Slack メッセージ／Gmail／YouTube コメント／LinkedIn コメントをすべて取り込む。聴衆の理解に不可欠。主張には日付（日付またはコミットへの permalinks）を必ず付け、古くなりにくくしている。いずれ圧縮が必要になるが、まだ必要はないと述べた。リンクなし。2026-11-17 の前方キャッチアップで確認。",
+   "title": "X 投稿：Home Repo の llm-wiki の説明",
+   "type": "本人のX（返信）",
+   "url": "https://x.com/mattpocockuk/status/2122289114183516440",
+   "verified_on": "2026-11-17"
+  },
+  {
+   "grade": 1,
+   "id": "x-llm-wiki-concrete-examples-2026-11-16",
+   "note": "2026-11-16 20:23 の @mattpocockuk・@nateberkopec 宛て自己返信。llm-wiki の具体例として「/wayfinder について人々は何に混乱しているか」「今何を聞かれているか」「コンピレーション動画にできる100のヒントを出して」といった質問に答えられ、回答の質は非常に高いと述べた。リンクなし。2026-11-17 の前方キャッチアップで確認。",
+   "title": "X 投稿：llm-wiki の具体例",
+   "type": "本人のX（返信）",
+   "url": "https://x.com/mattpocockuk/status/2122289504027546106",
+   "verified_on": "2026-11-17"
+  },
+  {
+   "grade": 1,
+   "id": "x-llm-wiki-not-memory-2026-11-16",
+   "note": "2026-11-16 20:24 の @mattpocockuk・@nateberkopec 宛て自己返信。llm-wiki を「記憶」とは呼ばず、既存のデータから作るエージェント向けのデータ構造だと述べた。リンクなし。2026-11-17 の前方キャッチアップで確認。",
+   "title": "X 投稿：llm-wiki は記憶ではなくエージェント向けデータ構造",
+   "type": "本人のX（返信）",
+   "url": "https://x.com/mattpocockuk/status/2122289744243503184",
+   "verified_on": "2026-11-17"
+  },
+  {
+   "grade": 1,
+   "id": "x-defect-rate-speed-2026-11-16",
+   "note": "2026-11-16 20:30 の @ddyods 宛て返信。速度は欠陥率次第で、バグを抑えなければ 1倍（あるいはそれ以下）に落ちると述べた。リンクなし。2026-11-17 の前方キャッチアップで確認。",
+   "title": "X 投稿：速度は欠陥率次第",
+   "type": "本人のX（返信）",
+   "url": "https://x.com/mattpocockuk/status/2122291330038874532",
+   "verified_on": "2026-11-17"
+  },
+  {
+   "grade": 1,
+   "id": "x-sop-human-audit-llm-wiki-2026-11-16",
+   "note": "2026-11-16 20:53 の @nateberkopec 宛て返信。llm-wiki は3時間ごとに最新のものを集めると述べ、SOP はより構造化して人間が監査すべきで、llm-wiki は時々の人間監査でよいと述べた。リンクなし。2026-11-17 の前方キャッチアップで確認。",
+   "title": "X 投稿：SOP は人間監査、llm-wiki は時々の監査でよい",
+   "type": "本人のX（返信）",
+   "url": "https://x.com/mattpocockuk/status/2122296878008283161",
+   "verified_on": "2026-11-17"
+  },
+  {
+   "grade": 1,
+   "id": "x-poteto-talk-nuance-slop-2026-11-16",
+   "note": "2026-11-16 22:11 の単独投稿。@poteto の AIE Code 講演を「excellent」と紹介し、最も独創的な要点として「nuance tends to lead to slop」を挙げた。品質を上げるにはエージェントの判断からニュアンスを除く API と自動チェックを設計すべきで、useEffect の禁止、説明コメントの 99% の禁止、複雑さを隠す API の作成を挙げた。添付画像は講演スライド（「nuance tends to lead to slop」「just design better APIs」、@poteto のクレジットあり）。投稿自体に外部リンクはなく、「Full talk below」は自己返信（2122316636895981883）の YouTube リンクを指す。講演動画の内容自体は未確認（Lauren Tan 調査で全編解析の対象）。2026-11-17 の前方キャッチアップで個別ページで全文を確認。",
+   "title": "X 投稿：@poteto の講演「nuance tends to lead to slop」の紹介",
+   "type": "本人のX（投稿）",
+   "url": "https://x.com/mattpocockuk/status/2122316570852487441",
+   "verified_on": "2026-11-17"
+  },
+  {
+   "grade": 1,
+   "id": "x-sota-to-me-2026-11-16",
+   "note": "2026-11-16 22:13 の @paulbkimdev 宛て返信。「SOTA」と言うときは自分にとっての SOTA を意味すると述べ、自分の見方だけが重要だと思うほど近視眼的だと思われるならブロックに値するほどの非常識さだと述べた。リンクなし。2026-11-17 の前方キャッチアップで確認。",
+   "title": "X 投稿：「SOTA」は自分にとっての SOTA",
+   "type": "本人のX（返信）",
+   "url": "https://x.com/mattpocockuk/status/2122317108394565741",
+   "verified_on": "2026-11-17"
+  },
+  {
+   "grade": 1,
+   "id": "x-pi-creators-interview-announce-2026-11-16",
+   "note": "2026-11-16 22:47 の単独投稿。Pi の開発者 @badlogicgames（Mario Zechner）と @mitsuhiko（Armin Ronacher）を招き、現在のソフトウェアエンジニアリングのメタについてインタビューする YouTube ライブを告知した。「Maybe we need to slow the f*** down」。開始は 4:20PM UTC（2026-11-17 01:20 JST）。リンク先は YouTube ライブ「LIVE: Writing code that doesn't suck with the creators of Pi」（Matt Pocock チャンネル、video_id ZBTegd8DUZM）。動画自体は情報源 youtube-ZBTegd8DUZM として登録済みで、全編解析は 2026-11-15 の月次確認で次のアクションへ登録済み。2026-11-17 の前方キャッチアップで個別ページで全文とリンク先を確認。",
+   "title": "X 投稿：Pi 開発者へのインタビュー配信の告知",
+   "type": "本人のX（投稿）",
+   "url": "https://x.com/mattpocockuk/status/2122325627529519558",
+   "verified_on": "2026-11-17"
+  },
+  {
+   "grade": 1,
+   "id": "x-glossary-adrs-2026-11-17",
+   "note": "2026-11-17 00:22 の @kevinjrosenberg・@poteto 宛て返信。コードで表現できないものについては用語集と ADR を明示的に用意すると述べた。リンクなし。2026-11-17 の前方キャッチアップで確認。",
+   "title": "X 投稿：用語集と ADR はコードで表現できないもののためにある",
+   "type": "本人のX（返信）",
+   "url": "https://x.com/mattpocockuk/status/2122349585385525621",
+   "verified_on": "2026-11-17"
   }
  ]
 }
