@@ -21924,6 +21924,42 @@
    "type": "本人のX（返信）",
    "url": "https://x.com/mattpocockuk/status/2122349585385525621",
    "verified_on": "2026-11-17"
+  },
+  {
+   "grade": 1,
+   "id": "x-prompt-of-the-day-xstate-v6-2026-11-17",
+   "note": "2026-11-17 18:11 の単独投稿。「Prompt of the day」として XState v6 beta の評価手順を提示した。調べる内容と問題の特定、ドラフト PR での概念実証、結果の完全な検証、評価軸（API のニュアンスの少なさ、型安全性、テスト容易性、循環的複雑性、ドキュメント品質、デプロイ変更）と総合推奨。リンクなし。2026-11-18 の前方キャッチアップで検索結果で全文を確認。",
+   "title": "X 投稿：「Prompt of the day」XState v6 beta の評価",
+   "type": "本人のX（投稿）",
+   "url": "https://x.com/mattpocockuk/status/2122618527840354327",
+   "verified_on": "2026-11-18"
+  },
+  {
+   "grade": 1,
+   "id": "x-xstate-v6-beta-announce-2026-11-17",
+   "note": "2026-11-17 18:11 の自己返信。「XState v6 Beta (nice work @DavidKPiano)」と Stately の告知記事「Announcing XState v6 beta」へのリンクを添えた。リンク先は https://stately.ai/blog/2026-11-05-xstate-v6-beta（2026-11-05 公開）で、個別ページで展開先 URL とタイトルを確認。2026-11-18 の前方キャッチアップで確認。",
+   "title": "X 投稿：XState v6 beta の告知を共有",
+   "type": "本人のX（返信）",
+   "url": "https://x.com/mattpocockuk/status/2122618702910849187",
+   "verified_on": "2026-11-18"
+  },
+  {
+   "grade": 1,
+   "id": "x-constrain-experiment-2026-11-17",
+   "note": "2026-11-17 20:53 の単独投稿。「Today's experiment」として、好みのツールを極端に制約した版で「成功のブラックホール」を作る構想を提示した。例として React は使えるが状態は Zustand／useReducer のみに限定し、厳しい lint ルールでニュアンスを削る。/constrain と呼ぶことを考えている。リンクなし。2026-11-18 の前方キャッチアップで検索結果で全文を確認。",
+   "title": "X 投稿：/constrain 構想——ツールを極端に制約する実験",
+   "type": "本人のX（投稿）",
+   "url": "https://x.com/mattpocockuk/status/2122659341685694586",
+   "verified_on": "2026-11-18"
+  },
+  {
+   "grade": 1,
+   "id": "x-xstate-v6-not-adopted-render-3x-2026-11-18",
+   "note": "2026-11-18 00:48 の @shuba_dev 宛て返信（「Prompt of the day」のスレッド内）。XState v6 beta は未採用だが、既存の実装の大きな誤りを指摘し、レンダリングを3倍速くする修正につながったと述べた。リンクなし。2026-11-18 の前方キャッチアップで検索結果で全文を確認。",
+   "title": "X 投稿：XState v6 beta は未採用だがレンダリング3倍速の誤りを指摘",
+   "type": "本人のX（返信）",
+   "url": "https://x.com/mattpocockuk/status/2122718523768426931",
+   "verified_on": "2026-11-18"
   }
  ]
 }
