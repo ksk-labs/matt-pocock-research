@@ -198,6 +198,10 @@ Matt Pocock（X: @mattpocockuk、GitHub: mattpocock、Total TypeScript の作者
 
 ## 次のアクション
 
+- 実行待ち: video-full-analysis-2026-11 開始点: 2026-11-15 状態: 実行中
+- 実行待ち: video-x-native-2123098316867051991 開始点: 2026-11-19 状態: 実行中
+- 実行待ち: checks-rerun-42617620467-conclusion 開始点: 2026-11-21 状態: 実行中
+
 - [x] 深掘り第1チャンク: AI Hero の記事（単独記事・チュートリアル81件）とスキルカタログの精読、mattpocock/skills の SKILL.md 39件の精読と台帳化（2026-11-05 完了。精読記録は docs/deep-aihero-skills.md ほか全4ファイル。情報源は123件となり、台帳は data/web-ledger.jsonl 223件と data/github-ledger.jsonl 44件を新設した。oq-002 と oq-006 は解決し、oq-007 は公開情報から分かる範囲で解決して残りを oq-009・oq-010 へ分離した）
 - [x] 深掘り第2チャンク: YouTube の一覧確定と音声確認（一覧確定と oq-001 の解決は 2026-11-05 に完了した。全タブ314件の一覧は .scratch/video-survey-state.json に保持し、台帳化は data/videos-ledger.jsonl ではなく状態ファイルの形式で代替した。音声確認は第三者出演20件と本人動画18件を統合バッチ9で情報源へ反映済み）。開始点: 第1チャンクの完了時（2026-11-06 完了: 音声確認は全件完了し、残り296件を統合バッチ13で情報源へ反映した）
 - [x] 動画の音声確認の継続: 残件297件（本人動画126件、ライブ21件、Shorts 149件、React Advanced London 2026 の録画未所在1件）を .scratch/video-work/run_queue.py で区分ごとに再開し、確認できた分から情報源へ順次反映する。開始点: 統合バッチ9の完了直後（即時継続可能）（2026-11-06 完了: 残件はすべて done となり（対象335件中 done 334件・重複1件、未完了0件）、統合バッチ13で情報源へ反映した。React Advanced London 2026 の録画は、同日に録画ページの公開を確認したため、音声確認を次の項目へ分離した。新チャンネル「Matt Pocock AI」の棚卸しも次の項目へ分離した）
