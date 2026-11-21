@@ -22036,7 +22036,7 @@
   {
    "grade": 1,
    "id": "email-ai-skills-day1",
-   "note": "無料メールコース「AI Skills for Real Engineers」Day 1。2026-11-07 04:17 JST に Muse 専用 Gmail へ配信。差出人 Matt Pocock (AI Hero) ＜matt@aihero.dev＞。AI Hero の9スキル（Brainstorm、Create Video、Create Image、Build a Repo、Code Review、Debug、Explain、Refine、Research）を自分のエージェントへ入れる手順。スキルは「自分の意思決定をエンコードしたワークフロー」と説明。導入パスは Claude Code／Claude／Cursor の3種。2026-11-19 のブラウザ Gmail 確認で要旨を確認（全文転記ではない）。個別の URL は無いため申込ページの URL を置く",
+   "note": "無料メールコース「AI Skills for Real Engineers」Day 1。2026-11-07 04:17 JST に Muse 専用 Gmail へ配信。差出人 Matt Pocock (AI Hero) ＜matt@aihero.dev＞。スキル一式の導入手順（Claude Code は claude plugins install mattpocock-skills、それ以外は npx skills@latest add mattpocock/skills で約70種のツールに対応）と、コース全体の枠組みを提示する。「Prompts are disposable. Workflows are reusable.」を掲げ、全7レッスンは1つのワークフローを実行順に並べたものだとする（2: /grill-with-docs、3: /prototype と /handoff、4: /to-spec と /to-tickets、5: Sandcastle、6: /code-review、7: 全ループ）。旧要旨にあった「AI Hero の9スキル（Brainstorm 等）」の一覧と「スキルは自分の意思決定をエンコードしたワークフロー」という定義は本文に存在せず、誤りだった。2026-11-19 のブラウザ確認に基づく旧要旨は本文と異なる点があったため、2026-11-21 に Gmail コネクタ経由でメール本文（一次テキスト）を確認して差し替えた（要旨のみの記録で、全文転記ではない）。",
    "title": "メールコース AI Skills for Real Engineers Day 1: Install the skills, then pick your path",
    "type": "本人のメール",
    "url": "https://www.aihero.dev/skills/subscribe",
@@ -22045,7 +22045,7 @@
   {
    "grade": 1,
    "id": "email-ai-skills-day2",
-   "note": "無料メールコース「AI Skills for Real Engineers」Day 2。2026-11-08 04:37 JST に Muse 専用 Gmail へ配信。差出人 Matt Pocock (AI Hero) ＜matt@aihero.dev＞。あいまいな指示（霧）から作らせない。要点は「やる価値のある仕事なら、依頼にあと1分かける価値がある」。エージェントが質問すべきは、ドキュメントにない判断・欠けている詳細・外部から見える挙動。/grill-with-docs で不足を特定し質問して埋めてから着手する。2026-11-19 のブラウザ Gmail 確認で要旨を確認（全文転記ではない）。個別の URL は無いため申込ページの URL を置く",
+   "note": "無料メールコース「AI Skills for Real Engineers」Day 2。2026-11-08 04:37 JST に Muse 専用 Gmail へ配信。差出人 Matt Pocock (AI Hero) ＜matt@aihero.dev＞。/grill-with-docs の回。曖昧なアイデア（霧）をそのまま作らせない。grill で言語を研ぎ、コードベース自身の言葉を取り込み、判断を表に出してから作る。小さいタスクは grill の文脈を保ったまま実装し、大きいタスクでは長い連鎖の第一歩になる。2026-11-19 のブラウザ確認に基づく旧要旨は本文と異なる点があったため、2026-11-21 に Gmail コネクタ経由でメール本文（一次テキスト）を確認して差し替えた（要旨のみの記録で、全文転記ではない）。",
    "title": "メールコース AI Skills for Real Engineers Day 2: Do not let the agent build from fog",
    "type": "本人のメール",
    "url": "https://www.aihero.dev/skills/subscribe",
@@ -22054,7 +22054,7 @@
   {
    "grade": 1,
    "id": "email-ai-skills-day3",
-   "note": "無料メールコース「AI Skills for Real Engineers」Day 3。2026-11-09 04:37 JST に Muse 専用 Gmail へ配信。差出人 Matt Pocock (AI Hero) ＜matt@aihero.dev＞。分からない問いは「おもちゃ版」で検証する。質問を書き出す→小さなプロトタイプを作る→目視で比較し勝者を選んでから本実装。プロトタイプは捨てる前提、比較はブラウザで目視、勝った方だけ本番へ。2026-11-19 のブラウザ Gmail 確認で要旨を確認（全文転記ではない）。個別の URL は無いため申込ページの URL を置く",
+   "note": "無料メールコース「AI Skills for Real Engineers」Day 3。2026-11-09 04:37 JST に Muse 専用 Gmail へ配信。差出人 Matt Pocock (AI Hero) ＜matt@aihero.dev＞。/prototype と /handoff の回。会話では答えられない問いは、1つの問いに答える使い捨てのプロトタイプで確かめる。/handoff で問いだけを新しいセッションへ移し、答えを計画側のスレッドへ持ち帰る。2026-11-19 のブラウザ確認に基づく旧要旨は本文と異なる点があったため、2026-11-21 に Gmail コネクタ経由でメール本文（一次テキスト）を確認して差し替えた（要旨のみの記録で、全文転記ではない）。",
    "title": "メールコース AI Skills for Real Engineers Day 3: Some questions need a toy version",
    "type": "本人のメール",
    "url": "https://www.aihero.dev/skills/subscribe",
@@ -22063,8 +22063,8 @@
   {
    "grade": 1,
    "id": "email-ai-skills-day4",
-   "note": "無料メールコース「AI Skills for Real Engineers」Day 4。2026-11-10 04:37 JST に Muse 専用 Gmail へ配信。差出人 Matt Pocock (AI Hero) ＜matt@aihero.dev＞。作業は隔離されたサンドボックスで。悪い例は本番 DB のパスワードを渡して直接変更させること。良い例は同じ構造のテスト DB を用意しそちらだけ触らせること。ガイド4ステップ: テスト DB をコピー、変更を小さく区切る、変更は後でレビュー、テストを自動化。2026-11-19 のブラウザ Gmail 確認で要旨を確認（全文転記ではない）。個別の URL は無いため申込ページの URL を置く",
-   "title": "メールコース AI Skills for Real Engineers Day 4: Some questions need to be run in isolation",
+   "note": "無料メールコース「AI Skills for Real Engineers」Day 4。2026-11-10 04:37 JST に Muse 専用 Gmail へ配信。差出人 Matt Pocock (AI Hero) ＜matt@aihero.dev＞。/to-spec と /to-tickets の回。方向が固まったら、文脈が新鮮なうちに /to-spec で製品の形を固定し、/to-tickets で独立に構築・テスト・レビューできる縦割りのスライスに分ける。ワークフロー全体（grill → 必要なら prototype → 回答を持ち帰る → to-spec → to-tickets → AFK ループ）を明示する。旧タイトル「Some questions need to be run in isolation」と旧要旨（テスト DB の話）は本文に存在せず、誤りだった。2026-11-19 のブラウザ確認に基づく旧要旨は本文と異なる点があったため、2026-11-21 に Gmail コネクタ経由でメール本文（一次テキスト）を確認して差し替えた（要旨のみの記録で、全文転記ではない）。",
+   "title": "メールコース AI Skills for Real Engineers Day 4: Big work needs smaller handles",
    "type": "本人のメール",
    "url": "https://www.aihero.dev/skills/subscribe",
    "verified_on": "2026-11-19"
@@ -22072,7 +22072,7 @@
   {
    "grade": 1,
    "id": "email-ai-skills-day5",
-   "note": "無料メールコース「AI Skills for Real Engineers」Day 5。2026-11-11 04:37 JST に Muse 専用 Gmail へ配信。差出人 Matt Pocock (AI Hero) ＜matt@aihero.dev＞。安全な作業場所の6習慣: 毎朝まっさらなブランチ、依存関係の分離、テスト自動化、変更を小さく区切る、変更は必ずレビュー、エージェントにはテスト環境だけ触らせる。提示プロンプト3件。2026-11-19 のブラウザ Gmail 確認で要旨を確認（全文転記ではない）。個別の URL は無いため申込ページの URL を置く",
+   "note": "無料メールコース「AI Skills for Real Engineers」Day 5。2026-11-11 04:37 JST に Muse 専用 Gmail へ配信。差出人 Matt Pocock (AI Hero) ＜matt@aihero.dev＞。Sandcastle の回。AFK 作業を見える・隔離された・レビュー可能な形で回すための自作ツール（@ai-hero/sandcastle）を紹介する。以前使った Docker Sandbox は中が見えず調整しにくかったため置き換えた。サンドボックスは macOS／Linux ネイティブ、Docker／Podman、Vercel 等のクラウドに対応し、分岐の管理とレビュー可能なコミットを返す。要件は、範囲を絞ったタスク、隔離環境、見えるログ、レビュー可能なコミット、2パス目のレビュー経路。旧要旨（安全な作業場所の6習慣）は本文と異なり、誤りだった。2026-11-19 のブラウザ確認に基づく旧要旨は本文と異なる点があったため、2026-11-21 に Gmail コネクタ経由でメール本文（一次テキスト）を確認して差し替えた（要旨のみの記録で、全文転記ではない）。",
    "title": "メールコース AI Skills for Real Engineers Day 5: Give your agents a safer place to work",
    "type": "本人のメール",
    "url": "https://www.aihero.dev/skills/subscribe",
@@ -22081,8 +22081,8 @@
   {
    "grade": 1,
    "id": "email-ai-skills-day6",
-   "note": "無料メールコース「AI Skills for Real Engineers」Day 6。2026-11-12 04:37 JST に Muse 専用 Gmail へ配信。差出人 Matt Pocock (AI Hero) ＜matt@aihero.dev＞。まずコンテキストを作り、次にものを作る。失敗談: 「ログイン機能を作って」とだけ頼み3時間の作り直しになった。対策4実践: /new で新しい会話、質問を書き出す、ドキュメントを最新化、小さく区切る。2026-11-19 のブラウザ Gmail 確認で要旨を確認（全文転記ではない）。個別の URL は無いため申込ページの URL を置く",
-   "title": "メールコース AI Skills for Real Engineers Day 6: Build the context, then build the thing",
+   "note": "無料メールコース「AI Skills for Real Engineers」Day 6。2026-11-12 04:37 JST に Muse 専用 Gmail へ配信。差出人 Matt Pocock (AI Hero) ＜matt@aihero.dev＞。/code-review と /improve-codebase-architecture の回。エージェントの実行後は「コードが動くか」だけでなく、課題の曖昧さ・検証の弱さ・ドメイン言語の欠如・指示の不明瞭さ・アーキテクチャの分かりにくさという、ワークフロー側の手がかりを読む。コードを直し、次にその実行を形作った指示・継ぎ目・検証・アーキテクチャを改善することで、次の実行が楽になる。旧タイトル「Build the context, then build the thing」と旧要旨は本文に存在せず、誤りだった。2026-11-19 のブラウザ確認に基づく旧要旨は本文と異なる点があったため、2026-11-21 に Gmail コネクタ経由でメール本文（一次テキスト）を確認して差し替えた（要旨のみの記録で、全文転記ではない）。",
+   "title": "メールコース AI Skills for Real Engineers Day 6: Make every agent run teach the next one",
    "type": "本人のメール",
    "url": "https://www.aihero.dev/skills/subscribe",
    "verified_on": "2026-11-19"
@@ -22090,8 +22090,8 @@
   {
    "grade": 1,
    "id": "email-ai-skills-day7",
-   "note": "無料メールコース「AI Skills for Real Engineers」Day 7（最終）。2026-11-13 04:37 JST に Muse 専用 Gmail へ配信。差出人 Matt Pocock (AI Hero) ＜matt@aihero.dev＞。振り返り3点: 「何を」ではなく「なぜ／どこで／誰が」を伝える、小さなプロトタイプで検証する、サンドボックスで安全に作業する。2026-11-14 04:37 JST の修了メールで参加証明書へのリンクが届いた。2026-11-19 のブラウザ Gmail 確認で要旨を確認（全文転記ではない。クイズへの回答・確認ボタン・証明書リンクのクリックはしていない）。個別の URL は無いため申込ページの URL を置く",
-   "title": "メールコース AI Skills for Real Engineers Day 7: One year from now, this will feel natural",
+   "note": "無料メールコース「AI Skills for Real Engineers」Day 7。2026-11-13 04:37 JST に Muse 専用 Gmail へ配信。差出人 Matt Pocock (AI Hero) ＜matt@aihero.dev＞。全ループの回（最終）。7つの手順（/grill-with-docs、/prototype、/handoff、/to-spec、/to-tickets、Sandcastle、/code-review と /improve-codebase-architecture）を1つのループとしてチェックリストで提示する。成果物は完成した差分だけでなく、より良いワークフロー・指示・次の実行のための地図だとする。修了メールと参加証明書が次に届く旨。2026-11-14 04:37 JST の修了メールで証明書へのリンクが届いた。旧タイトル「One year from now, this will feel natural」と旧要旨は本文に存在せず、誤りだった。2026-11-19 のブラウザ確認に基づく旧要旨は本文と異なる点があったため、2026-11-21 に Gmail コネクタ経由でメール本文（一次テキスト）を確認して差し替えた（要旨のみの記録で、全文転記ではない）。",
+   "title": "メールコース AI Skills for Real Engineers Day 7: Put the whole workflow together",
    "type": "本人のメール",
    "url": "https://www.aihero.dev/skills/subscribe",
    "verified_on": "2026-11-19"
