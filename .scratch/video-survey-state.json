@@ -1,7 +1,7 @@
 {
   "project": "matt-pocock-research",
   "survey": "動画・音声の全件確認（話者特定つき）",
-  "updated_at": "2026-11-15T22:41:00+09:00",
+  "updated_at": "2026-11-19T09:35:00+09:00",
   "scope": {
     "own_channel": {
       "channel": "@mattpocockuk (UCswG6FSbgZjbWtdf_hMLaow)",
@@ -12,7 +12,8 @@
     },
     "third_party_targets": 22,
     "third_party_breakdown": "登録済み3件＋棚卸しで確認済みの新規19件（うち roundup 1件は抜粋再利用のため重複として記録し、元回の音声確認で兼ねる）",
-    "total_targets": 339,
+    "total_targets": 340,
+    "x_native_videos": 1,
     "excluded": [
       {
         "id": "third-party-react-advanced-2022-typescript-react",
@@ -76,7 +77,7 @@
   "status_counts": {
     "done": 334,
     "duplicate": 1,
-    "todo": 4
+    "todo": 5
   },
   "status_by_group": {
     "P0-third-party-registered": {
@@ -100,6 +101,9 @@
     },
     "P5-third-party-talks": {
       "done": 3
+    },
+    "P6-x-native-video": {
+      "todo": 1
     }
   },
   "targets": [
@@ -5498,6 +5502,20 @@
       "status": "todo",
       "transcript": null,
       "note": "2026-11-15 の月次確認で公式 RSS から検出。全編解析は未実施（次のアクションへ登録）",
+      "analyzed": false
+    },
+    {
+      "id": "x-2123098316867051991",
+      "group": "P6-x-native-video",
+      "kind": "x",
+      "title": "70分の作業実況動画（watch me work 深掘り）: 21,000行 PR の構築",
+      "date": "2026-11-19",
+      "duration_sec": 4170,
+      "video_id": "2123098316867051991",
+      "source_candidate_id": "x-2123098316867051991",
+      "status": "todo",
+      "transcript": null,
+      "note": "2026-11-19 の前方キャッチアップで検出。X ネイティブ動画（1:09:30、タイトルなし、YouTube へのリンクなし）。全編解析は未実施（次のアクションへ登録）。X 動画のため YouTube 経路の音声取得は使えず、解析時に取得方法を決める。01:37 JST の返信で紹介された YouTube「The Home Repo」動画（yt-hWe-j78vNpc）とは別物",
       "analyzed": false
     }
   ]

@@ -5403,3 +5403,123 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 - 内容の裏付け: なし（本人の申告のみ。誤りの内容と修正の実物は未確認）
 - 主張の状態: 新規
 - メモ: 参照先: https://x.com/mattpocockuk/status/2122718523768426931。リンクなし。主張 #234 として監査表へ追加した。
+
+### 2026-11-14: 無料メールコース「AI Skills for Real Engineers」全7回を完結
+
+- 要約: Muse 専用 Gmail で受信した全7回のメールを確認した。Day 1 はスキルを「自分の意思決定をエンコードしたワークフロー」と定義し AI Hero の9スキルをエージェントへ入れる手順、Day 2 はあいまいな指示から作らせず /grill-with-docs で不足を埋める、Day 3 は分からない問いは「おもちゃ版」で検証する、Day 4 は作業を隔離されたサンドボックスで行う、Day 5 は安全な作業場所の6習慣、Day 6 はまずコンテキストを作り次にものを作る、Day 7 は「何を」ではなく「なぜ／どこで／誰が」を伝える振り返り。2026-11-06〜13 に配信され、11-14 に修了証明書のメールが届いた。
+- 原文引用: 「AI Skills for Real Engineers: Free Seven-Lesson Email Course」（申込ページのタイトル。2026-11-19 の前方キャッチアップで Gmail の受信7通と修了メールを確認し、要旨を記録）
+- 情報源: email-ai-skills-day1、email-ai-skills-day2、email-ai-skills-day3、email-ai-skills-day4、email-ai-skills-day5、email-ai-skills-day6、email-ai-skills-day7、aihero-skills-subscribe
+- 出所の確かさ: 高（本人のメールを Muse 専用 Gmail で直接確認、2026-11-19 の前方キャッチアップ）
+- 内容の裏付け: あり（申込ページの存在と7通の配信を確認した。クイズへの回答・確認ボタン・証明書リンクのクリックはしていない）
+- 主張の状態: 新規
+- メモ: 参照先: https://www.aihero.dev/skills/subscribe。主張 #242 として監査表へ追加した。
+
+### 2026-11-19: Home Repo を使うと返信
+
+- 要約: @stevebeauge への返信で Home Repo を使うと述べ、YouTube「The Home Repo」動画へのリンクカードを添えた。
+- 原文引用: "I'd use a Home Repo:"（2026-11-19 01:37 JST の返信。2026-11-19 の前方キャッチアップで検索結果で全文を確認し、リンク先は個別ページで展開先を確認）
+- 情報源: x-home-repo-recommend-2026-11-19、youtube-hWe-j78vNpc
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-19 の前方キャッチアップ）
+- 内容の裏付け: あり（リンク先の YouTube 動画「The Home Repo」は既存の情報源として登録済み）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2123093348626186625、https://www.youtube.com/watch?v=hWe-j78vNpc。主張 #235 として監査表へ追加した。
+
+### 2026-11-19: 70分の作業実況動画「watch me work」深掘りを投稿
+
+- 要約: 約6か月ぶりの「watch me work」深掘りとして、21,000行 PR の構築を70分で実況する X ネイティブ動画（1:09:30）を添えた。DDD with /grill-with-docs、/retro によるコードベース改善、ヒューマンレビューの効果的な進め方に焦点を当てた。スキルリポジトリは世界で最もスターの多いスキルリポジトリになったと述べた。
+- 原文引用: "It's been nearly 6 months since I posted a 'watch me work' deep dive on my skills"（2026-11-19 01:57 JST の単独投稿。2026-11-19 の前方キャッチアップで検索結果で全文を確認）
+- 情報源: x-watch-me-work-70min-video-2026-11-19
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-19 の前方キャッチアップ）
+- 内容の裏付け: なし（動画の内容自体は未確認。全編解析は次のアクションへ登録済み）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2123098316867051991。動画は X ネイティブでタイトルなし。主張 #236 として監査表へ追加した。
+
+### 2026-11-19: 無料メールコース「AI Skills for Real Engineers」を紹介
+
+- 要約: 自分宛ての自己返信で、開発プロセスを高める無料メールコースを紹介し、申込ページへのリンクカードを添えた。コースは全7レッスン。
+- 原文引用: "Here's a free email course you can use to level up your development process:"（2026-11-19 01:58 JST の自己返信。2026-11-19 の前方キャッチアップで検索結果で全文を確認し、リンク先は個別ページで展開先を確認）
+- 情報源: x-email-course-ai-skills-2026-11-19、aihero-skills-subscribe
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-19 の前方キャッチアップ）
+- 内容の裏付け: あり（申込ページの存在と7通の配信を 2026-11-19 のブラウザ・Gmail 確認で確認した）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2123098517422129660、https://www.aihero.dev/skills/subscribe。主張 #237 として監査表へ追加した。
+
+### 2026-11-19: Home Repo は問題空間・ドメイン単位で整理できると返信
+
+- 要約: @CrypticTac への返信（@stevebeauge のスレッド）で、Home Repo により、リポジトリ単位ではなく問題空間・ドメイン単位で整理できると述べた。
+- 原文引用: "Yep, all of that is true But that allows you to organise things not by repo, but by problem space or domain"（2026-11-19 02:21 JST の返信。2026-11-19 の前方キャッチアップで検索結果で全文を確認）
+- 情報源: x-home-repo-organise-problem-space-2026-11-19
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-19 の前方キャッチアップ）
+- 内容の裏付け: なし（本人の主張の表明のみ）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2123104323877880108。リンクなし。主張 #238 として監査表へ追加した。
+
+### 2026-11-19: 単一モデルなら home repo に GLOSSARY.md を置くと返信
+
+- 要約: @MiguelColeto への返信で、単一モデルなら home repo に GLOSSARY.md を置くのがよいと述べた。
+- 原文引用: "IMO if it's a single model, use a GLOSSARY.md in the home repo"（2026-11-19 16:21 JST の返信。2026-11-20 の前方キャッチアップで検索結果で全文を確認）
+- 情報源: x-glossary-md-home-repo-2026-11-19
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-20 の前方キャッチアップ）
+- 内容の裏付け: なし（本人の主張の表明のみ。GLOSSARY.md の扱いは主張 #231 と関連）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2123315809800126872。リンクなし。主張 #239 として監査表へ追加した。
+
+### 2026-11-19: Home Repo・セットアップ doctrine の5点を返信
+
+- 要約: @buildwithquinn への返信で、Home Repo・セットアップ doctrine の5点を述べた。コードベースは記憶、セットアップの執拗な剪定、home repo が「3つの主要リポジトリ」問題を解く、セッション開始スキルは不要、サブエージェントの編成は Claude Code で十分。
+- 原文引用: "Your codebase is your memory"／"Relentlessly prune your setup"（2026-11-19 16:23 JST の返信。2026-11-20 の前方キャッチアップで検索結果で全文を確認）
+- 情報源: x-home-repo-five-points-2026-11-19
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-20 の前方キャッチアップ）
+- 内容の裏付け: なし（本人の主張の表明のみ）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2123316173366296886。リンクなし。主張 #240 として監査表へ追加した。
+
+### 2026-11-19: AI Coding Crash Course の非コーディング業務への転用を示唆
+
+- 要約: AI Coding Crash Course を読み返し、その多くが非コーディング業務へ直接転用できると述べ、アイデアを得ているとした。
+- 原文引用: "it is insane how much of it can be directly ported to non-coding work"（2026-11-19 18:05 JST の単独投稿。2026-11-20 の前方キャッチアップで検索結果で全文を確認）
+- 情報源: x-crash-course-non-coding-2026-11-19
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-20 の前方キャッチアップ）
+- 内容の裏付け: なし（本人の主張の表明のみ。転用の具体例は材料内に無い）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2123341910559318124。リンクなし。主張 #241 として監査表へ追加した。
+
+### 2026-11-20: aihero.dev の記事「How To Kill The Bloat In Claude Code's System Prompt」を共有
+
+- 要約: @buildwithquinn への返信で、aihero.dev の記事へのリンクのみを投稿した。
+- 原文引用: （リンクのみの投稿のため引用なし。2026-11-20 01:00 JST の返信。2026-11-20 の前方キャッチアップで検索結果で確認し、リンク先は個別ページで展開先を確認）
+- 情報源: x-aihero-bloat-system-prompt-article-2026-11-20
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-20 の前方キャッチアップ）
+- 内容の裏付け: なし（記事本文の精読は未実施）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2123446244551131205、https://www.aihero.dev/how-to-kill-the-bloat-in-claude-codes-system-prompt。主張監査への追加は見送った（リンク共有のみで主張の表明を含まないため）。
+
+### 2026-11-21: 「Prompt of the day」コメントは有害——分類・削除・ADR への移行を提示
+
+- 要約: 「Prompt of the day」として、コードコメントを同語反復・言い訳・陳腐化・意思決定記録の4種に分類し、同語反復／陳腐化は削除、言い訳は削除して issue 化、意思決定記録は ADR へ移すプロンプトを提示した。コメントを禁じる lint ルール、ラチェット方式、/delete-comment スキルの作成、削減行数の見積もりまで含む。「コメントは有害」という立場を表明した。
+- 原文引用: "I'm sold - comments considered harmful"（2026-11-21 00:19 JST の単独投稿。2026-11-21 の前方キャッチアップで検索結果で全文を確認）
+- 情報源: x-prompt-of-the-day-comments-harmful-2026-11-21
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-21 の前方キャッチアップ）
+- 内容の裏付け: なし（本人の構想・立場の表明であり、/delete-comment スキルの実装は未確認）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2123798388227403983。リンクなし。主張 #243 として監査表へ追加した。
+
+### 2026-11-21: 非開発者向け初のスキル /vector を開発中と告知
+
+- 要約: 非開発者向け初のスキル /vector を開発中と告知した。あらゆるタスクへの AI の委譲を導く6ステップのワークフローで、使いやすく、信頼でき、時間とともに改善するもの。企業で VECTOR セッションを運営するためのフレームワークとドキュメントも公開予定で、近日公開とした。
+- 原文引用: "Cooking my first skill for non-devs"／"It's called /vector"（2026-11-21 01:05 JST の単独投稿。2026-11-21 の前方キャッチアップで検索結果で全文を確認）
+- 情報源: x-vector-skill-non-devs-2026-11-21
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-21 の前方キャッチアップ）
+- 内容の裏付け: なし（スキルの公開は未確認）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2123810087361810663。画像1枚付き。主張 #244 として監査表へ追加した。
+
+### 2026-11-21: ADR スレッド——コメントの価値と ADR の使い方を返信
+
+- 要約: @ItsPatrickU とのスレッドで、コメントには削除前に抽出すべき価値があること、ADR は短く鋭いのが最良で驚くべき決定・反転しにくい決定に使うこと、ADR はエージェントが既に検討済みの道を繰り返し勧めないために必須であること、「なぜ置かれたかを知るまではフェンスを外すな」という考え方、コメントがコードベースの「なぜ」の悪い置き場所である以上 ADR が良い置き場所であることを、返信と自己返信で述べた。
+- 原文引用: "do not remove a fence until you know why it was put up in the first place"（2026-11-21 03:50〜04:29 JST の返信と自己返信。2026-11-21 の前方キャッチアップで検索結果で全文を確認）
+- 情報源: x-comments-value-before-deletion-2026-11-21、x-adrs-short-sharp-surprising-2026-11-21、x-adrs-essential-for-agents-2026-11-21、x-do-not-remove-fence-2026-11-21、x-adr-store-of-why-2026-11-21
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-21 の前方キャッチアップ）
+- 内容の裏付け: なし（本人の主張の表明のみ。主張 #231・#243 と関連）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2123851525571375458、https://x.com/mattpocockuk/status/2123860597963894965、https://x.com/mattpocockuk/status/2123860812607758629、https://x.com/mattpocockuk/status/2123861012550148104、https://x.com/mattpocockuk/status/2123861337650471082。リンクなし。主張 #243 として監査表へ追加した。
