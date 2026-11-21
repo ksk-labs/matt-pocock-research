@@ -198,8 +198,8 @@ Matt Pocock（X: @mattpocockuk、GitHub: mattpocock、Total TypeScript の作者
 
 ## 次のアクション
 
-- 実行待ち: video-full-analysis-2026-11 開始点: 2026-11-15 状態: 実行中
-- 実行待ち: video-x-native-2123098316867051991 開始点: 2026-11-19 状態: 実行中
+- 実行待ち: video-full-analysis-2026-11 開始点: 2026-11-15 状態: 完了
+- 実行待ち: video-x-native-2123098316867051991 開始点: 2026-11-19 状態: 完了
 - 実行待ち: checks-rerun-42617620467-conclusion 開始点: 2026-11-21 状態: 完了
 
 - [x] 深掘り第1チャンク: AI Hero の記事（単独記事・チュートリアル81件）とスキルカタログの精読、mattpocock/skills の SKILL.md 39件の精読と台帳化（2026-11-05 完了。精読記録は docs/deep-aihero-skills.md ほか全4ファイル。情報源は123件となり、台帳は data/web-ledger.jsonl 223件と data/github-ledger.jsonl 44件を新設した。oq-002 と oq-006 は解決し、oq-007 は公開情報から分かる範囲で解決して残りを oq-009・oq-010 へ分離した）

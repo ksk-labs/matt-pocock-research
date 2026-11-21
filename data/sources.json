@@ -21649,7 +21649,7 @@
   {
    "grade": 1,
    "id": "x-home-repo-pattern-video-2026-11-12",
-   "note": "2026-11-12 20:52 の単独投稿（動画約8分53秒）。複数リポジトリにまたがるエージェント作業の煩わしさ（スキル・ステアリングファイル・ツールの置き場所の問題）を挙げ、数か月使ってきた解決策として Home Repo パターンを提案した。20:18 の記事投稿と同一テーマの動画版。文末の t.co は動画自体へのリンクで外部記事リンクなし。動画の音声内容は未確認。個別ページで ID・時刻・全文を確認（2026-11-13 の前方キャッチアップ）。",
+   "note": "2026-11-12 20:52 の単独投稿（動画約8分53秒）。複数リポジトリにまたがるエージェント作業の煩わしさ（スキル・ステアリングファイル・ツールの置き場所の問題）を挙げ、数か月使ってきた解決策として Home Repo パターンを提案した。20:18 の記事投稿と同一テーマの動画版。文末の t.co は動画自体へのリンクで外部記事リンクなし。動画の音声内容は 2026-11-21 に X 投稿版の音声を全編書き起こし、YouTube 版 yt-hWe-j78vNpc と同一内容であることを確定した。個別ページで ID・時刻・全文を確認（2026-11-13 の前方キャッチアップ）。",
    "title": "X 投稿：Home Repo パターンを動画で提案",
    "type": "本人のX（投稿）",
    "url": "https://x.com/mattpocockuk/status/2120847219788308872",
@@ -21775,7 +21775,7 @@
   {
    "grade": 1,
    "id": "youtube-KJr1Q-k-yH0",
-   "note": "本人の YouTube チャンネル（情報源 youtube-mattpocockuk）の Short（公開 2026-11-06 21:19 UTC＝2026-11-07 06:19 JST。公式 RSS で確認）。/retro スキルに関する論文 arXiv:2610.34938 を紹介する内容（RSS のタイトルによる。音声確認は未実施であり、全編解析はプロジェクト記録の次のアクションへ登録した）。論文自体は情報源 arxiv-retro-harness-self-evolve-2610-34938 として登録済み。",
+   "note": "本人の YouTube チャンネル（情報源 youtube-mattpocockuk）の Short（公開 2026-11-06 21:19 UTC＝2026-11-07 06:19 JST。公式 RSS で確認）。/retro スキルに関する論文 arXiv:2610.34938 を紹介する内容（2026-11-21 に全編解析を実施。音声＝全編・本人の単独発話、映像＝フレーム抽出・論文画面を含む、で確認）。論文自体は情報源 arxiv-retro-harness-self-evolve-2610-34938 として登録済み。",
    "title": "Someone wrote a PAPER about my skill",
    "type": "本人のYouTube動画",
    "url": "https://www.youtube.com/watch?v=KJr1Q-k-yH0",
@@ -21784,7 +21784,7 @@
   {
    "grade": 1,
    "id": "youtube-ZBTegd8DUZM",
-   "note": "本人の YouTube チャンネル（情報源 youtube-mattpocockuk）のライブ配信ページ（公開 2026-11-11 16:30 UTC＝2026-11-12 01:30 JST。公式 RSS で確認）。Pi の作者 Mario Zechner・Armin Ronacher との対談ライブ。2026-11-15 時点では配信前であり、開始予定は 2026-11-17 01:20 JST（X 告知 x-pi-live-interview-creators-2026-11-12 で確認）。音声確認は配信後に行う（全編解析はプロジェクト記録の次のアクションへ登録した）。",
+   "note": "本人の YouTube チャンネル（情報源 youtube-mattpocockuk）のライブ配信ページ（公開 2026-11-11 16:30 UTC＝2026-11-12 01:30 JST。公式 RSS で確認）。Pi の作者 Mario Zechner・Armin Ronacher との対談ライブ。2026-11-15 時点では配信前であり、開始予定は 2026-11-17 01:20 JST（X 告知 x-pi-live-interview-creators-2026-11-12 で確認）。2026-11-21 に全編解析を実施。話者は画面ラベルと自己紹介で Matt Pocock／Armin Ronacher／Mario Zechner の3名と特定。音声（全編）と映像（フレーム抽出）で確認。",
    "title": "LIVE: Writing code that doesn't suck with the creators of Pi",
    "type": "本人のYouTube動画",
    "url": "https://www.youtube.com/watch?v=ZBTegd8DUZM",
@@ -21793,7 +21793,7 @@
   {
    "grade": 1,
    "id": "youtube-hWe-j78vNpc",
-   "note": "本人の YouTube チャンネル（情報源 youtube-mattpocockuk）の単独収録動画（公開 2026-11-12 11:55 UTC＝20:55 JST。公式 RSS で確認）。Home Repo パターンの動画版。X 投稿 x-home-repo-pattern-video-2026-11-12（2026-11-12 20:52、動画約8分53秒）の動画と同一の可能性が高いが、長さ・内容の照合は未確認であり、全編解析で照合する（音声確認は未実施。全編解析はプロジェクト記録の次のアクションへ登録した）。",
+   "note": "本人の YouTube チャンネル（情報源 youtube-mattpocockuk）の単独収録動画（公開 2026-11-12 11:55 UTC＝20:55 JST。公式 RSS で確認）。Home Repo パターンの動画版。X 投稿 x-home-repo-pattern-video-2026-11-12（2026-11-12 20:52、動画約8分53秒）の動画と同一であることを、2026-11-21 の全編解析で書き起こし照合（単語レベル一致率 0.9892、長さ・セグメント数一致）により確定した。音声（全編、本人の単独発話）と映像（フレーム抽出、CLAUDE.md 実物・図表を含む）で確認。",
    "title": "The Home Repo: The effortless multi-repo agent setup",
    "type": "本人のYouTube動画",
    "url": "https://www.youtube.com/watch?v=hWe-j78vNpc",
@@ -21802,7 +21802,7 @@
   {
    "grade": 1,
    "id": "youtube-zyQxyNQZ8B4",
-   "note": "本人の YouTube チャンネル（情報源 youtube-mattpocockuk）の Short（公開 2026-11-12 12:46 UTC＝21:46 JST。公式 RSS で確認）。Home Repo パターンの短尺版（RSS のタイトルによる。音声確認は未実施であり、全編解析はプロジェクト記録の次のアクションへ登録した）。",
+   "note": "本人の YouTube チャンネル（情報源 youtube-mattpocockuk）の Short（公開 2026-11-12 12:46 UTC＝21:46 JST。公式 RSS で確認）。Home Repo パターンの短尺版（2026-11-21 に全編解析を実施。音声＝全編・本人の単独発話、映像＝フレーム抽出・本人の X 投稿画面を含む、で確認。Home Repo パターンの短尺版であり、長尺版 yt-hWe-j78vNpc の凝縮版）。",
    "title": "The Home Repo Pattern",
    "type": "本人のYouTube動画",
    "url": "https://www.youtube.com/watch?v=zyQxyNQZ8B4",

@@ -4885,6 +4885,15 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 - 主張の状態: 新規
 - メモ: 参照先: https://x.com/mattpocockuk/status/2118665400653316519。React の理解の重要性（#151）と関連する。
 
+### 2026-11-06: Short で /retro スキルを論じた学術論文を紹介
+
+- 要約: 自分の /retro スキルが学術論文（arXiv:2610.34938）の研究対象になったことを Short で紹介した。論文は /retro の提案125件を分析し、実装された24件と12件のハーネス変更を評価したもので、本人は、変更の効果を検証し効かない変更を改訂・除去する仕組み（人間がループに入ること）が必要という結論に同意する一方、データから導かれた結論の一部には同意しないと述べた。
+- 情報源: youtube-KJr1Q-k-yH0
+- 出所の確かさ: 高（本人の動画を全編解析、2026-11-21）
+- 内容の裏付け: 論文の実在と研究設計は arXiv の情報源（arxiv-retro-harness-self-evolve-2610-34938）と画面表示で裏付け。本人の同意・不同意は本人の表明
+- 主張の状態: 新規
+- メモ: 主張 #245 として監査表へ追加した。
+
 ### 2026-11-07: ランディングページは React で人々がやっていることの全体像ではない
 
 - 要約: @sankalpgotbaned への返信で、ランディングページを見て React で人々がやっていることの全体像だと考えるのかと問いかけ、ランディングページは React の活用のごく一部にすぎないという立場を示した。返信先は、Opus 5.5 が詳細指示なしのプロンプト一発で sankalpmukim.dev を生成したという内容の投稿。
@@ -5120,7 +5129,7 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 - 原文引用: "Working with agents across multiple repos is a pain / Where do you put the skills? The steering files? The tooling? / Let me propose a solution I've been using for months (that I thought was too boring and obvious to post) / It's a pattern called the Home Repo. Enjoy:"（2026-11-12 20:52 JST の投稿。2026-11-13 の前方キャッチアップで個別ページ確定）
 - 情報源: x-home-repo-pattern-video-2026-11-12
 - 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-13 の前方キャッチアップ）
-- 内容の裏付け: あり（リンク先の記事ページ「The Home Repo Pattern」でパターンの内容を確認。動画の音声内容は未確認）
+- 内容の裏付け: あり（リンク先の記事ページ「The Home Repo Pattern」でパターンの内容を確認。動画の音声内容は 2026-11-21 の全編解析で確認済みで、YouTube 版と同一の動画であることも確定）
 - 主張の状態: 新規
 - メモ: 参照先: https://x.com/mattpocockuk/status/2120847219788308872。リンクなし（文末の t.co は動画自体へのリンク）。主張 #220 として監査表へ追加した。
 
@@ -5143,6 +5152,23 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 - 内容の裏付け: 対象外（発言の存在自体が主題）
 - 主張の状態: 新規
 - メモ: 参照先: https://x.com/mattpocockuk/status/2120854082730541515。リンクなし。23:52 JST 時点のプロフィール表示はフォロワー数 38.9 万。主張 #221 として監査表へ追加した。
+
+### 2026-11-12: 動画「The Home Repo」で Home Repo パターンを長尺解説
+
+- 要約: Home Repo パターンを約9分の動画で長尺解説した。コホートの office hours が起源であること、Home Repo の中に公開しない private skills と版管理された settings.json があること、新規マシンではエージェントが不足リポジトリを clone し worktree で並行作業すること、適用規模は 20〜40 リポジトリ程度で 400 級では AGENTS.md の progressive disclosure が必要になること、Home Repo が Karpathy 流の LLM wiki を兼ねることなどを述べた。X 投稿版の動画と同一の動画であることを書き起こし照合で確定した。
+- 情報源: youtube-hWe-j78vNpc
+- 出所の確かさ: 高（本人の動画を全編解析、2026-11-21）
+- 内容の裏付け: 記事「The Home Repo Pattern」と画面表示（本人の CLAUDE.md 実物）で裏付け
+- 主張の状態: 新規
+- メモ: 主張 #246 として監査表へ追加し、主張 #220 の未確認事項（動画の音声内容）を解消した。
+
+### 2026-11-12: Short「The Home Repo Pattern」で Home Repo を短尺で紹介
+
+- 要約: Home Repo パターンを Short で短尺紹介した（単一の home リポジトリへのスキル等の集約、ポインタは AGENTS.md 内の実パス、30〜40リポジトリでの重複解消）。長尺版 yt-hWe-j78vNpc の凝縮版で、新規の主張はない。
+- 情報源: youtube-zyQxyNQZ8B4
+- 出所の確かさ: 高（本人の動画を全編解析、2026-11-21）
+- 内容の裏付け: 記事「The Home Repo Pattern」と長尺動画で同一内容を確認済み
+- 主張の状態: 既存（長尺動画・記事と同一の主張であり、そちらで扱う）
 
 ### 2026-11-13: 重要な PR には動画を添える夢と /animatic スキルを投稿
 
@@ -5362,7 +5388,7 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 - 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-17 の前方キャッチアップ）
 - 内容の裏付け: 対象外（発言の存在自体が主題）
 - 主張の状態: 新規
-- メモ: 参照先: https://x.com/mattpocockuk/status/2122325627529519558。リンク先は YouTube ライブ「LIVE: Writing code that doesn't suck with the creators of Pi」（https://www.youtube.com/live/ZBTegd8DUZM、Matt Pocock チャンネル）。動画自体は情報源 youtube-ZBTegd8DUZM として登録済みで、全編解析は次のアクションへ登録済み。主張 #230 として監査表へ追加した。
+- メモ: 参照先: https://x.com/mattpocockuk/status/2122325627529519558。リンク先は YouTube ライブ「LIVE: Writing code that doesn't suck with the creators of Pi」（https://www.youtube.com/live/ZBTegd8DUZM、Matt Pocock チャンネル）。動画自体は情報源 youtube-ZBTegd8DUZM として登録済み（全編解析は 2026-11-21 に実施済み）。主張 #230 として監査表へ追加した。
 
 ### 2026-11-17: 用語集と ADR はコードで表現できないもののためにあると返信
 
@@ -5393,6 +5419,15 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 - 内容の裏付け: なし（本人の構想の表明であり、実装・公開は未確認）
 - 主張の状態: 新規
 - メモ: 参照先: https://x.com/mattpocockuk/status/2122659341685694586。リンクなし。主張 #233 として監査表へ追加した。
+
+### 2026-11-17: Pi の作者2名を招いたライブ配信「Writing code that doesn't suck」を実施
+
+- 要約: Pi の作者 Armin Ronacher と Mario Zechner を招いたライブ配信を司会した。本人は、エージェントは戦術的作業に強く戦略的作業に弱いこと、手書きコードは今年初めにほぼゼロになり現在の変化点は人間レビューの量であること、配信当日の朝に Lauren Tan の AIE 講演を見て "nuance often leads to slop" を引用したこと、検証については「制約と少ない選択肢でエージェントが成功できる環境を作る」側であることを述べた。ゲストの発言は本人の主張と分離して証拠ファイルに記録した。
+- 情報源: youtube-ZBTegd8DUZM
+- 出所の確かさ: 高（配信を全編解析、2026-11-21。話者は画面ラベルと自己紹介で特定）
+- 内容の裏付け: 本人の発話による裏付け（ゲスト発言は分離）
+- 主張の状態: 新規
+- メモ: 主張 #247 として監査表へ追加し、主張 #227 へ本動画を根拠情報源として追加した。公開録画は Armin の自己紹介の途中から始まっており、冒頭数秒は録画自体に含まれていない。
 
 ### 2026-11-18: XState v6 beta は未採用だがレンダリング3倍速の誤りを指摘したと返信
 
@@ -5430,7 +5465,7 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 - 原文引用: "It's been nearly 6 months since I posted a 'watch me work' deep dive on my skills"（2026-11-19 01:57 JST の単独投稿。2026-11-19 の前方キャッチアップで検索結果で全文を確認）
 - 情報源: x-watch-me-work-70min-video-2026-11-19
 - 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-19 の前方キャッチアップ）
-- 内容の裏付け: なし（動画の内容自体は未確認。全編解析は次のアクションへ登録済み）
+- 内容の裏付け: あり（2026-11-21 に動画全編を解析し、投稿文の記述が動画内容と一致することを確認。主張 #248・#249 を監査表へ追加した）
 - 主張の状態: 新規
 - メモ: 参照先: https://x.com/mattpocockuk/status/2123098316867051991。動画は X ネイティブでタイトルなし。主張 #236 として監査表へ追加した。
 
