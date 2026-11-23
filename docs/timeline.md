@@ -5558,3 +5558,103 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 - 内容の裏付け: なし（本人の主張の表明のみ。主張 #231・#243 と関連）
 - 主張の状態: 新規
 - メモ: 参照先: https://x.com/mattpocockuk/status/2123851525571375458、https://x.com/mattpocockuk/status/2123860597963894965、https://x.com/mattpocockuk/status/2123860812607758629、https://x.com/mattpocockuk/status/2123861012550148104、https://x.com/mattpocockuk/status/2123861337650471082。リンクなし。主張 #243 として監査表へ追加した。
+
+### 2026-11-21: ADR 0060「A Thumbnail Diagram is not a Diagram」の実例を投稿
+
+- 要約: course-video-manager の ADR 0060 の全文画像を添えて「Good ADR's are good, actually」と投稿した。命名とデータ関係をめぐる長い grilling の結果の決定で、この ADR が無ければエージェントが置く前提を想像せよと述べた。ADR 0060 は、Thumbnail の図は Diagram モデルに組み込まず Thumbnail が所有する「Thumbnail Diagram」とする決定である（その場編集、スナップショットなし、Snapshot Rule の対象外。Diagram の head からコピーする際はその head を unpreserved な DiagramSnapshot としてピン留めし、コピー元を記録する）。同じころ、自分の ADR 集（docs/adr）へのリンクも共有した。
+- 原文引用: "Good ADR's are good, actually"／"Imagine the assumptions the agent would make if this ADR didn't exist."（2026-11-21 17:31 JST の単独投稿。2026-11-22 の前方キャッチアップで個別ページで本文を確認。ADR 原文は GitHub のファイルを 2026-11-23 に取得して確認）
+- 情報源: x-adr-0060-thumbnail-diagram-post-2026-11-21、github-mattpocock-course-video-manager-adr-0060
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-22 の前方キャッチアップ。ADR 原文は本人のリポジトリの一次ファイル）
+- 内容の裏付け: あり（ADR 原文ファイルを GitHub API で取得し、投稿画像の要旨と一致することを確認した）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2124058139477594142、https://github.com/mattpocock/course-video-manager/blob/main/docs/adr/0060-a-thumbnail-diagram-is-not-a-diagram.md。ADR 集へのリンク共有は https://x.com/mattpocockuk/status/2124057153753506191（台帳のみ）。主張 #254 として監査表へ追加した。
+
+### 2026-11-21: ドメイン言語が整えば関連 ADR は検索で提示されると返信
+
+- 要約: @f_stack_snack への返信で、ドメイン言語が正しく整っていれば（物事の名前が一致していれば）、関連する ADR は適切な語で検索するたびに提示されるようになると述べた。
+- 原文引用: "If your domain language is set up right, i.e. things are named the same, then relevant ADR's are going to be shown whenever it searches for the right terms"（2026-11-21 17:42 JST の返信。2026-11-22 の前方キャッチアップで検索結果で全文を確認）
+- 情報源: x-domain-language-adr-discovery-2026-11-21
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-22 の前方キャッチアップ）
+- 内容の裏付け: なし（本人の主張の表明のみ。主張 #243・#254 と関連）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2124060786641313884。リンクなし。主張 #253 として監査表へ追加した。
+
+### 2026-11-21: GLOSSARY には推論や実装詳細を入れるなと返信
+
+- 要約: @tri_rizeki への返信で、用語集（GLOSSARY）は有用だが、推論や実装詳細を用語集に入れるべきではないと述べた。
+- 原文引用: "It is, but you shouldn't put reasoning or implementation details in the glossary"（2026-11-21 20:04 JST の返信。2026-11-22 の前方キャッチアップで検索結果で全文を確認）
+- 情報源: x-glossary-no-reasoning-details-2026-11-21
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-22 の前方キャッチアップ）
+- 内容の裏付け: なし（本人の主張の表明のみ。GLOSSARY.md の扱いは主張 #239 と関連）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2124096506617549030。リンクなし。主張 #252 として監査表へ追加した。
+
+### 2026-11-21: 手戻りスレッド——信頼の度合いと手戻りのコストを返信
+
+- 要約: @housecor とのスレッド（@jamonholmgren も参加）で、手戻りをめぐって述べた。より本質的なのはエージェントをどれだけ信頼しているかで、まだ信頼できていなければ手戻りは押しつぶされるように感じる。自分が話しているのは手戻りのコストが高い状況（大きな diff や機能）に限られ、手戻りが安ければ事前の計画はあまり要らない。手戻りは AI を使っても苛立たしく士気を下げ、他のことに使えたはずの時間を失ったと感じさせる、とも述べた。
+- 原文引用: "how much you trust the agent"／"if you don't trust the agent yet then rework feels crushing"（2026-11-21 23:18 JST から 2026-11-22 01:37 JST にかけての返信。2026-11-22 の前方キャッチアップで個別ページ・検索結果で全文を確認）
+- 情報源: x-rework-costly-only-large-diffs-2026-11-21、x-agent-trust-rework-salience-2026-11-22
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-22 の前方キャッチアップ）
+- 内容の裏付け: なし（本人の主張の表明のみ）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2124147482238333210、https://x.com/mattpocockuk/status/2124180407759282627。同じスレッドの短文返信2件（2124145322028904893、2124147224234107214）は台帳のみ。主張 #251 として監査表へ追加した。
+
+### 2026-11-22: 文体 scorer アプリの提案と、single が multi より優れるという続報
+
+- 要約: エージェントに自分の文体で書かせる方法として「scorer」アプリを提案した。エージェントが例文を1件ずつ送り、利用者がスワイプ式に採点する（1〜4の単独採点 single か、どちらが良いかの比較 multi）。記事を一緒に計画して文単位で進め、エージェントが文体の仮説を検証しながらプロファイルを蓄積する。自己返信では、AI は人間が持つ高品質なワーキングメモリの小さな「指ぬき」分を中心に最適化する助けになると述べた。同日夜の続報では、single が multi よりはるかに優れていると結論した（3つの選択肢を読んで最良を選ぶ作業は、速い感覚ベースのフィードバックより脳への負担が大きいため）。
+- 原文引用: "Thinking about a new, very simple way of getting an agent to write in your style"／"single is FAR better than multi"（2026-11-22 03:51 JST の単独投稿と自己返信、20:31 JST の自己返信。2026-11-22・11-23 の前方キャッチアップで個別ページ・検索結果で全文を確認。続報の親投稿は syndication API で特定）
+- 情報源: x-scorer-app-proposal-2026-11-22、x-working-memory-thimble-2026-11-22、x-scorer-single-far-better-2026-11-22
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-22・11-23 の前方キャッチアップ）
+- 内容の裏付け: なし（本人の構想と実践報告のみ。アプリの実装は未確認）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2124214098984370645、https://x.com/mattpocockuk/status/2124214716461359499、https://x.com/mattpocockuk/status/2124465699955335538。リンクなし。主張 #250 として監査表へ追加した。
+
+### 2026-11-22: 自分の /wayfinder 解説動画へのリンクを共有
+
+- 要約: @EricJorgenson・@0xMorgz への返信で、リンクのみを投稿し、自分の YouTube 動画「/wayfinder: Nothing is too big to plan anymore」（2026-07-30 公開）を共有した。
+- 原文引用: （リンクのみの投稿のため引用なし。2026-11-22 21:11 JST の返信。2026-11-23 の前方キャッチアップで検索結果で確認し、リンク先は 2026-11-23 の統合時に t.co を展開して確認）
+- 情報源: x-wayfinder-video-share-2026-11-22、youtube-F3lL98Pj90o
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-23 の前方キャッチアップ）
+- 内容の裏付け: あり（リンク先の動画は登録済みの情報源であり、2026-11-05 に音声確認済み）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2124475893917581471、https://www.youtube.com/watch?v=F3lL98Pj90o。主張監査への追加は見送った（リンク共有のみで主張の表明を含まないため）。
+
+### 2026-11-22: VECTOR のドキュメント内容・対象・運営の考え方を返信
+
+- 要約: 自分の11月21日の /vector 告知投稿を引用し、VECTOR のドキュメントを執筆中であると述べた。内容は、自分のワークフローを作る /vector スキル、AI 未経験者が自分のワークフローを作るためのワークショップテンプレート（「consultant catnip」）、ワークフロー作成用のプロンプト例であり、AI 導入で困っている用途を尋ねた。返信では、VECTOR はワークフローを作るためのプロセスにすぎないこと、他者の AI 導入を助けたい人が誰でも運営できること、プロセス全体を写し取り信頼はゆっくりとだけ委譲することを述べた。
+- 原文引用: "Working on the docs for VECTOR today"／"we map the whole process and then only delegate trust slowly"（2026-11-22 20:52 JST の引用投稿と同日の返信。2026-11-23 の前方キャッチアップで検索結果で全文を確認）
+- 情報源: x-vector-docs-contents-2026-11-22、x-vector-process-for-workflows-2026-11-22、x-vector-for-ai-adoption-helpers-2026-11-22、x-delegate-trust-slowly-2026-11-22
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-23 の前方キャッチアップ）
+- 内容の裏付け: なし（本人の告知と主張の表明のみ。ドキュメントの公開は未確認。主張 #244 と関連）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2124471135953723528、https://x.com/mattpocockuk/status/2124499707367936063、https://x.com/mattpocockuk/status/2124498185863282757、https://x.com/mattpocockuk/status/2124476439307391342。リンクなし。主張 #256 として監査表へ追加した。
+
+### 2026-11-22: 育休の開始と「緩んだ脳は創造的」
+
+- 要約: 育休がもうすぐ始まると述べ、すぐに頭から離れない仕事のアイデアが浮かんだとし、「緩んだ脳は創造的だ」と述べた。
+- 原文引用: "My pat leave is starting soon"／"A relaxed brain is a creative one eh"（2026-11-22 21:39 JST の単独投稿。2026-11-23 の前方キャッチアップで検索結果で全文を確認）
+- 情報源: x-pat-leave-relaxed-brain-2026-11-22
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-23 の前方キャッチアップ）
+- 内容の裏付け: なし（本人の近況の表明のみ）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2124482879463805378。リンクなし。主張監査への追加は見送った（近況の表明であり検証可能な方法論の主張を含まないため）。
+
+### 2026-11-22: /the-perfect-typescript-codebase スキルの構想を告知
+
+- 要約: /the-perfect-typescript-codebase スキルの作成を検討していると告知した。優れたコードベースの姿のプラトン的理想を定義するものとし、何を含めるべきかを尋ねた。返信では、当然ながら強い意見を持つ（opinionated）ものになること、そのスキルは lint ルールや CI などを記述するものだと補足した。
+- 原文引用: "Thinking about creating a /the-perfect-typescript-codebase skill"／"a platonic ideal for what a great codebase looks like"（2026-11-22 22:50 JST の単独投稿。2026-11-23 の前方キャッチアップで検索結果で全文を確認）
+- 情報源: x-perfect-typescript-codebase-idea-2026-11-22
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-23 の前方キャッチアップ）
+- 内容の裏付け: なし（本人の構想の表明のみ。スキルの公開は未確認）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2124500662436151797。リンクなし。補足の返信2件（2124507000487006310、2124549022585344202）は台帳のみ。主張 #255 として監査表へ追加した。
+
+### 2026-11-23: /the-perfect-typescript-codebase 早期版の実践報告
+
+- 要約: 自分の構想投稿を引用し、同スキルの早期版で新規プロジェクトを始めたところ、これまでで最高のコードベースが既に得られたと述べた。グリーンフィールドではこのスキルなしでどう生きてきたか分からないとした。
+- 原文引用: "Just started a project with an early version of this skill and it's already the best codebase I've ever produced"（2026-11-23 03:53 JST の引用投稿。2026-11-23 の前方キャッチアップで検索結果で全文を確認）
+- 情報源: x-perfect-typescript-codebase-first-use-2026-11-23
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-23 の前方キャッチアップ）
+- 内容の裏付け: なし（本人の実践報告のみ。対象プロジェクトとコードベースは未確認）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2124577125814657374。リンクなし。主張 #255 として監査表へ追加した。

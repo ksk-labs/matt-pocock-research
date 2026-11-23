@@ -22158,6 +22158,159 @@
    "type": "本人のX（返信）",
    "url": "https://x.com/mattpocockuk/status/2123861337650471082",
    "verified_on": "2026-11-21"
+  },
+  {
+   "grade": 1,
+   "id": "x-adr-0060-thumbnail-diagram-post-2026-11-21",
+   "note": "2026-11-21 17:31 JST の単独投稿（画像付き）。「Good ADR's are good, actually」と述べ、course-video-manager の ADR 0060「A Thumbnail Diagram is not a Diagram」の全文画像を添えた。命名とデータ関係をめぐる長い grilling の結果の決定であり、この ADR が無ければエージェントが置く前提を想像せよと述べた。添付画像への t.co/LVPW79Fa8C は投稿自身の画像ページへのリンクであることを 2026-11-23 の統合時に展開して確認した。2026-11-22 の前方キャッチアップで個別ページで本文を確認（統合は exec 障害のため 2026-11-23）",
+   "title": "X 投稿：ADR 0060「A Thumbnail Diagram is not a Diagram」の実例",
+   "type": "本人のX（投稿）",
+   "url": "https://x.com/mattpocockuk/status/2124058139477594142",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "grade": 1,
+   "id": "github-mattpocock-course-video-manager-adr-0060",
+   "note": "本人のリポジトリ course-video-manager の docs/adr/0060-a-thumbnail-diagram-is-not-a-diagram.md（ADR 本体、一次資料）。決定: Thumbnail の図は Diagram モデルに組み込まず、Thumbnail が所有する「Thumbnail Diagram」とする（その場編集、スナップショットなし、Playground Home に表示されず、Snapshot Rule の対象外。tldraw レベルでは CVM_SHAPE_UTILS、Diagram Components、Icons、描画を共有）。理由: Thumbnail には Clip が無くスナップショット機構は考えるべき規則を増やすだけであること、Diagram はベクターのみ（ADR 0003）だが Thumbnail Diagram は顔用の画像シェイプが必要になりうること、Thumbnail を Diagram モデル内に残す具体的な用途が無かったこと。情報の保存: Thumbnail Diagram は空から始まり、Diagram／DiagramSnapshot／他の Thumbnail Diagram からシェイプをコピーするたびに各ソースを記録する。Diagram の head からコピーする際はまずその head を unpreserved な DiagramSnapshot としてピン留めする（内容ハッシュで重複排除、タイムライン非表示、ハード削除しない）。帰結: サムネイル編集画面と Diagram Playground は同じエディタであり、両エディタ横断の1つの検索がある。顔は Thumbnail に属し Thumbnail Diagram には属さず、保存時に分離される。意図的なギャップとして、クリップボード経由の貼り付けはソースを記録しない。2026-11-23 に GitHub API で原文（2,963バイト）を取得し、X 投稿の画像の要旨と一致することを確認した",
+   "title": "course-video-manager ADR 0060: A Thumbnail Diagram is not a Diagram",
+   "type": "本人のGitHub",
+   "url": "https://github.com/mattpocock/course-video-manager/blob/main/docs/adr/0060-a-thumbnail-diagram-is-not-a-diagram.md",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "grade": 1,
+   "id": "x-domain-language-adr-discovery-2026-11-21",
+   "note": "2026-11-21 17:42 JST の返信。@f_stack_snack への返信。ドメイン言語が正しく整っていれば（物事の名前が一致していれば）、関連する ADR は適切な語で検索するたびに提示されるようになると述べた。2026-11-22 の前方キャッチアップで検索結果で全文を確認（統合は exec 障害のため 2026-11-23）",
+   "title": "X 返信：ドメイン言語が整えば関連 ADR は検索で提示される",
+   "type": "本人のX（返信）",
+   "url": "https://x.com/mattpocockuk/status/2124060786641313884",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "grade": 1,
+   "id": "x-glossary-no-reasoning-details-2026-11-21",
+   "note": "2026-11-21 20:04 JST の返信。@tri_rizeki への返信。用語集（GLOSSARY）は有用だが、推論や実装詳細を用語集に入れるべきではないと述べた。2026-11-22 の前方キャッチアップで検索結果で全文を確認（統合は exec 障害のため 2026-11-23）",
+   "title": "X 返信：GLOSSARY には推論や実装詳細を入れるな",
+   "type": "本人のX（返信）",
+   "url": "https://x.com/mattpocockuk/status/2124096506617549030",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "grade": 1,
+   "id": "x-rework-costly-only-large-diffs-2026-11-21",
+   "note": "2026-11-21 23:26 JST の返信。@housecor への返信。自分が話しているのは手戻りのコストが高い状況（大きな diff や機能）に限るとし、手戻りが安ければ事前の計画はあまり要らないと述べた。2026-11-22 の前方キャッチアップで個別ページで全文を確認（統合は exec 障害のため 2026-11-23）",
+   "title": "X 返信：手戻りが高コストなのは大きな diff・機能の場合に限る",
+   "type": "本人のX（返信）",
+   "url": "https://x.com/mattpocockuk/status/2124147482238333210",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "grade": 1,
+   "id": "x-agent-trust-rework-salience-2026-11-22",
+   "note": "2026-11-22 01:37 JST の返信。@jamonholmgren・@housecor への返信。より本質的なのは「エージェントをどれだけ信頼しているか」であり、まだ信頼できていなければ手戻りは押しつぶされるように感じると述べた。2026-11-22 の前方キャッチアップで個別ページで全文を確認（統合は exec 障害のため 2026-11-23）",
+   "title": "X 返信：本質はエージェントへの信頼の度合い",
+   "type": "本人のX（返信）",
+   "url": "https://x.com/mattpocockuk/status/2124180407759282627",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "grade": 1,
+   "id": "x-scorer-app-proposal-2026-11-22",
+   "note": "2026-11-22 03:51 JST の単独投稿。エージェントに自分の文体で書かせる新しい単純な方法として「scorer」アプリを提案した。エージェントが例文を1件ずつ送り、利用者がスワイプ式に採点する（1〜4の単独採点 single か、どちらが良いかの比較 multi）。記事を一緒に計画して文単位で進め、エージェントが文体の仮説を検証しながらプロファイルを蓄積する。2026-11-22 の前方キャッチアップで個別ページで全文を確認（統合は exec 障害のため 2026-11-23）",
+   "title": "X 投稿：文体 scorer アプリの提案",
+   "type": "本人のX（投稿）",
+   "url": "https://x.com/mattpocockuk/status/2124214098984370645",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "grade": 1,
+   "id": "x-working-memory-thimble-2026-11-22",
+   "note": "2026-11-22 03:53 JST の自分宛て自己返信（scorer 提案 2124214098984370645 への続き）。AI が、人間が持つ高品質なワーキングメモリの小さな「指ぬき（thimble）」分を中心に最適化する助けになることが気に入っていると述べた。2026-11-22 の前方キャッチアップで検索結果で全文を確認（統合は exec 障害のため 2026-11-23）",
+   "title": "X 返信：AI は人間のワーキングメモリの小ささを補う",
+   "type": "本人のX（返信）",
+   "url": "https://x.com/mattpocockuk/status/2124214716461359499",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "grade": 1,
+   "id": "x-scorer-single-far-better-2026-11-22",
+   "note": "2026-11-22 20:31 JST の自分宛て自己返信。scorer の続報として、single（単独採点）が multi（比較選択）よりはるかに優れていると結論した。3つの選択肢を読んで最良を選ぶ作業は、速い感覚ベースのフィードバックより脳への負担が大きいためだとした。親投稿は検索表示では特定できなかったが、2026-11-23 の統合時に syndication API で親が自己返信 2124214716461359499（scorer スレッド）であることを特定した。2026-11-23 の前方キャッチアップで検索結果で全文を確認",
+   "title": "X 返信：scorer は single が multi よりはるかに優れる",
+   "type": "本人のX（返信）",
+   "url": "https://x.com/mattpocockuk/status/2124465699955335538",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "grade": 1,
+   "id": "x-vector-docs-contents-2026-11-22",
+   "note": "2026-11-22 20:52 JST の単独投稿（自分の11月21日の /vector 告知投稿を引用）。VECTOR のドキュメントを執筆中であり、自分のワークフローを作る /vector スキル、AI 未経験者が自分のワークフローを作るためのワークショップテンプレート（consultant catnip）、ワークフロー作成用のプロンプト例を含める計画を述べた。AI 導入で困っている用途を尋ねた。2026-11-23 の前方キャッチアップで検索結果で全文を確認",
+   "title": "X 投稿：VECTOR ドキュメントの内容（スキル・テンプレート・プロンプト例）",
+   "type": "本人のX（投稿）",
+   "url": "https://x.com/mattpocockuk/status/2124471135953723528",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "grade": 1,
+   "id": "x-wayfinder-video-share-2026-11-22",
+   "note": "2026-11-22 21:11 JST の返信。@EricJorgenson・@0xMorgz への返信でリンクのみ。リンク先は自分の YouTube 動画「/wayfinder: Nothing is too big to plan anymore」（2026-07-30 公開、登録済み情報源 youtube-F3lL98Pj90o で、2026-11-05 に音声確認済み）。2026-11-23 の前方キャッチアップで検索結果で確認し、リンク先は 2026-11-23 の統合時に t.co/XCDkXEJRPk を展開して確認した",
+   "title": "X 返信：自分の /wayfinder 解説動画へのリンク共有",
+   "type": "本人のX（返信）",
+   "url": "https://x.com/mattpocockuk/status/2124475893917581471",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "grade": 1,
+   "id": "x-delegate-trust-slowly-2026-11-22",
+   "note": "2026-11-22 21:13 JST の返信。@JubayarAdnan への返信。プロセス全体を写し取り、そのうえで信頼はゆっくりとだけ委譲していくのだと述べた。2026-11-23 の前方キャッチアップで検索結果で全文を確認",
+   "title": "X 返信：プロセス全体を写し取り、信頼はゆっくり委譲する",
+   "type": "本人のX（返信）",
+   "url": "https://x.com/mattpocockuk/status/2124476439307391342",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "grade": 1,
+   "id": "x-pat-leave-relaxed-brain-2026-11-22",
+   "note": "2026-11-22 21:39 JST の単独投稿。育休がもうすぐ始まると述べ、すぐに頭から離れない仕事のアイデアが浮かんだとし、「緩んだ脳は創造的だ」と述べた。2026-11-23 の前方キャッチアップで検索結果で全文を確認",
+   "title": "X 投稿：育休の開始と「緩んだ脳は創造的」",
+   "type": "本人のX（投稿）",
+   "url": "https://x.com/mattpocockuk/status/2124482879463805378",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "grade": 1,
+   "id": "x-vector-for-ai-adoption-helpers-2026-11-22",
+   "note": "2026-11-22 22:40 JST の返信。@MiclauMarius への返信。VECTOR は、他者の AI 導入を助けたい人が誰でも運営できるものだと述べた。2026-11-23 の前方キャッチアップで検索結果で全文を確認",
+   "title": "X 返信：VECTOR は他者の AI 導入を助ける人が運営する",
+   "type": "本人のX（返信）",
+   "url": "https://x.com/mattpocockuk/status/2124498185863282757",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "grade": 1,
+   "id": "x-vector-process-for-workflows-2026-11-22",
+   "note": "2026-11-22 22:46 JST の返信。@MiclauMarius への返信。VECTOR はワークフローを作るためのプロセスにすぎないと述べた。2026-11-23 の前方キャッチアップで検索結果で全文を確認",
+   "title": "X 返信：VECTOR はワークフローを作るためのプロセス",
+   "type": "本人のX（返信）",
+   "url": "https://x.com/mattpocockuk/status/2124499707367936063",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "grade": 1,
+   "id": "x-perfect-typescript-codebase-idea-2026-11-22",
+   "note": "2026-11-22 22:50 JST の単独投稿。/the-perfect-typescript-codebase スキルの作成を検討していると告知した。優れたコードベースの姿のプラトン的理想を定義するものとし、何を含めるべきかを尋ねた。2026-11-23 の前方キャッチアップで検索結果で全文を確認",
+   "title": "X 投稿：/the-perfect-typescript-codebase スキルの構想",
+   "type": "本人のX（投稿）",
+   "url": "https://x.com/mattpocockuk/status/2124500662436151797",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "grade": 1,
+   "id": "x-perfect-typescript-codebase-first-use-2026-11-23",
+   "note": "2026-11-23 03:53 JST の単独投稿（自分の /the-perfect-typescript-codebase 構想投稿を引用）。同スキルの早期版で新規プロジェクトを始めたところ、これまでで最高のコードベースが既に得られており、グリーンフィールドではこのスキルなしでどう生きてきたか分からないと述べた。2026-11-23 の前方キャッチアップで検索結果で全文を確認",
+   "title": "X 投稿：/the-perfect-typescript-codebase 早期版で最高のコードベース",
+   "type": "本人のX（投稿）",
+   "url": "https://x.com/mattpocockuk/status/2124577125814657374",
+   "verified_on": "2026-11-23"
   }
  ]
 }
