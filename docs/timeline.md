@@ -5658,3 +5658,33 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 - 内容の裏付け: なし（本人の実践報告のみ。対象プロジェクトとコードベースは未確認）
 - 主張の状態: 新規
 - メモ: 参照先: https://x.com/mattpocockuk/status/2124577125814657374。リンクなし。主張 #255 として監査表へ追加した。
+
+### 2026-11-23: Vercel Board についての長文投稿と再実装の表明
+
+- 要約: Vercel Board について長文投稿した。「Vercel Board has been lighting my brain on fire for the last few days」と述べ、天才的な発想だが多くのチームは自作すべきとした。エージェントと開発者のためのプライベートな Slack ワークスペースという発想で、(1) Collaborative grilling、(2) Locally running agents、(3) Schedules、(4) Multi-vendor setups、(5) Deterministic workflows as commands の5点を挙げた。自己返信では、現在はトークンを大量に使ってこの仕組みを自作で再実装中であると述べた。
+- 原文引用: "Vercel Board has been lighting my brain on fire for the last few days"／"It's a genius idea, but I think most teams should build it from scratch"／"And yes I am currently burning a bunch of tokens reimplementing this"（2026-11-23 18:30 JST の単独投稿と 18:31 JST の自己返信。2026-11-24 の前方キャッチアップで詳細ページで確認。長文の冒頭280文字は syndication API でも取得）
+- 情報源: x-vercel-board-build-from-scratch-2026-11-23、x-vercel-board-reimplementation-tokens-2026-11-23
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-24 の前方キャッチアップ）
+- 内容の裏付け: なし（本人の構想と実践報告のみ。再実装の対象は未確認）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2124797717834543167、https://x.com/mattpocockuk/status/2124797892808384889。リンク先: https://vercel.com/blog/introducing-vercel-board（Vercel「Introducing Vercel Board」、2026-11-18）。留保: 長文の後半は詳細ページで確認した要旨であり、syndication API は先頭280文字のみを返した。主張 #257 として監査表へ追加した。
+
+### 2026-11-23: エージェント同士の通信と compaction についての返信
+
+- 要約: @cramforce・@astuyve への返信で、エージェント同士の通信は人間の通信手段を混雑させるべきではないと述べた。@NateDoesNumbers らへの返信では、知識労働においてエージェントに本当に賢い仕事をさせたいなら compaction がさらに重要になると述べた。
+- 原文引用: "100%, agents should not have to crowd human comms to communicate to each other"／"IMO compaction is even more essential in knowledge work when you REALLY want your agent doing smart stuff"（2026-11-23 23:53 JST と 23:07 JST の返信。2026-11-24 の前方キャッチアップで検索結果で全文を確認）
+- 情報源: x-agents-should-not-crowd-human-comms-2026-11-23、x-compaction-essential-knowledge-work-2026-11-23
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-24 の前方キャッチアップ）
+- 内容の裏付け: なし（本人の主張の表明のみ）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2124878905672675552、https://x.com/mattpocockuk/status/2124867544674611510。リンクなし。主張 #259・#260 として監査表へ追加した。
+
+### 2026-11-24: 自作 cookout アプリの初出
+
+- 要約: 「I've been cooking」とだけ述べ、自作の「cookout」というダークテーマの Slack 風アプリ（エージェントと開発者のためのプライベートなワークスペース）の画面スクリーンショットを添えた。Vercel Board の発想を自作で実装したアプリの初出とみられる。
+- 原文引用: "I've been cooking"（2026-11-24 05:18 JST の単独投稿。2026-11-24 の前方キャッチアップで詳細ページで確認）
+- 情報源: x-cookout-app-first-post-2026-11-24
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-24 の前方キャッチアップ）
+- 内容の裏付け: なし（本文は1文のみで、内容は添付画像の画面から読み取った。アプリの公開・動作は未確認）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2124960763450126399。画像: https://pbs.twimg.com/media/HX1gjE1W4AEk3VC?format=png&name=large。主張 #258 として監査表へ追加した。

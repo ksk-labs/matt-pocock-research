@@ -22311,6 +22311,51 @@
    "type": "本人のX（投稿）",
    "url": "https://x.com/mattpocockuk/status/2124577125814657374",
    "verified_on": "2026-11-23"
+  },
+  {
+   "grade": 1,
+   "id": "x-vercel-board-build-from-scratch-2026-11-23",
+   "note": "2026-11-23 18:30 JST の長文投稿（note_tweet）。冒頭は syndication API で取得した原文のまま: \"Vercel Board has been lighting my brain on fire for the last few days\"、\"It's a genius idea, but I think most teams should build it from scratch\"、\"Basically just a private Slack workspace for your agents AND developers (which can even sync to Slack channels for better observability)\"。続く5点（Collaborative grilling、Locally running agents、Schedules、Multi-vendor setups、Deterministic workflows as commands）は 2026-11-24 の前方キャッチアップで詳細ページで確認した要旨。カードのリンク先は Vercel の「Introducing Vercel Board」記事（2026-11-18）。留保: syndication API は note_tweet の先頭280文字のみを返し、全文の機械取得はできなかった（要旨は詳細ページの確認による）。2026-11-24 の前方キャッチアップで検索結果・詳細ページで確認（統合は exec 障害のため同日）",
+   "title": "X 投稿：Vercel Board は自作すべき——5つの仕組み",
+   "type": "本人のX（投稿）",
+   "url": "https://x.com/mattpocockuk/status/2124797717834543167",
+   "verified_on": "2026-11-24"
+  },
+  {
+   "grade": 1,
+   "id": "x-vercel-board-reimplementation-tokens-2026-11-23",
+   "note": "2026-11-23 18:31 JST の自分宛て自己返信（親は 2124797717834543167）。「And yes I am currently burning a bunch of tokens reimplementing this」と述べ、Vercel Board の仕組みを自作で再実装中であるとした。2026-11-24 の前方キャッチアップで詳細ページで全文を確認（統合は exec 障害のため同日）",
+   "title": "X 返信：Vercel Board の仕組みを自作で再実装中",
+   "type": "本人のX（返信）",
+   "url": "https://x.com/mattpocockuk/status/2124797892808384889",
+   "verified_on": "2026-11-24"
+  },
+  {
+   "grade": 1,
+   "id": "x-cookout-app-first-post-2026-11-24",
+   "note": "2026-11-24 05:18 JST の単独投稿（画像付き）。本文は「I've been cooking」のみ。添付画像は自作の「cookout」というダークテーマの Slack 風アプリ（エージェントと開発者のためのプライベートなワークスペース）の画面で、左サイドバーに cookout、Inbox 7、People & agents、CHANNELS #cookout 4、#discord-triage、#personal 2、中央は #cookout チャンネル、右は Thread 画面。Vercel Board の発想を自作で実装したアプリの初出とみられる。画像 URL は https://pbs.twimg.com/media/HX1gjE1W4AEk3VC?format=png&name=large。2026-11-24 の前方キャッチアップで詳細ページで確認（統合は exec 障害のため同日）",
+   "title": "X 投稿：自作 cookout アプリの初出",
+   "type": "本人のX（投稿）",
+   "url": "https://x.com/mattpocockuk/status/2124960763450126399",
+   "verified_on": "2026-11-24"
+  },
+  {
+   "grade": 1,
+   "id": "x-agents-should-not-crowd-human-comms-2026-11-23",
+   "note": "2026-11-23 23:53 JST の返信。@cramforce・@astuyve への返信。「100%, agents should not have to crowd human comms to communicate to each other」と述べ、エージェント同士の通信は人間の通信手段を混雑させるべきでないと述べた。2026-11-24 の前方キャッチアップで検索結果で全文を確認（統合は exec 障害のため同日）",
+   "title": "X 返信：エージェント同士の通信は人間の通信手段を混雑させるな",
+   "type": "本人のX（返信）",
+   "url": "https://x.com/mattpocockuk/status/2124878905672675552",
+   "verified_on": "2026-11-24"
+  },
+  {
+   "grade": 1,
+   "id": "x-compaction-essential-knowledge-work-2026-11-23",
+   "note": "2026-11-23 23:07 JST の返信。@NateDoesNumbers・@artemysone・@theo・@thorstenball への返信。「IMO compaction is even more essential in knowledge work when you REALLY want your agent doing smart stuff」と述べ、知識労働における compaction の重要性を述べた。2026-11-24 の前方キャッチアップで検索結果で全文を確認（統合は exec 障害のため同日）",
+   "title": "X 返信：知識労働では compaction がさらに重要",
+   "type": "本人のX（返信）",
+   "url": "https://x.com/mattpocockuk/status/2124867544674611510",
+   "verified_on": "2026-11-24"
   }
  ]
 }
