@@ -22356,6 +22356,42 @@
    "type": "本人のX（返信）",
    "url": "https://x.com/mattpocockuk/status/2124867544674611510",
    "verified_on": "2026-11-24"
+  },
+  {
+   "grade": 1,
+   "id": "x-cookout-repo-2000-commits-2026-11-25",
+   "note": "2026-11-25 19:41 JST の単独投稿（引用付き）。「2,000 commits later, still cooking」と述べ、自作 cookout アプリのリポジトリ https://github.com/mattpocock/cookout を紹介した。「not ready yet, but a fun repo to look through to see my SOTA thoughts about how code should be structured」と述べた。2026-11-24 の「I've been cooking」投稿（主張 #258）の続き。リポジトリは API で実在を確認（mattpocock/cookout、作成 2026-11-22）。2026-11-26 の前方キャッチアップで検索結果で全文を確認。投稿時刻は snowflake から 19:41 JST と再確認",
+   "title": "X 投稿：cookout リポジトリの紹介（2,000コミット）",
+   "type": "本人のX（投稿）",
+   "url": "https://x.com/mattpocockuk/status/2125540436483711074",
+   "verified_on": "2026-11-26"
+  },
+  {
+   "grade": 1,
+   "id": "x-ci-speedup-video-preview-2026-11-25",
+   "note": "2026-11-25 21:03 JST の単独投稿。「Might need to put together a video on speeding up CI / Automated checks are great but it's so easy to sloptimize them and slow down the whole factory」と述べ、CI 高速化の動画作成を予告した。動画自体は未公開のため全編解析の登録は不要。2026-11-26 の前方キャッチアップで検索結果で全文を確認",
+   "title": "X 投稿：CI 高速化の動画作成の予告",
+   "type": "本人のX（投稿）",
+   "url": "https://x.com/mattpocockuk/status/2125561070404428270",
+   "verified_on": "2026-11-26"
+  },
+  {
+   "grade": 1,
+   "id": "x-agent-overload-compaction-split-2026-11-25",
+   "note": "2026-11-25 21:30 JST の単独投稿。「Folks who run long-running agents and never compact/clear them: How do you know when an agent is overloaded? In terms of its number of tasks/responsibilities. I.e. when do you split an agent into two?」と述べ、長時間エージェントの compaction／分割のタイミングを問うた。主張 #260 の compaction 関連。2026-11-26 の前方キャッチアップで検索結果で全文を確認",
+   "title": "X 投稿：長時間エージェントの過負荷と分割の問い",
+   "type": "本人のX（投稿）",
+   "url": "https://x.com/mattpocockuk/status/2125567797656977783",
+   "verified_on": "2026-11-26"
+  },
+  {
+   "grade": 1,
+   "id": "x-hiatus-until-2027-01-01-2026-11-26",
+   "note": "2026-11-26 00:54 JST の単独投稿（プロフィールに固定表示）。「New baby on the way, so blocking X for a while. Thanks all for a wonderful year. See you back here Jan 1st, 2027. Any business enquiries, send them to team@aihero.dev」と述べ、出産を控え X をしばらく休止し、2027-01-01 に復帰すると告知した。業務の連絡先は team@aihero.dev。2026-11-26 の前方キャッチアップで検索結果で全文を確認",
+   "title": "X 投稿：X 休止の告知（2027-01-01 復帰予定）",
+   "type": "本人のX（投稿）",
+   "url": "https://x.com/mattpocockuk/status/2125619044640592189",
+   "verified_on": "2026-11-26"
   }
  ]
 }

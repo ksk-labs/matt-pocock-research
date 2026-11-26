@@ -5688,3 +5688,23 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 - 内容の裏付け: なし（本文は1文のみで、内容は添付画像の画面から読み取った。アプリの公開・動作は未確認）
 - 主張の状態: 新規
 - メモ: 参照先: https://x.com/mattpocockuk/status/2124960763450126399。画像: https://pbs.twimg.com/media/HX1gjE1W4AEk3VC?format=png&name=large。主張 #258 として監査表へ追加した。
+
+### 2026-11-25: cookout リポジトリの紹介、CI 高速化の動画予告、長時間エージェントの分割の問い
+
+- 要約: 自作 cookout アプリのリポジトリ（2,000コミット）を紹介し、コードの構造についての現時点の考え方が見られると述べた。CI 高速化の動画を作るかもしれないと予告し、自動チェックは良いが sloptimize して工場全体を遅くしやすいと述べた。長時間動かすエージェントを compact/clear しない運用で、エージェントが過負荷になる兆候をどう知るか、いつエージェントを2つに分割するかを問うた。
+- 原文引用: "2,000 commits later, still cooking"／"Might need to put together a video on speeding up CI / Automated checks are great but it's so easy to sloptimize them and slow down the whole factory"／"Folks who run long-running agents and never compact/clear them: How do you know when an agent is overloaded? In terms of its number of tasks/responsibilities. I.e. when do you split an agent into two?"（2026-11-25 19:41・21:03・21:30 JST の単独投稿。2026-11-26 の前方キャッチアップで検索結果で全文を確認）
+- 情報源: x-cookout-repo-2000-commits-2026-11-25、x-ci-speedup-video-preview-2026-11-25、x-agent-overload-compaction-split-2026-11-25
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-26 の前方キャッチアップ）
+- 内容の裏付け: なし（本人の主張の表明のみ。2,000コミットは本人の主張。リポジトリの実在は API で確認）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2125540436483711074、https://x.com/mattpocockuk/status/2125561070404428270、https://x.com/mattpocockuk/status/2125567797656977783。リンク: https://github.com/mattpocock/cookout。主張 #262・#263・#264 として監査表へ追加した。CI 動画は未公開のため全編解析の登録は不要。
+
+### 2026-11-26: X 休止の告知（2027-01-01 復帰予定）
+
+- 要約: 出産を控え X をしばらく休止し、2027-01-01 に復帰すると告知した。業務の連絡先は team@aihero.dev とした。
+- 原文引用: "New baby on the way, so blocking X for a while. Thanks all for a wonderful year. See you back here Jan 1st, 2027. Any business enquiries, send them to team@aihero.dev"（2026-11-26 00:54 JST の単独投稿。プロフィールに固定表示。2026-11-26 の前方キャッチアップで検索結果で全文を確認）
+- 情報源: x-hiatus-until-2027-01-01-2026-11-26
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザで直接確認、2026-11-26 の前方キャッチアップ）
+- 内容の裏付け: なし（本人の主張の表明のみ）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/mattpocockuk/status/2125619044640592189。リンクなし。主張 #261 として監査表へ追加した。本投稿により、前方キャッチアップは 2027-01-01 頃まで新規投稿がほぼ止まる見込み。
