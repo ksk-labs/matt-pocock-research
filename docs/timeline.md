@@ -5711,30 +5711,30 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 
 ### 2026-11-18: AI Hero 記事と YouTube 動画で21,000行機能の出荷過程を公開
 
-- 要約: AI Hero 記事「Watch me ship a 21,000-line feature with mattpocock/skills」（2026-11-18 公開）と同題の YouTube 動画（2026-11-19 表示、1:09:30）で、Course Video Manager の実機能を grilling から retro まで通しで示した。実装フェーズではエージェントに決定空間を与えないこと、文書化直後の compact は安全でほぼ無料であること、レビューコメント12件の根本原因は書かれた基準の欠落であり ratchet 式 lint へ変換したことを述べた。YouTube 版は 2026-11-19 の X ネイティブ70分動画と同一内容の可能性が高く、全編解析で照合する。
+- 要約: AI Hero 記事「Watch me ship a 21,000-line feature with mattpocock/skills」（2026-11-18 公開）と同題の YouTube 動画（2026-11-19 表示、1:09:30）で、Course Video Manager の実機能を grilling から retro まで通しで示した。実装フェーズではエージェントに決定空間を与えないこと、文書化直後の compact は安全でほぼ無料であること、レビューコメント12件の根本原因は書かれた基準の欠落であり ratchet 式 lint へ変換したことを述べた。YouTube 版は 2026-11-19 の X ネイティブ70分動画と同一内容であることを 2026-12-16 の全編解析で確定した（長さ一致、単語レベル一致率 0.9805、映像サンプリング地点も一致）。
 - 情報源: aihero-watch-me-ship-21000-line-feature-2026-11-18、youtube-jVBlkOF8sHk
-- 出所の確かさ: 高（本人の記事本文を直接確認、2026-12-15 の月次確認。動画は一覧と ID を確認し音声は未確認）
-- 内容の裏付け: あり（X ネイティブ動画の全編解析（2026-11-21）と記事の記述が対応する。YouTube 版との同一性は未確定）
+- 出所の確かさ: 高（本人の記事本文を直接確認、2026-12-15 の月次確認。動画は 2026-12-16 の全編解析で音声・映像を確認）
+- 内容の裏付け: あり（X ネイティブ動画の全編解析（2026-11-21）と記事の記述が対応し、YouTube 版との同一性も確定した）
 - 主張の状態: 再確認された（主張 #248・#249 の決定木と Smart Zone 見解を記事でも再述）
 - メモ: 参照先: https://www.aihero.dev/watch-me-ship-a-21-000-line-feature-with-mattpocock-skills~ez95n、https://www.youtube.com/watch?v=jVBlkOF8sHk。主張 #265 として監査表へ追加した。
 
 ### 2026-11-18: Pi ライブの切り抜き Short を公開
 
-- 要約: Short「Mario Zechner: STOP Running Away From Understanding」（約58秒）を公開した。2026-11-17 の Pi ライブ配信からの切り抜きで、話者はゲスト Mario Zechner とみられる。
+- 要約: Short「Mario Zechner: STOP Running Away From Understanding」（約58秒）を公開した。2026-11-17 の Pi ライブ配信（約2,041.7〜2,108.2秒）の編集切り抜きで、話者は Mario Zechner 単独と確定した（2026-12-16 全編解析。映像の名前ラベルと音声で確認）。Matt 本人の発言は含まれない。
 - 情報源: youtube-JoqqJkYt--E
-- 出所の確かさ: 中（本人チャンネルの一覧で確認、2026-12-15 の月次確認。音声確認は未実施）
-- 内容の裏付け: なし（発言内容は音声確認後に確定する。元配信は全編解析済み）
+- 出所の確かさ: 高（本人チャンネルの公開物。全編解析で音声・映像を確認、2026-12-16）
+- 内容の裏付け: あり（Pi ライブ本編の書き起こしと文単位で対応確認済み。新規の発話は追加されていない）
 - 主張の状態: 触れられていない（ゲストの発言の切り抜きであり、本人の主張の変化ではない）
-- メモ: 参照先: https://www.youtube.com/watch?v=JoqqJkYt--E。全編解析は次のアクションへ登録した。
+- メモ: 参照先: https://www.youtube.com/watch?v=JoqqJkYt--E。全編解析は 2026-12-16 に完了し、duplicate として記録した。
 
 ### 2026-11-20: NetworkChuck の動画に出演
 
-- 要約: NetworkChuck チャンネルの動画「How to Actually Code with AI (ft. Matt Pocock)」（約122分）に出演し、Grill with Docs 等の実演と作業ループを説明したとされる。
+- 要約: NetworkChuck チャンネルの動画「How to Actually Code with AI (ft. Matt Pocock)」（約122分）に出演し、ホストとの対談と画面共有デモで、/grill-with-docs の実演、主フロー（質問→仕様／チケット→実装→コードレビュー→retro）、戦略的プログラミング、effort 水準、自動チェック、深いモジュール、software factory 等を自分の声で説明した（2026-12-16 全編解析で音声・映像確認）。
 - 情報源: third-party-networkchuck-how-to-actually-code-with-ai-2026-11-20
-- 出所の確かさ: 中（第三者アップロードの実在と ID を確認、2026-12-15 の月次確認。音声自体での発言確認は未実施のため格付け2）
-- 内容の裏付け: なし（アップローダーの説明と第三者要約は本人の言葉として扱わない）
-- 主張の状態: 触れられていない（音声確認後に判定する）
-- メモ: 参照先: https://www.youtube.com/watch?v=mU8WKII1gpk。編集の有無・完全性は留保。全編解析は次のアクションへ登録した。主張 #266 として監査表へ追加した。
+- 出所の確かさ: 高（本人が画面に映り自分の声で発言・実演していることを全編解析で確認、2026-12-16。第三者アップロードのため編集の完全性は留保）
+- 内容の裏付け: あり（音声全編の書き起こしと映像サンプリングで確認。広告区間と締めの祈りはホスト単独）
+- 主張の状態: 新規主張 #270〜#277 を追加し、既存主張11件へ証拠を追加した（主張 #266 は確定内容へ改訂）
+- メモ: 参照先: https://www.youtube.com/watch?v=mU8WKII1gpk。編集の有無・完全性は留保。全編解析は 2026-12-16 に完了した。収録日は公開日より前で正確な日付は未確定。主張 #266 として監査表へ追加し、確定内容へ改訂した。
 
 ### 2026-11-24: Armin Ronacher・Mario Zechner との対談記事を公開
 

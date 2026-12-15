@@ -1,7 +1,7 @@
 {
   "project": "matt-pocock-research",
   "survey": "動画・音声の全件確認（話者特定つき）",
-  "updated_at": "2026-12-15T22:30:00+09:00",
+  "updated_at": "2026-12-16T03:57:39+09:00",
   "scope": {
     "own_channel": {
       "channel": "@mattpocockuk (UCswG6FSbgZjbWtdf_hMLaow)",
@@ -75,9 +75,9 @@
     "transcripts_storage": ".scratch/video-transcripts/ に key 単位で JSON（時刻つき）と txt を保存。リポジトリへは含めない（容量と権利の観点。状態と要旨のみを記録とする）"
   },
   "status_counts": {
-    "done": 339,
-    "duplicate": 1,
-    "todo": 3
+    "done": 340,
+    "duplicate": 3,
+    "todo": 0
   },
   "status_by_group": {
     "P0-third-party-registered": {
@@ -5543,8 +5543,8 @@
       "video_id": "jVBlkOF8sHk",
       "tab": "videos",
       "source_candidate_id": "youtube-jVBlkOF8sHk",
-      "status": "todo",
-      "note": "2026-12-15 の月次確認で検出。全編解析は未実施（次のアクションへ登録）。X ネイティブ動画 x-2123098316867051991 と同一内容の可能性が高く、同一性を照合する"
+      "status": "duplicate",
+      "note": "2026-12-16 に全編解析を完了。X ネイティブ動画 x-2123098316867051991 と同一内容と確定（長さ一致、単語レベル一致率 0.9805、映像サンプリング地点も一致）。証跡: .scratch/video-analysis-2026-12-16-yt-jVBlkOF8sHk.md"
     },
     {
       "id": "yt-JoqqJkYt--E",
@@ -5556,8 +5556,8 @@
       "video_id": "JoqqJkYt--E",
       "tab": "shorts",
       "source_candidate_id": "youtube-JoqqJkYt--E",
-      "status": "todo",
-      "note": "2026-12-15 の月次確認で検出。全編解析は未実施（次のアクションへ登録）。Pi ライブ youtube-ZBTegd8DUZM の切り抜きで話者は Mario Zechner とみられる"
+      "status": "duplicate",
+      "note": "2026-12-16 に全編解析を完了。話者は Mario Zechner 単独と確定し、Matt の発言は含まれない。Pi ライブ youtube-ZBTegd8DUZM の約2,041.7〜2,108.2秒の編集切り抜き。証跡: .scratch/video-analysis-2026-12-16-yt-JoqqJkYt--E.md"
     },
     {
       "id": "third-party-networkchuck-mU8WKII1gpk",
@@ -5569,8 +5569,8 @@
       "video_id": "mU8WKII1gpk",
       "tab": "third-party",
       "source_candidate_id": "third-party-networkchuck-how-to-actually-code-with-ai-2026-11-20",
-      "status": "todo",
-      "note": "2026-12-15 の月次確認で検出。全編解析は未実施（次のアクションへ登録）。音声確認後に格付けを判定する"
+      "status": "done",
+      "note": "2026-12-16 に全編解析を完了。本人の発言を音声・映像で確認し格付け1へ上げた。新規主張 #270〜#277 と既存主張11件への証拠追加を統合済み。証跡: .scratch/video-analysis-2026-12-16-yt-mU8WKII1gpk.md"
     }
   ]
 }
