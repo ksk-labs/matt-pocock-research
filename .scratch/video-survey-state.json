@@ -1,7 +1,7 @@
 {
   "project": "matt-pocock-research",
   "survey": "動画・音声の全件確認（話者特定つき）",
-  "updated_at": "2026-11-19T09:35:00+09:00",
+  "updated_at": "2026-12-15T22:30:00+09:00",
   "scope": {
     "own_channel": {
       "channel": "@mattpocockuk (UCswG6FSbgZjbWtdf_hMLaow)",
@@ -75,9 +75,9 @@
     "transcripts_storage": ".scratch/video-transcripts/ に key 単位で JSON（時刻つき）と txt を保存。リポジトリへは含めない（容量と権利の観点。状態と要旨のみを記録とする）"
   },
   "status_counts": {
-    "done": 334,
+    "done": 339,
     "duplicate": 1,
-    "todo": 5
+    "todo": 3
   },
   "status_by_group": {
     "P0-third-party-registered": {
@@ -87,13 +87,13 @@
       "done": 5
     },
     "P2-own-videos": {
-      "done": 144
+      "done": 145
     },
     "P3-own-streams": {
-      "done": 21
+      "done": 22
     },
     "P4-own-shorts": {
-      "done": 149
+      "done": 151
     },
     "P5-third-party-podcasts": {
       "done": 9,
@@ -103,7 +103,7 @@
       "done": 3
     },
     "P6-x-native-video": {
-      "todo": 1
+      "done": 1
     }
   },
   "targets": [
@@ -5454,10 +5454,13 @@
       "video_id": "KJr1Q-k-yH0",
       "tab": "shorts",
       "source_candidate_id": "youtube-KJr1Q-k-yH0",
-      "status": "todo",
-      "transcript": null,
-      "note": "2026-11-15 の月次確認で公式 RSS から検出。全編解析は未実施（次のアクションへ登録）",
-      "analyzed": false
+      "status": "done",
+      "transcript": "yt-KJr1Q-k-yH0.json",
+      "note": "2026-11-15 の月次確認で公式 RSS から検出。全編解析は未実施（次のアクションへ登録） 2026-11-21 に全編解析を完了（音声81.9秒・映像フレーム確認、本人の単独発話。/retro を対象にした学術論文への言及）。証拠: .scratch/video-analysis-2026-11-21-yt-KJr1Q-k-yH0.md",
+      "analyzed": true,
+      "route": "Invidious yt.chocolatemoo53.com API adaptiveFormats itag140 direct (latest_version companion 403・itag139 直リンク切断のため代替)",
+      "audio_file": "yt-KJr1Q-k-yH0.m4a",
+      "audio_duration_sec": 81.9
     },
     {
       "id": "yt-ZBTegd8DUZM",
@@ -5469,10 +5472,13 @@
       "video_id": "ZBTegd8DUZM",
       "tab": "streams",
       "source_candidate_id": "youtube-ZBTegd8DUZM",
-      "status": "todo",
-      "transcript": null,
-      "note": "2026-11-15 の月次確認で公式 RSS から検出。配信前（開始予定 2026-11-17 01:20 JST）。全編解析は配信後に行う（次のアクションへ登録）",
-      "analyzed": false
+      "status": "done",
+      "transcript": "yt-ZBTegd8DUZM.json",
+      "note": "2026-11-15 の月次確認で公式 RSS から検出。配信前（開始予定 2026-11-17 01:20 JST）。全編解析は配信後に行う（次のアクションへ登録） 2026-11-21 に全編解析を完了（音声2,775.2秒・映像フレーム確認。話者は画面ラベルと自己紹介で Matt Pocock / Armin Ronacher / Mario Zechner の3名と特定）。証拠: .scratch/video-analysis-2026-11-21-yt-ZBTegd8DUZM.md",
+      "analyzed": true,
+      "route": "Invidious yt.chocolatemoo53.com API adaptiveFormats itag139 direct (latest_version companion 403のため代替)",
+      "audio_file": "yt-ZBTegd8DUZM.m4a",
+      "audio_duration_sec": 2775.2
     },
     {
       "id": "yt-hWe-j78vNpc",
@@ -5484,10 +5490,13 @@
       "video_id": "hWe-j78vNpc",
       "tab": "videos",
       "source_candidate_id": "youtube-hWe-j78vNpc",
-      "status": "todo",
-      "transcript": null,
-      "note": "2026-11-15 の月次確認で公式 RSS から検出。全編解析は未実施（次のアクションへ登録）。X 投稿の動画と同一の可能性は全編解析で照合する",
-      "analyzed": false
+      "status": "done",
+      "transcript": "yt-hWe-j78vNpc.json",
+      "note": "2026-11-15 の月次確認で公式 RSS から検出。全編解析は未実施（次のアクションへ登録）。X 投稿の動画と同一の可能性は全編解析で照合する 2026-11-21 に全編解析を完了（音声533.2秒・映像フレーム確認、本人の単独発話）。X 投稿版の音声も全編書き起こして照合し、単語レベル一致率0.9892で同一の動画と確定（主張 #220 の保留事項を解消）。証拠: .scratch/video-analysis-2026-11-21-yt-hWe-j78vNpc.md",
+      "analyzed": true,
+      "route": "Invidious yt.chocolatemoo53.com API adaptiveFormats itag140 direct (latest_version companion 403・itag139 直リンク切断のため代替)",
+      "audio_file": "yt-hWe-j78vNpc.m4a",
+      "audio_duration_sec": 533.2
     },
     {
       "id": "yt-zyQxyNQZ8B4",
@@ -5499,10 +5508,13 @@
       "video_id": "zyQxyNQZ8B4",
       "tab": "shorts",
       "source_candidate_id": "youtube-zyQxyNQZ8B4",
-      "status": "todo",
-      "transcript": null,
-      "note": "2026-11-15 の月次確認で公式 RSS から検出。全編解析は未実施（次のアクションへ登録）",
-      "analyzed": false
+      "status": "done",
+      "transcript": "yt-zyQxyNQZ8B4.json",
+      "note": "2026-11-15 の月次確認で公式 RSS から検出。全編解析は未実施（次のアクションへ登録） 2026-11-21 に全編解析を完了（音声89.0秒・映像フレーム確認、本人の単独発話。Home Repo パターンの凝縮版で新規主張なし）。証拠: .scratch/video-analysis-2026-11-21-yt-zyQxyNQZ8B4.md",
+      "analyzed": true,
+      "route": "Invidious yt.chocolatemoo53.com API adaptiveFormats itag140 direct (latest_version companion 403・itag139 直リンク切断のため代替)",
+      "audio_file": "yt-zyQxyNQZ8B4.m4a",
+      "audio_duration_sec": 89.0
     },
     {
       "id": "x-2123098316867051991",
@@ -5513,10 +5525,52 @@
       "duration_sec": 4170,
       "video_id": "2123098316867051991",
       "source_candidate_id": "x-2123098316867051991",
+      "status": "done",
+      "transcript": "x-2123098316867051991.json",
+      "note": "2026-11-19 の前方キャッチアップで検出。X ネイティブ動画（1:09:30、タイトルなし、YouTube へのリンクなし）。全編解析は未実施（次のアクションへ登録）。X 動画のため YouTube 経路の音声取得は使えず、解析時に取得方法を決める。01:37 JST の返信で紹介された YouTube「The Home Repo」動画（yt-hWe-j78vNpc）とは別物 2026-11-21 に全編解析を完了（音声4,169.8秒を yt-dlp の X 対応と HLS フラグメント直接取得で確保。映像は HLS 映像フラグメントから6地点のフレームを確認、本人の単独ナレーション）。証拠: .scratch/video-analysis-2026-11-21-x-2123098316867051991.md",
+      "analyzed": true,
+      "route": "yt-dlp (twitter extractor, --no-check-certificate) HLS audio 128k; tail fragments appended via direct playlist fetch after yt-dlp fragment failures",
+      "audio_file": "x-2123098316867051991.m4a",
+      "audio_duration_sec": 4169.8
+    },
+    {
+      "id": "yt-jVBlkOF8sHk",
+      "group": "P2-own-videos",
+      "kind": "youtube",
+      "title": "Watch me ship a 21,000-line feature with mattpocock/skills",
+      "date": "2026-11-19",
+      "duration_sec": 4170,
+      "video_id": "jVBlkOF8sHk",
+      "tab": "videos",
+      "source_candidate_id": "youtube-jVBlkOF8sHk",
       "status": "todo",
-      "transcript": null,
-      "note": "2026-11-19 の前方キャッチアップで検出。X ネイティブ動画（1:09:30、タイトルなし、YouTube へのリンクなし）。全編解析は未実施（次のアクションへ登録）。X 動画のため YouTube 経路の音声取得は使えず、解析時に取得方法を決める。01:37 JST の返信で紹介された YouTube「The Home Repo」動画（yt-hWe-j78vNpc）とは別物",
-      "analyzed": false
+      "note": "2026-12-15 の月次確認で検出。全編解析は未実施（次のアクションへ登録）。X ネイティブ動画 x-2123098316867051991 と同一内容の可能性が高く、同一性を照合する"
+    },
+    {
+      "id": "yt-JoqqJkYt--E",
+      "group": "P4-own-shorts",
+      "kind": "youtube",
+      "title": "Mario Zechner: STOP Running Away From Understanding",
+      "date": "2026-11-18",
+      "duration_sec": 58,
+      "video_id": "JoqqJkYt--E",
+      "tab": "shorts",
+      "source_candidate_id": "youtube-JoqqJkYt--E",
+      "status": "todo",
+      "note": "2026-12-15 の月次確認で検出。全編解析は未実施（次のアクションへ登録）。Pi ライブ youtube-ZBTegd8DUZM の切り抜きで話者は Mario Zechner とみられる"
+    },
+    {
+      "id": "third-party-networkchuck-mU8WKII1gpk",
+      "group": "P5-third-party",
+      "kind": "youtube",
+      "title": "How to Actually Code with AI (ft. Matt Pocock)",
+      "date": "2026-11-20",
+      "duration_sec": 7320,
+      "video_id": "mU8WKII1gpk",
+      "tab": "third-party",
+      "source_candidate_id": "third-party-networkchuck-how-to-actually-code-with-ai-2026-11-20",
+      "status": "todo",
+      "note": "2026-12-15 の月次確認で検出。全編解析は未実施（次のアクションへ登録）。音声確認後に格付けを判定する"
     }
   ]
 }

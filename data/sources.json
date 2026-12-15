@@ -22392,6 +22392,69 @@
    "type": "本人のX（投稿）",
    "url": "https://x.com/mattpocockuk/status/2125619044640592189",
    "verified_on": "2026-11-26"
+  },
+  {
+   "grade": 1,
+   "id": "aihero-watch-me-ship-21000-line-feature-2026-11-18",
+   "note": "AI Hero 記事（2026-11-18 公開）。Course Video Manager の実機能を、grilling・プロトタイプ3案・spec・チケット9件・AFK 実装・21,000行 PR のスタック化レビュー・retro まで通しで示した。実装フェーズではエージェントに決定空間を与えないこと、compact は文書化直後なら安全でほぼ無料であること、レビューコメント12件の根本原因は書かれた基準の欠落であり ratchet 式 lint へ変換したこと、コメントが新規コードの18%（リポジトリ平均12%）を占めた監査結果を述べた。2026-12-15 の月次確認で /posts 一覧と記事本文を直接確認。対応する YouTube 動画は youtube-jVBlkOF8sHk、X ネイティブ動画（2026-11-19）とは同一内容の可能性が高く、全編解析で照合する",
+   "title": "AI Hero 記事：Watch me ship a 21,000-line feature with mattpocock/skills",
+   "type": "本人のAI Hero記事",
+   "url": "https://www.aihero.dev/watch-me-ship-a-21-000-line-feature-with-mattpocock-skills~ez95n",
+   "verified_on": "2026-12-15"
+  },
+  {
+   "grade": 1,
+   "id": "aihero-armin-ronacher-mario-zechner-coding-with-agents-2026-11-24",
+   "note": "AI Hero 記事（2026-11-24 公開）。Pi 共同作者 Armin Ronacher・Mario Zechner との対談（2026-11-17 ライブ配信 youtube-ZBTegd8DUZM）の書き起こし的要約で、本人の枠付けは「bearded skepticism」（毎日エージェントを使いながら何かが欠けていると考える）。ゲストの発言（Opus 5.5 以後の長時間 unsupervised 実行、システム設計・曖昧な課題での弱さ、検証の過大評価、異モデル系の敵対的レビュー、dark factory 未成立）はゲスト自身の主張として分離して扱い、本人の主張とは混同しない。2026-12-15 の月次確認で /posts 一覧と記事本文を直接確認",
+   "title": "AI Hero 記事：Armin Ronacher and Mario Zechner on Coding With Agents",
+   "type": "本人のAI Hero記事",
+   "url": "https://www.aihero.dev/armin-ronacher-and-mario-zechner-on-coding-with-agents~fn8vd",
+   "verified_on": "2026-12-15"
+  },
+  {
+   "grade": 1,
+   "id": "youtube-jVBlkOF8sHk",
+   "note": "本人 YouTube チャンネルの動画「Watch me ship a 21,000-line feature with mattpocock/skills」（2026-11-19 表示、長さ1:09:30）。2026-12-15 の月次確認で Videos タブ最新として検出し、動画 ID は第三者埋め込みでも照合した。2026-11-19 の X ネイティブ70分動画（x-2123098316867051991、全編解析済み）と長さ・題材が一致し同一内容の可能性が高いが、同一性は全編解析で照合するまで未確定。音声確認は未実施で、全編解析は次のアクションへ登録した",
+   "title": "Watch me ship a 21,000-line feature with mattpocock/skills",
+   "type": "本人のYouTube動画",
+   "url": "https://www.youtube.com/watch?v=jVBlkOF8sHk",
+   "verified_on": "2026-12-15"
+  },
+  {
+   "grade": 1,
+   "id": "youtube-JoqqJkYt--E",
+   "note": "本人 YouTube チャンネルの Short「Mario Zechner: STOP Running Away From Understanding」（2026-11-18、約58秒）。2026-11-17 Pi ライブ配信（youtube-ZBTegd8DUZM）からの切り抜きで、話者はゲスト Mario Zechner とみられる。2026-12-15 の月次確認で Shorts タブ最新として検出した。音声確認は未実施で、全編解析は次のアクションへ登録した。タイトルはアップローダー（本人）の表示であり、発言内容は音声確認後に確定する",
+   "title": "Mario Zechner: STOP Running Away From Understanding",
+   "type": "本人のYouTube Short",
+   "url": "https://www.youtube.com/watch?v=JoqqJkYt--E",
+   "verified_on": "2026-12-15"
+  },
+  {
+   "grade": 2,
+   "id": "third-party-networkchuck-how-to-actually-code-with-ai-2026-11-20",
+   "note": "NetworkChuck チャンネルの動画「How to Actually Code with AI (ft. Matt Pocock)」（2026-11-20 公開、約122分）。本人が出演し Grill with Docs 等の実演と作業ループを説明したとされる第三者アップロード。2026-12-15 の月次確認で検索により実在と動画 ID を確認した。音声自体での発言確認は未実施のため格付け2とし、アップローダーのタイトル・説明・第三者要約は本人の言葉として扱わない。編集の有無・完全性は留保。全編解析は次のアクションへ登録した",
+   "title": "NetworkChuck: How to Actually Code with AI (ft. Matt Pocock)",
+   "type": "第三者YouTube動画（本人出演）",
+   "url": "https://www.youtube.com/watch?v=mU8WKII1gpk",
+   "verified_on": "2026-12-15"
+  },
+  {
+   "grade": 1,
+   "id": "github-mattpocock-skills-changes-2026-11-15-12-15",
+   "note": "mattpocock/skills の 2026-11-15〜12-15 の変更（API 実測でコミット60件、リリースは v1.3.2（2026-10-29）が最新で新規なし、SKILL.md は39件で変化なし）。主な変更: chief-of-staff スキルを ea へ改名（2026-12-15、PR #1612）、setup-pre-commit スキルを削除（2026-12-14、PR #1602）、AGENTS.md を指示ファイルとし CLAUDE.md シンボリックリンクを廃止（2026-12-11、PR #1583）、setup-matt-pocock-skills の変更6件（2026-12-03〜13。agent-context の CONTEXT.md を改名しない、GLOSSARY-MAP を bounded context 単位で提示、等）。setup の成果物の形（docs/agents/ の3ファイルと AGENTS.md の Agent skills ブロック）は維持されていることを現行 SKILL.md で確認した。2026-12-15 の月次確認で API により確認",
+   "title": "GitHub: mattpocock/skills の変更（2026-11-15〜12-15）",
+   "type": "本人のGitHubリポジトリ",
+   "url": "https://github.com/mattpocock/skills",
+   "verified_on": "2026-12-15"
+  },
+  {
+   "grade": 1,
+   "id": "aihero-ai-coding-crash-course-2026-12",
+   "note": "AI Hero の AI Coding Crash Course 販売ページとニュースレター（2026-12-08 受信「Your training budget, and the Crash Course for $149」、2026-12-11・12-15 受信分を含む）。定価 $299、2026-12-21（PT）まで $149、コホート受講者は $99。約60レッスン・6セクション。2026-12-15 の月次確認で販売ページを直接確認し、受信件数は Muse 専用 Gmail で実測した（2026-11-21〜12-15 に matt@aihero.dev から4通。11-27、12-08、12-11、12-15 JST）",
+   "title": "AI Hero: AI Coding Crash Course（2026-12 の価格とニュースレター）",
+   "type": "本人のAI Heroページ",
+   "url": "https://www.aihero.dev/workshops/ai-coding-crash-course",
+   "verified_on": "2026-12-15"
   }
  ]
 }

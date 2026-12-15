@@ -5708,3 +5708,57 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 - 内容の裏付け: なし（本人の主張の表明のみ）
 - 主張の状態: 新規
 - メモ: 参照先: https://x.com/mattpocockuk/status/2125619044640592189。リンクなし。主張 #261 として監査表へ追加した。本投稿により、前方キャッチアップは 2027-01-01 頃まで新規投稿がほぼ止まる見込み。
+
+### 2026-11-18: AI Hero 記事と YouTube 動画で21,000行機能の出荷過程を公開
+
+- 要約: AI Hero 記事「Watch me ship a 21,000-line feature with mattpocock/skills」（2026-11-18 公開）と同題の YouTube 動画（2026-11-19 表示、1:09:30）で、Course Video Manager の実機能を grilling から retro まで通しで示した。実装フェーズではエージェントに決定空間を与えないこと、文書化直後の compact は安全でほぼ無料であること、レビューコメント12件の根本原因は書かれた基準の欠落であり ratchet 式 lint へ変換したことを述べた。YouTube 版は 2026-11-19 の X ネイティブ70分動画と同一内容の可能性が高く、全編解析で照合する。
+- 情報源: aihero-watch-me-ship-21000-line-feature-2026-11-18、youtube-jVBlkOF8sHk
+- 出所の確かさ: 高（本人の記事本文を直接確認、2026-12-15 の月次確認。動画は一覧と ID を確認し音声は未確認）
+- 内容の裏付け: あり（X ネイティブ動画の全編解析（2026-11-21）と記事の記述が対応する。YouTube 版との同一性は未確定）
+- 主張の状態: 再確認された（主張 #248・#249 の決定木と Smart Zone 見解を記事でも再述）
+- メモ: 参照先: https://www.aihero.dev/watch-me-ship-a-21-000-line-feature-with-mattpocock-skills~ez95n、https://www.youtube.com/watch?v=jVBlkOF8sHk。主張 #265 として監査表へ追加した。
+
+### 2026-11-18: Pi ライブの切り抜き Short を公開
+
+- 要約: Short「Mario Zechner: STOP Running Away From Understanding」（約58秒）を公開した。2026-11-17 の Pi ライブ配信からの切り抜きで、話者はゲスト Mario Zechner とみられる。
+- 情報源: youtube-JoqqJkYt--E
+- 出所の確かさ: 中（本人チャンネルの一覧で確認、2026-12-15 の月次確認。音声確認は未実施）
+- 内容の裏付け: なし（発言内容は音声確認後に確定する。元配信は全編解析済み）
+- 主張の状態: 触れられていない（ゲストの発言の切り抜きであり、本人の主張の変化ではない）
+- メモ: 参照先: https://www.youtube.com/watch?v=JoqqJkYt--E。全編解析は次のアクションへ登録した。
+
+### 2026-11-20: NetworkChuck の動画に出演
+
+- 要約: NetworkChuck チャンネルの動画「How to Actually Code with AI (ft. Matt Pocock)」（約122分）に出演し、Grill with Docs 等の実演と作業ループを説明したとされる。
+- 情報源: third-party-networkchuck-how-to-actually-code-with-ai-2026-11-20
+- 出所の確かさ: 中（第三者アップロードの実在と ID を確認、2026-12-15 の月次確認。音声自体での発言確認は未実施のため格付け2）
+- 内容の裏付け: なし（アップローダーの説明と第三者要約は本人の言葉として扱わない）
+- 主張の状態: 触れられていない（音声確認後に判定する）
+- メモ: 参照先: https://www.youtube.com/watch?v=mU8WKII1gpk。編集の有無・完全性は留保。全編解析は次のアクションへ登録した。主張 #266 として監査表へ追加した。
+
+### 2026-11-24: Armin Ronacher・Mario Zechner との対談記事を公開
+
+- 要約: AI Hero 記事「Armin Ronacher and Mario Zechner on Coding With Agents」を公開した。2026-11-17 ライブ配信の要約で、本人の枠付けは「bearded skepticism」である。ゲストの主張（検証の過大評価、異モデル系の敵対的レビュー、dark factory 未成立等）はゲスト自身のものとして分離して記録する。
+- 情報源: aihero-armin-ronacher-mario-zechner-coding-with-agents-2026-11-24
+- 出所の確かさ: 高（本人の記事本文を直接確認、2026-12-15 の月次確認）
+- 内容の裏付け: あり（元配信 youtube-ZBTegd8DUZM は全編解析済み）
+- 主張の状態: 触れられていない（本人の新規主張は枠付けのみ）
+- メモ: 参照先: https://www.aihero.dev/armin-ronacher-and-mario-zechner-on-coding-with-agents~fn8vd。主張 #267 として監査表へ追加した。
+
+### 2026-12-15: skills リポジトリの継続変更（ea への改名、setup の形は維持）
+
+- 要約: X 休止中も mattpocock/skills の開発は継続し、2026-11-15〜12-15 にコミット60件があった。chief-of-staff スキルを ea へ改名し（2026-12-15）、setup-pre-commit スキルを削除し（2026-12-14）、AGENTS.md を指示ファイルとして CLAUDE.md シンボリックリンクを廃止した（2026-12-11）。setup-matt-pocock-skills は6件変更されたが、成果物の形（docs/agents/ の3ファイルと Agent skills ブロック）は維持されている。公開リポジトリは226件（cookout の追加分）。sandcastle 90件、cookout 3,445件、course-video-manager 491件のコミットも同期間にあった（いずれも API 実測。日常的な開発作業のため個別の情報源登録はしない）。
+- 情報源: github-mattpocock-skills-changes-2026-11-15-12-15
+- 出所の確かさ: 高（GitHub API で直接確認、2026-12-15 の月次確認）
+- 内容の裏付け: あり（コミット履歴そのものが一次証拠）
+- 主張の状態: 改訂された（chief-of-staff の名称と setup-pre-commit の存否）
+- メモ: 参照先: https://github.com/mattpocock/skills。主張 #268 として監査表へ追加した。setup 既定値の差分確認はプロジェクト記録の進捗に記録した。
+
+### 2026-12-08: AI Coding Crash Course の割引とニュースレター配信
+
+- 要約: ニュースレターで AI Coding Crash Course を 2026-12-21（PT）まで $149（定価 $299、コホート受講者は $99）と案内した。ニュースレター受信は 2026-11-21〜12-15 に4通（11-27、12-08、12-11、12-15 JST）で、投稿・告知連動の単発配信という従来の実測と整合する。
+- 情報源: aihero-ai-coding-crash-course-2026-12
+- 出所の確かさ: 高（販売ページを直接確認し、受信件数を Muse 専用 Gmail で実測、2026-12-15 の月次確認）
+- 内容の裏付け: なし（価格と配信は本人の申告・実測のみ）
+- 主張の状態: 新規
+- メモ: 参照先: https://www.aihero.dev/workshops/ai-coding-crash-course。主張 #269 として監査表へ追加した。
