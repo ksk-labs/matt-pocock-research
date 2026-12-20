@@ -51,15 +51,35 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 - 主張の状態: 新規
 - メモ: XState 期の登壇。カンファレンス公式の登壇者ページと GitNation の人物ページで確認。音声で本人の単独講演であることを確認した（本人の発言では講演題は『Making legacy code delightful with state charts』）。参照先: https://react-finland.fi/2021/speakers/
 
+### 2022-02-17: Stately 公式ブログに statechart モデリングの記事を公開した
+
+- 要約: Stately 公式ブログに「Modelling 101: How to build a statechart from scratch」が公開され、導入部で筆者は「Stately dev Matt Pocock」と表示された。
+- 原文引用: 引用なし（所属表示の記録であり、記事内容の要旨は背景範囲を超えるため記録しない）
+- 情報源: stately-modelling-101-2022
+- 出所の確かさ: 高（Stately 公式ページ。Published は 2022-02-17T00:00:00Z）
+- 内容の裏付け: あり（vercel-monorepos-2022 が翌月に Stately の Lead Developer と表示）
+- 主張の状態: 再確認された（主張監査 #1 の XState／Stately 期）
+- メモ: URL 内の日付は 2022-02-14 で、ページの Published と一致しない。参照先: https://stately.ai/blog/2022-02-14-modelling-101-how-to-build-a-statechart-from-scratch
+
+### 2022-03-03: Vercel 公式ブログで Stately の Lead Developer と表示された
+
+- 要約: Vercel 公式ブログ「Monorepos are changing how teams build software」が本人の Turborepo に関する発言を引用し、肩書きを「Lead Developer of Stately.ai」と表示した。
+- 原文引用: "Lead Developer of Stately.ai"（肩書き表示のみ）
+- 情報源: vercel-monorepos-2022
+- 出所の確かさ: 高（Vercel 公式ページ。Published は 2022-03-03）
+- 内容の裏付け: あり（stately-modelling-101-2022 の Stately 所属表示）
+- 主張の状態: 再確認された（主張監査 #1 の XState／Stately 期）
+- メモ: 正式な社内職位名か対外表記かは未確認。参照先: https://vercel.com/blog/monorepos
+
 ### 2022-05-04: PodRocket に出演し XState と Stately を語った
 
-- 要約: LogRocket のポッドキャスト PodRocket に出演し、XState と Stately について語った。
+- 要約: LogRocket のポッドキャスト PodRocket に出演し、XState と Stately について語った。本人は、2021年3〜4月頃に David Khourshid から Stately の構想を持ちかけられ、仕事を辞めて Stately に参加したこと、配信時点で数週間前に開発者から開発半分・dev advocate 半分の役割へ移ったことを述べた（2026-12-21 の経歴背景確認で公式書き起こしにより補強）。
 - 原文引用: 引用なし（発言内容は音声で確認し、要旨のみを記録する）
 - 情報源: third-party-podrocket-xstate-stately
 - 出所の確かさ: 高（主催・番組側の公式ページで確認、2026-11-05 の棚卸し oq-005。同日に音声で本人の発言を確認し、情報源の格付けを1へ更新した）
-- 内容の裏付け: 対象外（出演の存在自体が主題）
-- 主張の状態: 新規
-- メモ: 個別エピソードの URL は未取得のため、番組公式のタグ別アーカイブを参照先とする。参照先: https://podrocket.logrocket.com/tags/typescript?page=2
+- 内容の裏付け: あり（Stately 参加時期は本人の発言が根拠であり、2022年2〜3月の所属は stately-modelling-101-2022 と vercel-monorepos-2022 が裏付ける）
+- 主張の状態: 再確認された（主張監査 #1 の XState／Stately 期）
+- メモ: 参照先: https://podrocket.logrocket.com/xstate-stately
 
 ### 2022-10-24: React Advanced 2022 で TypeScript と React の講演をした
 
@@ -75,31 +95,31 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 
 - 要約: 本人の YouTube 動画「I quit Vercel to make content」で、2022年の活動を振り返り、短い TypeScript tips 動画の反響をきっかけにフォロワーとメーリングリストが急増したこと、週3日勤務の条件で Vercel に入社してドキュメント等に携わったこと、自営で作る働き方を選んで10月に退職し Total TypeScript を発売したことを本人が語った。
 - 原文引用: 引用なし（発言内容は音声で確認し、要旨のみを記録する）
-- 情報源: youtube-l2iVQkY6mXQ
+- 情報源: youtube-l2iVQkY6mXQ、badass-total-typescript-partner-case-study、badass-total-typescript-launch-2022、third-party-house-of-code
 - 出所の確かさ: 高（本人のチャンネルの単独収録動画。音声で本人の発言を確認した。格付け1）
-- 内容の裏付け: なし（経緯と数値は本人の自己申告）
-- 主張の状態: 新規
-- メモ: 参照先: https://www.youtube.com/watch?v=l2iVQkY6mXQ
+- 内容の裏付け: あり（勤務形態と移行自体は Badass の2資料と third-party-podrocket-zod の本人発言が裏付ける。正確な離脱月については食い違いがある）
+- 主張の状態: 再確認された（主張監査 #1・#278 の Vercel 期）
+- メモ: 参照先: https://www.youtube.com/watch?v=l2iVQkY6mXQ。House of Code（2024-10-23）では本人が Vercel を離れた時期を「about November, 2022」と述べた。Badass の launch 記事は2022年10月末時点で Vercel の仕事を終えつつあったと記す。正確な最終日は未解決であり、10月と11月頃の両方を併記する（oq-013）。
 
 ### 2023-01-11: This Month in React の Office Hours に出演した
 
-- 要約: Reactiflux のポッドキャスト This Month in React の「Office Hours with Matt Pocock and MapleLeaf」に出演した。
+- 要約: Reactiflux のポッドキャスト This Month in React の「Office Hours with Matt Pocock and MapleLeaf」に出演した。本人は2022年の経歴を振り返り、Stately の XState コアチームから DevRel を経て Vercel へ移り、Turbopack ローンチと Turborepo に関わったこと、2022年12月に Total TypeScript の最初のモジュールをローンチしたこと、この時点で XState コアチームには関与していないことを述べた（2026-12-21 の経歴背景確認で公式書き起こしにより補強）。
 - 原文引用: 引用なし（発言内容は音声で確認し、要旨のみを記録する）
 - 情報源: third-party-tmir-office-hours
 - 出所の確かさ: 高（主催・番組側の公式ページで確認、2026-11-05 の棚卸し oq-005。同日に音声で本人の発言を確認し、情報源の格付けを1へ更新した）
 - 内容の裏付け: 対象外（出演の存在自体が主題）
 - 主張の状態: 新規
-- メモ: MapleLeaf との共演回。参照先: https://tmir.transistor.fm/episodes/office-hours-with-matt-pocock-and-mapleleaf
+- メモ: MapleLeaf との共演回。参照先: https://tmir.transistor.fm/episodes/office-hours-with-matt-pocock-and-mapleleaf。Reactiflux 公式書き起こし（https://reactiflux.js.org/transcripts/matt-pocock_mapleleaf）の日付は2023-01-10であり、配信日2023-01-11との差は実施日と配信日の差とみられる。
 
 ### 2023-01-17: PodRocket に出演し Zod を語った
 
-- 要約: PodRocket に出演し、Zod について語った。
+- 要約: PodRocket に出演し、Zod について語った。本人は、Vercel に3か月・週3日勤務し、週2日をコース制作に充て、コースが伸びたため Vercel 継続ではなくコースを選んだことを述べた（2026-12-21 の経歴背景確認で公式書き起こしにより補強）。
 - 原文引用: 引用なし（発言内容は音声で確認し、要旨のみを記録する）
 - 情報源: third-party-podrocket-zod
 - 出所の確かさ: 高（主催・番組側の公式ページで確認、2026-11-05 の棚卸し oq-005。同日に音声で本人の発言を確認し、情報源の格付けを1へ更新した）
 - 内容の裏付け: 対象外（出演の存在自体が主題）
 - 主張の状態: 新規
-- メモ: 2023-07-04 に再放送回（Repeat）として再配信された同一回を含む。参照先: https://podrocket.logrocket.com/tags/typescript?page=1
+- メモ: 2023-07-04 に再放送回（Repeat）として再配信された同一回を含む。参照先: https://podrocket.logrocket.com/zod
 
 ### 2023-02-06: Unfiltered Build 第19回に出演した
 
@@ -170,6 +190,16 @@ Matt Pocock の AI エンジニアリングに関する投稿・発言・出来�
 - 内容の裏付け: 対象外（出演の存在自体が主題）
 - 主張の状態: 新規
 - メモ: GitNation の講演ページで確認（Vimeo 888245373 の録画の音声を確認済み。ただし書き起こしの中間部にスペイン語の区間があり、その区間は同時通訳音声の可能性があるため、英語原音声では確認できていない）。参照先: https://gitnation.com/contents/typescript-tricks-for-building-better-react-apps
+
+### 2024-06-17: How About Tomorrow? に出演しボイスコーチ時代を語った
+
+- 要約: ポッドキャスト How About Tomorrow? に出演し、歌唱講師・ボイスコーチ・アクセントコーチ・パブリックスピーキングコーチを約6年務めたこと、Guildford School of Acting で修士課程を学んだこと、ロンドンを離れたいことが開発者へ移る理由だったことを語った。
+- 原文引用: 引用なし（公式書き起こしの要旨のみを記録する）
+- 情報源: third-party-how-about-tomorrow-ep96
+- 出所の確かさ: 中（番組公式書き起こしで内容を確認。配信日は第三者の配信一覧の表示による留保付き）
+- 内容の裏付け: あり（third-party-unfiltered-build-ep19 の番組紹介が Guildford School of Acting の修士課程を記す）
+- 主張の状態: 新規（主張監査 #280）
+- メモ: 音声自体は未確認。参照先: https://tomorrow.fm/96/transcript
 
 ### 2024-10-23: House of Code に出演し TypeScript コース作りを語った
 

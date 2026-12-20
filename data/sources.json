@@ -1111,20 +1111,20 @@
   {
    "grade": 1,
    "id": "third-party-podrocket-xstate-stately",
-   "note": "2022-05-04 配信。番組公式のタグ別アーカイブで確認。個別エピソード URL は未取得のためアーカイブページを URL とする。音声確認（2026-11-05）: 音声を取得し faster-whisper で書き起こして、本人の発言であることと話者を確認した。本人の発言については格付け1とする（README の動画特則。媒体側のタイトル・説明文は格付け3の手がかりのまま扱う）。話者: ホスト Noel（PodRocket）と、ゲスト Matt Pocock の対談。冒頭の紹介でゲストが Stately のデベロッパーアドボケート兼 XState コアチームとして紹介され、ゲストも謝辞でホストの名を呼ぶ。 内容: XState とステートマシンに関する対談（2022年）。要旨: ステートマシンは箱と矢印という視覚的な形式でコードを構築できる点に可能性があり、状態・イベント中心の思考への転換は、初心者よりも既存の命令型のメンタルモデルに固まった経験者の方が難しい。AI 主題ではない、Stately 在籍期の出演。 留保: ポッドキャスト音声のみで確認。番組側の編集の有無は未確認。ホストの姓は音声からは確認できない。（第三者出演の棚卸し oq-005 で確認し、2026-11-05 に情報源へ統合。詳細は docs/deep-github-thirdparty.md 第2節）",
+   "note": "2022-05-04 配信。番組公式のタグ別アーカイブで確認し、2026-12-21 の経歴背景確認で個別エピソード URL と公式書き起こしを確認して URL を更新した。本人は、XState コアチームに数年前から属していたこと、2021年3〜4月頃に David Khourshid から Stately の構想を持ちかけられ、仕事を辞めて Stately に参加したこと、配信時点で数週間前に開発者から開発半分・dev advocate 半分の役割へ移ったことを述べた。音声確認（2026-11-05）: 音声を取得し faster-whisper で書き起こして、本人の発言であることと話者を確認した。本人の発言については格付け1とする（README の動画特則。媒体側のタイトル・説明文は格付け3の手がかりのまま扱う）。話者: ホスト Noel（PodRocket）と、ゲスト Matt Pocock の対談。冒頭の紹介でゲストが Stately のデベロッパーアドボケート兼 XState コアチームとして紹介され、ゲストも謝辞でホストの名を呼ぶ。 内容: XState とステートマシンに関する対談（2022年）。要旨: ステートマシンは箱と矢印という視覚的な形式でコードを構築できる点に可能性があり、状態・イベント中心の思考への転換は、初心者よりも既存の命令型のメンタルモデルに固まった経験者の方が難しい。AI 主題ではない、Stately 在籍期の出演。 留保: ポッドキャスト音声のみで確認。番組側の編集の有無は未確認。ホストの姓は音声からは確認できない。（第三者出演の棚卸し oq-005 で確認し、2026-11-05 に情報源へ統合。詳細は docs/deep-github-thirdparty.md 第2節）",
    "title": "PodRocket: XState and Stately with Matt Pocock",
    "type": "第三者ポッドキャスト（出演）",
-   "url": "https://podrocket.logrocket.com/tags/typescript?page=2",
-   "verified_on": "2026-11-05"
+   "url": "https://podrocket.logrocket.com/xstate-stately",
+   "verified_on": "2026-12-21"
   },
   {
    "grade": 1,
    "id": "third-party-podrocket-zod",
-   "note": "2023-01-17 配信。2023-07-04 に再放送回として再配信された同一回を含む。番組公式のタグ別アーカイブで確認。音声確認（2026-11-05）: 音声を取得し faster-whisper で書き起こして、本人の発言であることと話者を確認した。本人の発言については格付け1とする（README の動画特則。媒体側のタイトル・説明文は格付け3の手がかりのまま扱う）。話者: ホスト Paul（PodRocket。姓は音声の確認範囲では未確認）と、ゲスト Matt Pocock の対談。冒頭でホストがゲストを紹介する。 内容: Zod に関する対談（2023年）。要旨: Zod の本質はスキーマ検証であり、未知の入力を検証して扱える形に変換する点が TypeScript との相性の核になる。経歴の更新（Vercel、Stately を経て Total TypeScript の制作に専念）も語られた。AI 主題ではない。 留保: ポッドキャスト音声のみで確認。番組側の編集の有無は未確認。（第三者出演の棚卸し oq-005 で確認し、2026-11-05 に情報源へ統合。詳細は docs/deep-github-thirdparty.md 第2節）",
+   "note": "2023-01-17 配信。2023-07-04 に再放送回として再配信された同一回を含む。番組公式のタグ別アーカイブで確認し、2026-12-21 の経歴背景確認で個別エピソード URL と公式書き起こしを確認して URL を更新した。本人は、Vercel に3か月・週3日勤務し、週2日をコース制作に充て、相互に試す形態だったこと、コースが伸びたため Vercel 継続ではなくコースを選んだことを述べた。書き起こしの「three months this year」は録音時期に依存する表現であり、Vercel の開始月・終了月の根拠には使わない。音声確認（2026-11-05）: 音声を取得し faster-whisper で書き起こして、本人の発言であることと話者を確認した。本人の発言については格付け1とする（README の動画特則。媒体側のタイトル・説明文は格付け3の手がかりのまま扱う）。話者: ホスト Paul（PodRocket。姓は音声の確認範囲では未確認）と、ゲスト Matt Pocock の対談。冒頭でホストがゲストを紹介する。 内容: Zod に関する対談（2023年）。要旨: Zod の本質はスキーマ検証であり、未知の入力を検証して扱える形に変換する点が TypeScript との相性の核になる。経歴の更新（Vercel、Stately を経て Total TypeScript の制作に専念）も語られた。AI 主題ではない。 留保: ポッドキャスト音声のみで確認。番組側の編集の有無は未確認。（第三者出演の棚卸し oq-005 で確認し、2026-11-05 に情報源へ統合。詳細は docs/deep-github-thirdparty.md 第2節）",
    "title": "PodRocket: Zod with Matt Pocock",
    "type": "第三者ポッドキャスト（出演）",
-   "url": "https://podrocket.logrocket.com/tags/typescript?page=1",
-   "verified_on": "2026-11-05"
+   "url": "https://podrocket.logrocket.com/zod",
+   "verified_on": "2026-12-21"
   },
   {
    "grade": 1,
@@ -1147,11 +1147,11 @@
   {
    "grade": 1,
    "id": "third-party-tmir-office-hours",
-   "note": "2023-01-11 配信。Reactiflux の番組。公式エピソードページ（Transistor／Spotify）で確認。音声確認（2026-11-05）: 音声を取得し faster-whisper で書き起こして、本人の発言であることと話者を確認した。本人の発言については格付け1とする（README の動画特則。媒体側のタイトル・説明文は格付け3の手がかりのまま扱う）。話者: This Month in React の司会と、ゲスト Matt Pocock、同じくゲストの MapleLeaf の3名。冒頭で司会が両ゲストを紹介し、Pocock の自己紹介は経歴（Stately、Vercel、Total TypeScript）と一致する。区間単位の話者帰属は行っていない。 内容: React と TypeScript のオフィスアワー形式の対談（2023年）。要旨: 型レベルのメタプログラミングや、GraphQL のスキーマから型を生成するような DSL から型への変換が話題の中心。Pocock は高度な型技法は避けられるなら避ける方がよいという立場も示す。AI 主題ではない。 留保: ポッドキャスト音声のみで確認。司会者の名は音声の確認範囲では特定できなかった。複数話者のため、個別発言の帰属は Pocock の自己紹介など明確な部分に限る。（第三者出演の棚卸し oq-005 で確認し、2026-11-05 に情報源へ統合。詳細は docs/deep-github-thirdparty.md 第2節）",
+   "note": "2023-01-11 配信。Reactiflux の番組。公式エピソードページ（Transistor／Spotify）で確認。音声確認（2026-11-05）: 音声を取得し faster-whisper で書き起こして、本人の発言であることと話者を確認した。本人の発言については格付け1とする（README の動画特則。媒体側のタイトル・説明文は格付け3の手がかりのまま扱う）。話者: This Month in React の司会と、ゲスト Matt Pocock、同じくゲストの MapleLeaf の3名。冒頭で司会が両ゲストを紹介し、Pocock の自己紹介は経歴（Stately、Vercel、Total TypeScript）と一致する。区間単位の話者帰属は行っていない。 内容: React と TypeScript のオフィスアワー形式の対談（2023年）。要旨: 型レベルのメタプログラミングや、GraphQL のスキーマから型を生成するような DSL から型への変換が話題の中心。Pocock は高度な型技法は避けられるなら避ける方がよいという立場も示す。AI 主題ではない。 留保: ポッドキャスト音声のみで確認。司会者の名は音声の確認範囲では特定できなかった。複数話者のため、個別発言の帰属は Pocock の自己紹介など明確な部分に限る。（第三者出演の棚卸し oq-005 で確認し、2026-11-05 に情報源へ統合。詳細は docs/deep-github-thirdparty.md 第2節） 経歴の背景確認（2026-12-21）: Reactiflux 公式書き起こし https://reactiflux.js.org/transcripts/matt-pocock_mapleleaf を確認した。書き起こしの日付は2023-01-10、既存記録の配信日は2023-01-11であり、実施日と配信日の差とみられる。司会は Carl Vitullo。本人は、2022年を Stately の XState コアチームで始め、フルタイム開発者から developer advocate／developer relations へ移り、Vercel で Turbopack ローンチチームと Turborepo に関わったこと、2022年12月に Total TypeScript の最初のモジュールをローンチしたこと、この時点で XState コアチームには関与していないことを述べた。歌唱講師・ボイスコーチとして約6年働き、修士課程を修めたことも述べた。",
    "title": "This Month in React: Office Hours with Matt Pocock and MapleLeaf",
    "type": "第三者ポッドキャスト（出演）",
    "url": "https://tmir.transistor.fm/episodes/office-hours-with-matt-pocock-and-mapleleaf",
-   "verified_on": "2026-11-05"
+   "verified_on": "2026-12-21"
   },
   {
    "grade": 1,
@@ -1201,11 +1201,11 @@
   {
    "grade": 2,
    "id": "third-party-house-of-code",
-   "note": "日付確定（2026-11-06）: 2024-10-23。配信プラットフォーム Podtail のエピソードページの Additional Details に「Published: 2024-10-23」と表示されている（番組の配信フィード（RSS）の公開日時を転記したものである。番組自身の書き起こしページ（Captivate）には日付表示が無く、確定根拠は配信フィードの日付表示である）。Listen Notes の番組ページの「全6回、2024-10-23 開始」とも整合し、内容（本人が独立後「約2年」と発言）とも矛盾しない。従来の「2024年末〜2025年とみられる」の推定は置き換えた。書き起こし（transcripts.captivate.fm）と配信サービスの一覧で実在を確認。（第三者出演の棚卸し oq-005 で確認し、2026-11-05 に情報源へ統合。詳細は docs/deep-github-thirdparty.md 第2節）",
+   "note": "日付確定（2026-11-06）: 2024-10-23。配信プラットフォーム Podtail のエピソードページの Additional Details に「Published: 2024-10-23」と表示されている（番組の配信フィード（RSS）の公開日時を転記したものである。番組自身の書き起こしページ（Captivate）には日付表示が無く、確定根拠は配信フィードの日付表示である）。Listen Notes の番組ページの「全6回、2024-10-23 開始」とも整合し、内容（本人が独立後「約2年」と発言）とも矛盾しない。従来の「2024年末〜2025年とみられる」の推定は置き換えた。書き起こし（transcripts.captivate.fm）と配信サービスの一覧で実在を確認。（第三者出演の棚卸し oq-005 で確認し、2026-11-05 に情報源へ統合。詳細は docs/deep-github-thirdparty.md 第2節） 経歴の背景確認（2026-12-21）: 公式書き起こし https://transcripts.captivate.fm/transcript/3b0bf4d0-9731-4bdf-b7d8-e15f31caa469/index.html を確認した。本人は、XState の非公式 DevRel を経てコアチームへ入り、Stately 参加後は XState の教材作成や Discord 対応を本業として行ったこと、2022年2月に短い上級 TypeScript 動画を作り始めたこと、Stately ではフルタイム勤務で、Vercel へは週3日のパートタイム職として入ったことを述べた。Vercel 離脱時期については「about November, 2022」と述べ、2022-12-20 の本人の動画に基づく既存記録の「10月に退職」と食い違う。両方を併記し、正確な月日は未解決とする（oq-013）。音声自体は本背景チャンクでは確認していないため格付け2を維持する。",
    "title": "House of Code: Creating a TypeScript Course with $2.5 Million in Sales with Matt Pocock",
    "type": "第三者ポッドキャスト（出演）",
    "url": "https://podtail.com/fi/podcast/house-of-code/creating-a-typescript-course-with-2-5-million-in-s/",
-   "verified_on": "2026-11-06"
+   "verified_on": "2026-12-21"
   },
   {
    "grade": 2,
@@ -22455,6 +22455,51 @@
    "type": "本人のAI Heroページ",
    "url": "https://www.aihero.dev/workshops/ai-coding-crash-course",
    "verified_on": "2026-12-15"
+  },
+  {
+   "grade": 2,
+   "id": "stately-modelling-101-2022",
+   "note": "Stately 公式ブログの記事。ページの Published は 2022-02-17T00:00:00Z（URL 内の日付は 2022-02-14 で、両者は一致しない）。導入部で筆者を Stately dev Matt Pocock と表示しており、2022年2月時点で本人が Stately 所属の開発者だったことの公式裏付けになる。本文は本人の執筆だが、本情報源を登録する目的は会社側の所属表示であるため格付け2とする。経歴の背景確認（2026-12-21）で確認。",
+   "title": "Modelling 101: How to build a statechart from scratch",
+   "type": "会社の公式ブログ",
+   "url": "https://stately.ai/blog/2022-02-14-modelling-101-how-to-build-a-statechart-from-scratch",
+   "verified_on": "2026-12-21"
+  },
+  {
+   "grade": 2,
+   "id": "vercel-monorepos-2022",
+   "note": "Vercel 公式ブログ。Published は 2022-03-03、Updated は 2023-07-12。本人の Turborepo に関する発言を引用し、肩書きを Lead Developer of Stately.ai と表示する。2022年3月時点で Stately の Lead Developer と対外表示されていたことの独立裏付けになる。正式な社内職位名かどうかはこの記事だけでは確定しない。経歴の背景確認（2026-12-21）で確認。",
+   "title": "Monorepos are changing how teams build software",
+   "type": "会社の公式ブログ",
+   "url": "https://vercel.com/blog/monorepos",
+   "verified_on": "2026-12-21"
+  },
+  {
+   "grade": 2,
+   "id": "badass-total-typescript-partner-case-study",
+   "note": "Total TypeScript の制作相手 Badass によるケーススタディ。XState への貢献から Stately コアチームへ至った経緯、2022年4月に Stately フルタイム勤務のまま上級 TypeScript コースの意向を表明したこと、その後 Vercel で3か月のパートタイム職に就いたこと、ライブワークショップ実施中も Vercel でパートタイム勤務していたこと、契約終了後に Total TypeScript へ専念したこと、2022年12月の Core Volume プレリリースと2023年3月の正式ローンチを記す。本人の引用と Badass 側の説明を分けて扱う。販売数・売上額は制作相手の申告であり、宣伝用ケーススタディである留保を付ける。既存 third-party-badass-dev-total-typescript（Joel Hooks との対談）とは別資料。経歴の背景確認（2026-12-21）で確認。",
+   "title": "Launching Total TypeScript",
+   "type": "直接関与した制作相手のケーススタディ",
+   "url": "https://badass.dev/partners/total-typescript",
+   "verified_on": "2026-12-21"
+  },
+  {
+   "grade": 2,
+   "id": "badass-total-typescript-launch-2022",
+   "note": "Total TypeScript の制作相手 Badass によるローンチ記録。2022年初めの Advanced TypeScript コース表明、同年5月に Salt Lake City の技術カンファレンスで Joel Hooks と会ったこと、7月末を目標に初回ワークショップを計画したこと、10月末時点でワークショップが終わり本人が Vercel の仕事を終えつつあったこと、12月に Total TypeScript の最初の製品をプレリリースしたことを記す。販売数・売上額は制作相手の申告。記事自体の公開日は取得した本文では確認できなかった。経歴の背景確認（2026-12-21）で確認。",
+   "title": "$415k Pre-Release Launch of a Developer Education Product",
+   "type": "直接関与した制作相手の記事",
+   "url": "https://badass.dev/launch-of-a-developer-education-product",
+   "verified_on": "2026-12-21"
+  },
+  {
+   "grade": 2,
+   "id": "third-party-how-about-tomorrow-ep96",
+   "note": "番組公式の書き起こしで確認。配信日は第三者の配信一覧で 2024-06-17 と表示されるが、番組公式ページの取得範囲では日付表示を確認できなかったため、日付は留保付きとする。本人が、歌唱講師・ボイスコーチ・アクセントコーチ・パブリックスピーキングコーチを約6年務めたこと、大学卒業後すぐに歌唱指導を始めたこと、Guildford School of Acting で修士課程を1年学んだこと、ロンドンを離れたいことが tech へ進む理由だったこと、最初の開発職が Oxfordshire の対面勤務で約5か月で終わり、その後エージェンシー等で主にリモート勤務したことを述べた。音声自体は本背景チャンクでは確認していないため、書き起こしに基づく格付け2とする。音声で話者と発言を確認すれば、本人の発言については格付け1への更新を検討できる。経歴の背景確認（2026-12-21）で確認。",
+   "title": "How About Tomorrow?: Matt Pocock on Voice Coaching, Communication, Gaming, and Teaching How to Code",
+   "type": "第三者ポッドキャスト（出演・公式書き起こし）",
+   "url": "https://tomorrow.fm/96/transcript",
+   "verified_on": "2026-12-21"
   }
  ]
 }
