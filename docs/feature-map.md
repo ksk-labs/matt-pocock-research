@@ -5,7 +5,7 @@
 生成が決定的であるため、コードベースが変化したら再生成して差分を確認する（変化駆動）。あわせて日次確認（lauren-tan-toolstack-freshness-daily）が`--check` で鮮度を点検する。
 
 - 対象リポジトリ: matt-pocock-research
-- 収録ファイル数: 92
+- 収録ファイル数: 93
 
 ## 主要機能（README の節見出し）
 
@@ -137,6 +137,7 @@
 | .editorconfig | `.editorconfig` | （説明の抽出対象外） |
 | .env.example | `.env.example` | （説明の抽出対象外） |
 | .gitignore | `.gitignore` | （説明の抽出対象外） |
+| .gitleaksignore | `.gitleaksignore` | （説明の抽出対象外） |
 | .pyre_configuration | `.pyre_configuration` | （説明の抽出対象外） |
 | .python-version | `.python-version` | （説明の抽出対象外） |
 | AGENTS.md | `AGENTS.md` | AGENTS.md（常駐命令）：Matt Pocock 調査 |
