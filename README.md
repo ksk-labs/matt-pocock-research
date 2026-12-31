@@ -18,7 +18,7 @@ Matt Pocock（X: @mattpocockuk、GitHub: mattpocock）の AI エンジニアリ�
 - `docs/open-questions.md` — 未解決の問い（分からないことを放置せず、問いとして保持する）
 - `docs/claims-audit.md` — 主張の監査（時系列から抽出した検証可能な主張と、裏付け状態の分類）
 - `docs/non-x-inventory.md` — X 以外のチャンネルの棚卸し記録（件数・測定方法・測定日）
-- CI（`.github/workflows/checks.yml`）: 秘密情報スキャンは gitleaks CLI を版と SHA-256 固定で取得して直接実行し、ライセンス判定を持つ Action 経由は使わない。版更新手順は checks.yml のコメントが正
+- CI（`.github/workflows/checks.yml`）: `RUNNER_TEMP` を活用した actionlint・semgrep・Pysa のセルフホステッドランナー上でのキャッシュ済み仮想環境による高速実行、setup-go のバージョン固定、および秘密情報スキャンに gitleaks CLI の直接実行を採用する。版更新手順は checks.yml のコメントが正
 
 ## 信頼性の格付け（定義の正はこの節）
 
