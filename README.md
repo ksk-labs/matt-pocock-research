@@ -58,3 +58,5 @@ Matt Pocock（X: @mattpocockuk、GitHub: mattpocock）の AI エンジニアリ�
 ## 復元方法
 
 このリポジトリの内容を `~/workspace/matt_pocock_research/` へコピーし戻せば作業コピーを再構成できる。
+
+CIはGitHub-hosted runner（ubuntu-latest）で実行します。
